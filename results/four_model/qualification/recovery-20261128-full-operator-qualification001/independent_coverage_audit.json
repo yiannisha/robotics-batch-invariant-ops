@@ -1,0 +1,56 @@
+{
+  "status": "source_operator_inventory_reconciled",
+  "source_patterns_b1": 33,
+  "source_patterns_b8": 33,
+  "source_traces": {
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_traces001/b1.json": "9f106abe9153774f955bdbd3c6285d7d0cad6951390ca5eefcda6f4a3210a275",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_traces001/b8.json": "084233fd238c1c33c72212ec5779ebc5135714428040cc70754fb2422f2fe518"
+  },
+  "components": [
+    {
+      "configuration": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_traces001/cases/linear_cases.json",
+      "configuration_sha256": "bd41231fd2b2e0191c23e9c4093b8002389658e0e77dbf05f7058106a1cb66a8",
+      "records": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_measurements004/linear.jsonl",
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_measurements004/linear_independent_audit.json",
+      "audit_sha256": "6b8f6a9e177c5be6aa46d596db74a99b9ed23e3be1742715a5c6f032c30940b3",
+      "independently_verified_records": 40800,
+      "measurement_coverage_complete": true,
+      "source_patterns_b1": 24,
+      "source_patterns_b8": 24
+    },
+    {
+      "configuration": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_traces001/cases/reduction_cases.json",
+      "configuration_sha256": "3ad00ac883e02d82faae6f844086f30ddd6683dfb1b438fa3b534a17e2ba4f58",
+      "records": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_measurements004/reduction.jsonl",
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_measurements004/reduction_independent_audit.json",
+      "audit_sha256": "458e4653d73dcf04106d812f7fc28c7ebbdac53d6b0bf72489a7de0e6f2ebe16",
+      "independently_verified_records": 10200,
+      "measurement_coverage_complete": true,
+      "source_patterns_b1": 6,
+      "source_patterns_b8": 6
+    },
+    {
+      "configuration": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_traces001/cases/remaining_cases.json",
+      "configuration_sha256": "d28bf92be6c37d0093276ab0d20c5c6de1000f20f959ae16f06223646d7172d3",
+      "records": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_measurements004/remaining.jsonl",
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_measurements004/remaining_independent_audit.json",
+      "audit_sha256": "ee9ef0bdb653f8366a25f60808094382f33d9a2d7c08517e14072765deec06ab",
+      "independently_verified_records": 5100,
+      "measurement_coverage_complete": true,
+      "source_patterns_b1": 3,
+      "source_patterns_b8": 3
+    }
+  ],
+  "missing_patterns": {
+    "1": [],
+    "8": []
+  },
+  "all_source_patterns_mapped": true,
+  "all_component_measurements_complete": true,
+  "full_traced_operator_qualification_complete": true,
+  "corrected_actual_trace_precision_verified": true,
+  "standalone_arithmetic_bound_to_corrected_trace_patterns": true,
+  "scope": "Observed high-level source shapes/strides and captured mask variants; full-model numerical/fidelity/heldout QA remain separate.",
+  "performance_qualified": false,
+  "auditor_sha256": "5fea4504a252cc93807fd331f6b72b983c7121fe3affba9f9316039c0fb6353b"
+}

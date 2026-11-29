@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/operators_after_full200_diagnostic_recovery003.py", line 48, in <module>
+    else:run('scripts.'+runner,args,kind+'_sweep')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/operators_after_full200_diagnostic_recovery003.py", line 34, in run
+    code=p.wait();write(out/(name+'.terminal.json'),dict(exit_code=code));assert code==0,(name,code)
+                                                                                 ^^^^^^^
+AssertionError: ('reduction_sweep', 1)

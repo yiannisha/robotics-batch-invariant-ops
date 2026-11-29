@@ -1,0 +1,48 @@
+{
+  "task": "handover_mic",
+  "split": "heldout",
+  "seed": 200001,
+  "neural_inference_performed": false,
+  "expert_response": {
+    "ok": true,
+    "result": {
+      "eligible": true,
+      "episode_info": {
+        "cluttered_table_info": [],
+        "texture_info": {
+          "wall_texture": null,
+          "table_texture": null
+        },
+        "info": {
+          "{A}": "018_microphone/base4",
+          "{a}": "left",
+          "{b}": "right"
+        }
+      },
+      "instruction": "Grab the microphone with cylindrical handle from the table and pass it across.",
+      "canonical": {
+        "path": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/model_free_initial_seed_search001/attempts/handover_mic/heldout/200001/temporary_frames/frame-000000.pt",
+        "observation_sha256": "fc87bc0dc684e7c177e2a90875913328895dcb8df9a33bd2179bdc8e980d061f",
+        "physics_sha256": "6d2fd2f02f664b9603ebf55fed2f019f91bbd2b935d65174186b0b6c6dee2477",
+        "rng_sha256": "79407a553d15123b95370ceabfde7bc5bffbebdeb784179c6bc3dd57e3a2b86a",
+        "task_state_sha256": "4fd19e024db59d0e5653117b8f326150123dc33ef85535605946695f06aeba4d",
+        "controller": {
+          "take_action_count": 0,
+          "step_limit": 600,
+          "eval_success": false,
+          "instruction": "Grab the microphone with cylindrical handle from the table and pass it across."
+        }
+      }
+    }
+  },
+  "prepared_candidate": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/model_free_initial_seed_search001/prepared_candidates/4c4d4049c27687bdad1f55df22be8b435677182cf214cbac800d7cc208d26367.pt.gz",
+  "prepared_candidate_sha256": "9f50bfbe3444559a482b9805974bc07a83d2dd9bf8b9ab65ec8e20b51335505d",
+  "noise_id": "handover_mic/200001/policy-call-0",
+  "worker_source_sha256": {
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/qualification/task_roster_visual_v5_002/frozen_helpers/qualify_robotwin_benchmark_replay.py": "df6412ff62752b88a2b4e6b14f5fa2b86dc549027d1353172515c714a5521cc4",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/qualification/task_roster_visual_v5_002/frozen_helpers/robotwin_exact_worker.py": "adfe27fc2aa283725ca31881dfe693b5f4dc4a0e74551722a6ac7b28286369a4",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/qualification/task_roster_visual_v5_002/frozen_helpers/probe_robotwin_exact_initialization.py": "b34c214f69eb26282de3d5ae9086196b4e832c4a1e5f50b9d28aa5ad14586412",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/qualification/task_roster_visual_v5_002/frozen_helpers/robotwin_task_state.py": "2b75129a6cd9ae73bdf168dec4565119dd425214316381ecd9724a2761ec3485"
+  },
+  "missing_historical_authority_matches": []
+}

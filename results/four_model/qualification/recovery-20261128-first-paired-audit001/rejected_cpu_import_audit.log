@@ -1,0 +1,52 @@
+Overwriting feature type 'VideoFrame' (VideoFrame -> VideoFrame)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/scripts/audit_lingbot_paired_study_bound_v2.py", line 200, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/scripts/audit_lingbot_paired_study_bound_v2.py", line 106, in main
+    server=preprocessing_server(a.source,a.checkpoint,a.qwen_metadata)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/scripts/audit_lingbot_campaign_corpus.py", line 49, in preprocessing_server
+    from deploy import lingbot_vla_v2_policy as official
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/lingbot-vla2/deploy/lingbot_vla_v2_policy.py", line 29, in <module>
+    from lingbotvla.models.vla.lingbot_vla.modeling_lingbot_vla_v2 import LingbotVlaV2Policy
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/lingbot-vla2/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py", line 19, in <module>
+    from .modeling_lingbot_vla import (
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/lingbot-vla2/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla.py", line 61, in <module>
+    from lingbotvla.models.vla.lingbot_vla.qwen2_action_expert import (
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/lingbot-vla2/lingbotvla/models/vla/lingbot_vla/qwen2_action_expert.py", line 79, in <module>
+    from lingbotvla.ops.robby_moe import robby_moe_forward
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/lingbot-vla2/lingbotvla/ops/__init__.py", line 16, in <module>
+    from .fused_moe import fused_moe_forward
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/lingbot-vla2/lingbotvla/ops/fused_moe.py", line 18, in <module>
+    from ..distributed.moe import EPGroupGemm, preprocess, token_pre_all2all, tokens_post_all2all
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/lingbot-vla2/lingbotvla/distributed/moe/__init__.py", line 16, in <module>
+    from .moe_layer import EPGroupGemm, preprocess, token_pre_all2all, tokens_post_all2all
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/lingbot-vla2/lingbotvla/distributed/moe/moe_layer.py", line 21, in <module>
+    from ...ops.group_gemm.kernel.group_gemm import group_gemm_same_mn, group_gemm_same_nk
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/lingbot-vla2/lingbotvla/ops/group_gemm/kernel/group_gemm.py", line 53, in <module>
+    @pretuned(
+     ^^^^^^^^^
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/lingbot-vla2/lingbotvla/ops/group_gemm/utils/pretuned.py", line 94, in decorator
+    configs = load_all_configs_for(innermost_fn(fn))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/lingbot-vla2/lingbotvla/ops/group_gemm/utils/config.py", line 55, in load_all_configs_for
+    path_prefix = get_config_path_prefix_for(kernel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/lingbot-vla2/lingbotvla/ops/group_gemm/utils/path.py", line 38, in get_config_path_prefix_for
+    f"{get_bpex_root()}/config/{v.major}.{v.minor}/{get_device_key()}/"
+                                                    ^^^^^^^^^^^^^^^^
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/lingbot-vla2/lingbotvla/ops/group_gemm/utils/device.py", line 22, in get_device_key
+    if torch.cuda.get_device_capability() == (8, 0):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/envs/lingbot/lib/python3.12/site-packages/torch/cuda/__init__.py", line 600, in get_device_capability
+    prop = get_device_properties(device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/envs/lingbot/lib/python3.12/site-packages/torch/cuda/__init__.py", line 616, in get_device_properties
+    _lazy_init()  # will define _get_device_properties
+    ^^^^^^^^^^^^
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/envs/lingbot/lib/python3.12/site-packages/torch/cuda/__init__.py", line 412, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: No CUDA GPUs are available

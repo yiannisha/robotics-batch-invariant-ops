@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/operators_after_full200_diagnostic001.py", line 17, in <module>
+    diagnostic=r/'numerical/recovered_full200_diagnostic001';ready=json.loads((diagnostic/'accepted_diagnostic_ready001.json').read_text());assert sha(diagnostic/'independent_diagnostic_audit001.json')==ready['audit_sha256']
+                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1029, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_diagnostic001/accepted_diagnostic_ready001.json'

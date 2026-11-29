@@ -1,0 +1,18 @@
+{
+  "status": "full200_source_reconstruction_and_retained_hashes_verified",
+  "utc": "2026-11-27T04:44:46.902232+00:00",
+  "episodes": 200,
+  "tasks": 50,
+  "raw_frames": 48034,
+  "policy_calls_rebuilt": 1048,
+  "selected_inputs_rebuilt": 1000,
+  "raw_files_sha256_reverified": 51130,
+  "audit_sha256": "2aeec6145ea187ec761cfcfc38a0177904ea51e707b2b16e0b85bcd40d2f27ce",
+  "manifest_sha256": "5185983398517ed0419640f8db0ff91f6d184cb3063502f11c60002ebe90ddba",
+  "prior92_audited_raw_prefix_preserved": true,
+  "corrected_tf32_off_records_verified": true,
+  "official_cpu_reconstruction_without_neural_inference": true,
+  "heldout_reselection_and_independent_audit_pending": true,
+  "numerical_qualification_complete": false,
+  "primary_paired_study_started": false
+}

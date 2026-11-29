@@ -1,0 +1,20 @@
+{
+  "pid": 1674331,
+  "start_ticks": "53416961",
+  "command": [
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/envs/lingbot/bin/python",
+    "-m",
+    "scripts.probe_model_large_batches_v2",
+    "--adapter",
+    "scripts.model_invariance.adapters.lingbot_robotwin_exact_v2",
+    "--manifest",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/campaign/recovered_full200_inputs001/replay_manifest.json",
+    "--batch-sizes",
+    "16",
+    "32",
+    "--output",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_capacity001/capacity.jsonl"
+  ],
+  "complete": false,
+  "independent_acceptance_pending": true
+}

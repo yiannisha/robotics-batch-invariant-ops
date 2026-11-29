@@ -1,0 +1,31 @@
+{
+  "status": "actual_capacity_arrangements_and_frozen_companions_independently_recounted",
+  "capacity_sha256": "7016f11292e69d538f3a650e99ca1720f82b838ddd8cfbb697691b77c1ace495",
+  "manifest_sha256": "0ad9cd33cea66f70c54206998af47abf0005f9a13f97688d364b4b89d1d8c540",
+  "adapter_execution_configuration": {
+    "checkpoint_revision": "0451855729ec904f970600e0aec8b84661423afe",
+    "suite": "robotwin_released_50",
+    "precision": "official_constructor_dtype_then_fp32",
+    "flow_steps": 10,
+    "action_chunk_size": 50,
+    "model_action_dim": 55,
+    "language_tokens": 72,
+    "deterministic_moe": "deterministic_token_choice_moe_shared_native_invariant",
+    "tf32": false,
+    "released_atomic_moe_baseline": "separate_nonrepeatable_supplement",
+    "vision_shape_cache": "cleared_each_inference",
+    "output_domains": [
+      "normalized_55",
+      "official_physical_14"
+    ]
+  },
+  "complete": true,
+  "records": 24,
+  "feasible": {
+    "native|B16": true,
+    "batch_invariant|B16": true,
+    "native|B32": true,
+    "batch_invariant|B32": true
+  },
+  "numerical_qualification_complete": false
+}

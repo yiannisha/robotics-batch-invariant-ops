@@ -1,0 +1,54 @@
+{
+  "task": "place_phone_stand",
+  "split": "heldout",
+  "seed": 200001,
+  "neural_inference_performed": false,
+  "expert_response": {
+    "ok": true,
+    "result": {
+      "eligible": true,
+      "episode_info": {
+        "cluttered_table_info": [],
+        "texture_info": {
+          "wall_texture": null,
+          "table_texture": null
+        },
+        "info": {
+          "{A}": "077_phone/base2",
+          "{B}": "078_phonestand/base2",
+          "{a}": "right"
+        }
+      },
+      "instruction": "Set the rectangular phone with curved edges on the angled brown phonestand.",
+      "canonical": {
+        "path": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/model_free_initial_seed_search001/attempts/place_phone_stand/heldout/200001/temporary_frames/frame-000000.pt",
+        "observation_sha256": "b970755c94628a8cfa73d5150398efe258c2f5bd0fbd56b6c76ed829b59fe56e",
+        "physics_sha256": "a045dd150ed6ca282ba03ef89a2fb15413a91c0f83cb3d01784aed76e6b9f7ba",
+        "rng_sha256": "d065664b4e67ad86d2e992812f7295f3ca012148ae00a094f313bd4cf28ba25d",
+        "task_state_sha256": "c03d739f932638fe211caabb22efc02ddd81dee2fdbe950cac1e755fc6242d1b",
+        "controller": {
+          "take_action_count": 0,
+          "step_limit": 400,
+          "eval_success": false,
+          "instruction": "Set the rectangular phone with curved edges on the angled brown phonestand."
+        }
+      }
+    }
+  },
+  "prepared_candidate": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/model_free_initial_seed_search001/prepared_candidates/504295a76656c1bf9477a37b1798006753697b6dc492569a9d0317e8dfcaa88e.pt.gz",
+  "prepared_candidate_sha256": "03a81cb023f7f6dfd15446d33900843869b14e862bc0e29fbb3758bc1418bd24",
+  "noise_id": "place_phone_stand/200001/policy-call-0",
+  "worker_source_sha256": {
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/qualification/expert_rejection_source_v6_001/qualify_robotwin_benchmark_replay.py": "d2ba3cf8845befb7b2a0d564b9107d2958d2944332d6273a43ae5ce3d7ea05aa",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/qualification/expert_rejection_source_v6_001/robotwin_exact_worker.py": "adfe27fc2aa283725ca31881dfe693b5f4dc4a0e74551722a6ac7b28286369a4",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/qualification/expert_rejection_source_v6_001/probe_robotwin_exact_initialization.py": "b34c214f69eb26282de3d5ae9086196b4e832c4a1e5f50b9d28aa5ad14586412",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/qualification/expert_rejection_source_v6_001/robotwin_task_state.py": "2b75129a6cd9ae73bdf168dec4565119dd425214316381ecd9724a2761ec3485"
+  },
+  "missing_historical_authority_matches": [
+    {
+      "original_path": "/scratch/hadjiyiannis_3_gmail_com/pi0-libero/four-model-campaign/replay/lingbot-robotwin-campaign-002/requests/504295a76656c1bf9477a37b1798006753697b6dc492569a9d0317e8dfcaa88e.pt.gz",
+      "original_sha256": "03a81cb023f7f6dfd15446d33900843869b14e862bc0e29fbb3758bc1418bd24",
+      "authority_sha256": "24d67091b45b1987e0410993a3daac57404f32c712bc4fff8581b2a8037ed267"
+    }
+  ]
+}

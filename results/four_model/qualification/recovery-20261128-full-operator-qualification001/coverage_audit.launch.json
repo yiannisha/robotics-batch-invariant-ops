@@ -1,0 +1,29 @@
+{
+  "pid": 938838,
+  "start_ticks": "65898804",
+  "command": [
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/envs/lingbot/bin/python",
+    "-m",
+    "scripts.audit_lingbot_exact_operator_coverage_v3",
+    "--b1",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_traces001/b1.json",
+    "--b8",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_traces001/b8.json",
+    "--output",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_measurements004/independent_coverage_audit.json",
+    "--require-complete",
+    "--component",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_traces001/cases/linear_cases.json",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_measurements004/linear.jsonl",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_measurements004/linear_independent_audit.json",
+    "--component",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_traces001/cases/reduction_cases.json",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_measurements004/reduction.jsonl",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_measurements004/reduction_independent_audit.json",
+    "--component",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_traces001/cases/remaining_cases.json",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_measurements004/remaining.jsonl",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_measurements004/remaining_independent_audit.json"
+  ],
+  "utc": "2026-11-28T16:19:24.306732+00:00"
+}

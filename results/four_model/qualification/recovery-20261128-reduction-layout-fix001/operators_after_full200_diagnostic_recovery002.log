@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/operators_after_full200_diagnostic_recovery002.py", line 50, in <module>
+    run('scripts.'+auditor,args,kind+'_audit');components+=['--component',config,records,audit]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/operators_after_full200_diagnostic_recovery002.py", line 34, in run
+    code=p.wait();write(out/(name+'.terminal.json'),dict(exit_code=code));assert code==0,(name,code)
+                                                                                 ^^^^^^^
+AssertionError: ('linear_audit', 1)

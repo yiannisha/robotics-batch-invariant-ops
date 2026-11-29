@@ -1,0 +1,33 @@
+{
+  "manifest": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/campaign/recovered_full200_inputs001/replay_manifest.json",
+  "manifest_sha256": "0ad9cd33cea66f70c54206998af47abf0005f9a13f97688d364b4b89d1d8c540",
+  "source_sha256": {
+    "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/scripts/run_model_replay_invariance.py": "10b764781288d3e6947cabd2c39dfb0b3b2c8de53b5ded663cc5f9a77d086537",
+    "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/scripts/audit_four_model_diagnostic_v2.py": "724bad7e3f9a0da29207e4acebeca4fd6ef5f16354a525767341868afe708a82",
+    "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/scripts/model_invariance/adapters/lingbot_robotwin_exact_v2.py": "c757a9592ddf5e52737acf734c50f71a44966bcae13726e6834dae4efb5ca5b0",
+    "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/scripts/model_invariance/adapters/lingbot_robotwin_exact.py": "2741c85f046d99d3a505cec6fce50acff2d22a72abb935a7a88e0ef881bc629b",
+    "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/batch_invariant_ops/batch_invariant_ops.py": "28a2f0333b97b323f772ecb5509be24cbf7a3906a9b6d6518e9830e910b323de"
+  },
+  "mode_batch_sizes": {
+    "native": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "batch_invariant": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ]
+  },
+  "diagnostic_only": true,
+  "expected_request_noise_pairs": 600,
+  "numerical_qualification_complete": false,
+  "primary_paired_study_started": false
+}

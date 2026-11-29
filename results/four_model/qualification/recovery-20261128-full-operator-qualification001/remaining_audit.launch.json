@@ -1,0 +1,17 @@
+{
+  "pid": 938837,
+  "start_ticks": "65898735",
+  "command": [
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/envs/lingbot/bin/python",
+    "-m",
+    "scripts.audit_lingbot_exact_remaining_ops_v2",
+    "--config",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_traces001/cases/remaining_cases.json",
+    "--records",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_measurements004/remaining.jsonl",
+    "--output",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_measurements004/remaining_independent_audit.json",
+    "--require-complete"
+  ],
+  "utc": "2026-11-28T16:19:23.620686+00:00"
+}

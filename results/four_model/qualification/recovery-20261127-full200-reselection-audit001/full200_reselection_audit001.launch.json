@@ -1,0 +1,23 @@
+{
+  "pid": 417837,
+  "start_ticks": "53098846",
+  "command": [
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/envs/lingbot/bin/python",
+    "-m",
+    "scripts.audit_lingbot_campaign_corpus_v3",
+    "--directory",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/replay/native_source_reselected_full200_001",
+    "--output",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/replay/native_source_reselected_full200_001/independent_audit001.json",
+    "--require-complete",
+    "--source",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/lingbot-vla2",
+    "--checkpoint",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/assets/lingbot_vla2/checkpoints/global_step_50000/hf_ckpt",
+    "--qwen-metadata",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/assets/lingbot_qwen_metadata"
+  ],
+  "observed_utc": "2026-11-27T04:46:04.733645+00:00",
+  "neural_inference_executed": false,
+  "stage_complete": false
+}

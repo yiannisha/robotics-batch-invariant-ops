@@ -1,0 +1,68 @@
+{
+  "status": "supervision_recovered_existing_numerical_producer_not_restarted",
+  "producer_pid": 1739615,
+  "producer_start_ticks": "53434030",
+  "original_supervisor_missing": true,
+  "original_handoffs_failed_missing_acceptance": true,
+  "original_primary_source_pins_reverified": 681,
+  "diagnostic_accepted": false,
+  "operator_measurements_complete": false,
+  "paired_study_started": false,
+  "files": [
+    {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/diagnostic_supervision_recovery001.py",
+      "retained": "diagnostic_supervision_recovery001.py",
+      "sha256": "26f60ec3d97dc77380799b7a43d733847f059efa423d0ba9be8f2e9da9c3902e"
+    },
+    {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/diagnostic_supervision_recovery001.launch.json",
+      "retained": "diagnostic_supervision_recovery001.launch.json",
+      "sha256": "72e1ae7bd5beb1d8e4ddcd3a194314175e1924e3fc338e68e8c0910a9749cb9f"
+    },
+    {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/diagnostic_supervision_recovery001.log",
+      "retained": "diagnostic_supervision_recovery001.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/operators_after_full200_diagnostic_recovery001.py",
+      "retained": "operators_after_full200_diagnostic_recovery001.py",
+      "sha256": "767aa779f99dd61626e6076fc943719894de6ff77af12560c7f9525cb53dc2d0"
+    },
+    {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/operators_after_full200_diagnostic_recovery001.launch.json",
+      "retained": "operators_after_full200_diagnostic_recovery001.launch.json",
+      "sha256": "0bd705d21344abd9194e54c379141cfbc9970de8809ae79a18322bbdb7953800"
+    },
+    {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/operators_after_full200_diagnostic_recovery001.log",
+      "retained": "operators_after_full200_diagnostic_recovery001.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/primary_after_full200_acceptance_recovery001.py",
+      "retained": "primary_after_full200_acceptance_recovery001.py",
+      "sha256": "80caab460e218821aa7dbc6ac8106b40252afa3bd74c4c95bfd9df8e5418dfb4"
+    },
+    {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/primary_after_full200_acceptance_recovery001.launch.json",
+      "retained": "primary_after_full200_acceptance_recovery001.launch.json",
+      "sha256": "1c460671ad9ac25b1136746715412f69473575d61bcc99419b058a973aa0fed7"
+    },
+    {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/primary_after_full200_acceptance_recovery001.log",
+      "retained": "primary_after_full200_acceptance_recovery001.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/operators_after_full200_diagnostic001.log",
+      "retained": "operators_after_full200_diagnostic001.log",
+      "sha256": "d98afc622e2b2814fb9482d98b8648b2e6ef45c24dcd8182944fa1d15593245c"
+    },
+    {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/primary_after_full200_acceptance001.log",
+      "retained": "primary_after_full200_acceptance001.log",
+      "sha256": "d73fd4d8ef0147fc807104be0ab9210a2ca6d2632c208b7fcb89b40658242c3b"
+    }
+  ]
+}

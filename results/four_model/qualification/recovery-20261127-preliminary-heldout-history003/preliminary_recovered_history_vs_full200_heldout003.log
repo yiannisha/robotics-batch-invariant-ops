@@ -1,0 +1,20 @@
+{
+  "status": "preliminary_recovered_native_history_vs_prospective_heldout_screen",
+  "utc": "2026-11-27T16:53:34.621853+00:00",
+  "candidate_manifest": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/replay/native_source_reselected_full200_001/collection_manifest.json",
+  "candidate_manifest_sha256": "d30bfa848093907bdfea5bb376a7328f7019fec1f90a937c09f60ee460aaa48c",
+  "recovered_history_report": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/full200_combined_matches016/recovery_report.json",
+  "recovered_history_report_sha256": "439d49f05f066e5443ce5ac6718f55a2a8f819f92e215e1c20d3292bce81db16",
+  "original_history_authority_sha256": "24d67091b45b1987e0410993a3daac57404f32c712bc4fff8581b2a8037ed267",
+  "historical_request_files_screened": 1016,
+  "historical_unique_prepared_inputs": 1016,
+  "prospective_heldout_inputs": 800,
+  "collision_count": 0,
+  "identity_kind": "prepared_neural_inputs_before_first_model_operation",
+  "noise_and_request_ids_excluded": true,
+  "neural_inference_executed": false,
+  "complete_historical_exposure_coverage": false,
+  "completed_paired_starts": 0,
+  "final_freshness_seal": false,
+  "producer_sha256": "773a78df265a7572ebc69a396198b6479719531762eab060ca5ac2d264a8bd9b"
+}

@@ -1,0 +1,23 @@
+{
+  "pid": 3985241,
+  "command": [
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/envs/lingbot/bin/python",
+    "-m",
+    "scripts.audit_four_model_diagnostic_v2",
+    "--model-id",
+    "lingbot_robotwin_exact",
+    "--manifest",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/campaign/recovered_full200_inputs001/replay_manifest.json",
+    "--diagnostic",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_diagnostic001/invariance.jsonl.gz",
+    "--fidelity",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_diagnostic001/singleton_fidelity.jsonl.gz",
+    "--runtime",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_diagnostic001/invariance.jsonl.gz.runtime.json",
+    "--capacity",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_capacity001/capacity.jsonl",
+    "--output",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_diagnostic001/independent_diagnostic_audit001.json"
+  ],
+  "recovered_supervision": true
+}

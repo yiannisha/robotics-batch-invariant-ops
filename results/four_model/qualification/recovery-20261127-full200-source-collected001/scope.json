@@ -1,0 +1,21 @@
+{
+  "status": "all200_source_episodes_collected_pending_independent_reconstruction",
+  "utc": "2026-11-27T04:11:21.101740+00:00",
+  "completed_source_episodes": 200,
+  "prescribed_tasks": 50,
+  "selected_inputs": 1000,
+  "uncompressed_manifest_sha256": "5185983398517ed0419640f8db0ff91f6d184cb3063502f11c60002ebe90ddba",
+  "files_sha256": {
+    "native_source_v3_resume007.preflight.json": "1bf613556ead2d973e80c9d8a6a6d87e7aa000d5b8cb2c95c56bcf8c965ec9eb",
+    "collection_manifest.json.gz": "45319005d27ceeb4efbf2d57dcd7f6a2fd3997610a2bd12a1ac929e903878fa0",
+    "native_source_v3_resume007_qualification.json": "646c7ab388a6aad37e14b02d78a783a71900c349da99a9221de250bc8bf7b3f0",
+    "native_source_v3_resume007.launch.json": "b92877f4d23182870ba27ec038c103b5ed93078fec00aeb2d85d880dcfeae55f",
+    "candidate_lock.json": "667d4a2eb5f670a71feec123d7dc46a203eeba38d3632d0bce810cd0a6fcc276",
+    "native_corpus_full200_audit009.launch.json": "78587ac6ba4ac94bc606adb930cc6a46e2d9ed183a1f67916364a536eaebe6f2"
+  },
+  "independent_audit_pid": 3385124,
+  "independent_audit_start_ticks": "52789774",
+  "independent_audit_complete": false,
+  "numerical_qualification_complete": false,
+  "primary_paired_study_started": false
+}

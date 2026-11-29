@@ -1,0 +1,443 @@
+{
+  "adapter": "scripts.model_invariance.adapters.lingbot_robotwin_exact_v2",
+  "adapter_execution_configuration": {
+    "checkpoint_revision": "0451855729ec904f970600e0aec8b84661423afe",
+    "suite": "robotwin_released_50",
+    "precision": "official_constructor_dtype_then_fp32",
+    "flow_steps": 10,
+    "action_chunk_size": 50,
+    "model_action_dim": 55,
+    "language_tokens": 72,
+    "deterministic_moe": "deterministic_token_choice_moe_shared_native_invariant",
+    "tf32": false,
+    "released_atomic_moe_baseline": "separate_nonrepeatable_supplement",
+    "vision_shape_cache": "cleared_each_inference",
+    "output_domains": [
+      "normalized_55",
+      "official_physical_14"
+    ]
+  },
+  "configurations": [
+    {
+      "id": "lingbot_exact_source_mean_afc7345e3a90",
+      "source_operation": "aten::mean",
+      "layout": "contiguous",
+      "dtype": "torch.float32",
+      "m_per_request": 1,
+      "source_observed_count": 73,
+      "source_entries": {
+        "b1": {
+          "arguments": [
+            {
+              "device": "cuda",
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                286,
+                2560
+              ],
+              "stride": [
+                732160,
+                2560,
+                1
+              ]
+            },
+            [
+              -1
+            ],
+            true
+          ],
+          "aten_operation": "aten::mean",
+          "keyword_arguments": {},
+          "count": 73
+        },
+        "b8": {
+          "arguments": [
+            {
+              "device": "cuda",
+              "dtype": "torch.float32",
+              "shape": [
+                8,
+                286,
+                2560
+              ],
+              "stride": [
+                732160,
+                2560,
+                1
+              ]
+            },
+            [
+              -1
+            ],
+            true
+          ],
+          "aten_operation": "aten::mean",
+          "keyword_arguments": {},
+          "count": 73
+        }
+      },
+      "operation": "mean",
+      "input_per_unit": [
+        286,
+        2560
+      ],
+      "dim": -1,
+      "keepdim": true
+    },
+    {
+      "id": "lingbot_exact_source_mean_54c84daad2d5",
+      "source_operation": "aten::mean",
+      "layout": "contiguous",
+      "dtype": "torch.float32",
+      "m_per_request": 1,
+      "source_observed_count": 36,
+      "source_entries": {
+        "b1": {
+          "arguments": [
+            {
+              "device": "cuda",
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                286,
+                32,
+                128
+              ],
+              "stride": [
+                1171456,
+                4096,
+                128,
+                1
+              ]
+            },
+            [
+              -1
+            ],
+            true
+          ],
+          "aten_operation": "aten::mean",
+          "keyword_arguments": {},
+          "count": 36
+        },
+        "b8": {
+          "arguments": [
+            {
+              "device": "cuda",
+              "dtype": "torch.float32",
+              "shape": [
+                8,
+                286,
+                32,
+                128
+              ],
+              "stride": [
+                1171456,
+                4096,
+                128,
+                1
+              ]
+            },
+            [
+              -1
+            ],
+            true
+          ],
+          "aten_operation": "aten::mean",
+          "keyword_arguments": {},
+          "count": 36
+        }
+      },
+      "operation": "mean",
+      "input_per_unit": [
+        286,
+        32,
+        128
+      ],
+      "dim": -1,
+      "keepdim": true
+    },
+    {
+      "id": "lingbot_exact_source_mean_8ec6b891eb6d",
+      "source_operation": "aten::mean",
+      "layout": "contiguous",
+      "dtype": "torch.float32",
+      "m_per_request": 1,
+      "source_observed_count": 36,
+      "source_entries": {
+        "b1": {
+          "arguments": [
+            {
+              "device": "cuda",
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                286,
+                8,
+                128
+              ],
+              "stride": [
+                292864,
+                1024,
+                128,
+                1
+              ]
+            },
+            [
+              -1
+            ],
+            true
+          ],
+          "aten_operation": "aten::mean",
+          "keyword_arguments": {},
+          "count": 36
+        },
+        "b8": {
+          "arguments": [
+            {
+              "device": "cuda",
+              "dtype": "torch.float32",
+              "shape": [
+                8,
+                286,
+                8,
+                128
+              ],
+              "stride": [
+                292864,
+                1024,
+                128,
+                1
+              ]
+            },
+            [
+              -1
+            ],
+            true
+          ],
+          "aten_operation": "aten::mean",
+          "keyword_arguments": {},
+          "count": 36
+        }
+      },
+      "operation": "mean",
+      "input_per_unit": [
+        286,
+        8,
+        128
+      ],
+      "dim": -1,
+      "keepdim": true
+    },
+    {
+      "id": "lingbot_exact_source_softmax_04a248c46db0",
+      "source_operation": "aten::softmax",
+      "layout": "contiguous",
+      "dtype": "torch.float32",
+      "m_per_request": 1,
+      "source_observed_count": 36,
+      "source_entries": {
+        "b1": {
+          "arguments": [
+            {
+              "device": "cuda",
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                32,
+                286,
+                286
+              ],
+              "stride": [
+                2617472,
+                81796,
+                286,
+                1
+              ]
+            },
+            -1
+          ],
+          "aten_operation": "aten::softmax",
+          "keyword_arguments": {},
+          "count": 36
+        },
+        "b8": {
+          "arguments": [
+            {
+              "device": "cuda",
+              "dtype": "torch.float32",
+              "shape": [
+                8,
+                32,
+                286,
+                286
+              ],
+              "stride": [
+                2617472,
+                81796,
+                286,
+                1
+              ]
+            },
+            -1
+          ],
+          "aten_operation": "aten::softmax",
+          "keyword_arguments": {},
+          "count": 36
+        }
+      },
+      "operation": "softmax",
+      "input_per_unit": [
+        32,
+        286,
+        286
+      ],
+      "dim": -1,
+      "output_dtype": "torch.float32"
+    },
+    {
+      "id": "lingbot_exact_source_softmax_b9a9170819cf",
+      "source_operation": "aten::softmax",
+      "layout": "contiguous",
+      "dtype": "torch.float32",
+      "m_per_request": 1,
+      "source_observed_count": 360,
+      "source_entries": {
+        "b1": {
+          "arguments": [
+            {
+              "device": "cuda",
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                32,
+                51,
+                337
+              ],
+              "stride": [
+                549984,
+                17187,
+                337,
+                1
+              ]
+            },
+            -1
+          ],
+          "aten_operation": "aten::softmax",
+          "keyword_arguments": {},
+          "count": 360
+        },
+        "b8": {
+          "arguments": [
+            {
+              "device": "cuda",
+              "dtype": "torch.float32",
+              "shape": [
+                8,
+                32,
+                51,
+                337
+              ],
+              "stride": [
+                549984,
+                17187,
+                337,
+                1
+              ]
+            },
+            -1
+          ],
+          "aten_operation": "aten::softmax",
+          "keyword_arguments": {},
+          "count": 360
+        }
+      },
+      "operation": "softmax",
+      "input_per_unit": [
+        32,
+        51,
+        337
+      ],
+      "dim": -1,
+      "output_dtype": "torch.float32"
+    },
+    {
+      "id": "lingbot_exact_source_mean_44fdbdb77ca5",
+      "source_operation": "aten::mean",
+      "layout": "contiguous",
+      "dtype": "torch.float32",
+      "m_per_request": 1,
+      "source_observed_count": 730,
+      "source_entries": {
+        "b1": {
+          "arguments": [
+            {
+              "device": "cuda",
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                51,
+                768
+              ],
+              "stride": [
+                39168,
+                768,
+                1
+              ]
+            },
+            [
+              -1
+            ],
+            true
+          ],
+          "aten_operation": "aten::mean",
+          "keyword_arguments": {},
+          "count": 730
+        },
+        "b8": {
+          "arguments": [
+            {
+              "device": "cuda",
+              "dtype": "torch.float32",
+              "shape": [
+                8,
+                51,
+                768
+              ],
+              "stride": [
+                39168,
+                768,
+                1
+              ]
+            },
+            [
+              -1
+            ],
+            true
+          ],
+          "aten_operation": "aten::mean",
+          "keyword_arguments": {},
+          "count": 730
+        }
+      },
+      "operation": "mean",
+      "input_per_unit": [
+        51,
+        768
+      ],
+      "dim": -1,
+      "keepdim": true
+    }
+  ],
+  "measurements_complete": false,
+  "corrected_actual_trace_precision_verified": true,
+  "builder_sources_sha256": {
+    "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/scripts/build_lingbot_corrected_operator_cases.py": "885107eddf1a37d58754189e2147968088805827a577ccb7e07ca4a641d2c0de",
+    "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/scripts/build_lingbot_exact_linear_cases.py": "66662424d1f728c1d05791bcd3d46ea31ed55d2cd31462cf0b13c37df7b71dd5",
+    "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/scripts/build_lingbot_exact_remaining_cases.py": "7538e15f146944bc9acc72237d02cc79ad1c9a9e647ea04a10f7a9b9f06bc7bf"
+  },
+  "source": {
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_traces001/b1.json": "9f106abe9153774f955bdbd3c6285d7d0cad6951390ca5eefcda6f4a3210a275",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_traces001/b8.json": "084233fd238c1c33c72212ec5779ebc5135714428040cc70754fb2422f2fe518"
+  }
+}

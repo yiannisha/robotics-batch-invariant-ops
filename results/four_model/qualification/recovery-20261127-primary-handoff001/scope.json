@@ -1,0 +1,13 @@
+{
+  "status": "guarded_future_launch_waiter_only_not_primary_measurements",
+  "prescribed_paired_starts": 2500,
+  "prescribed_episodes": 20000,
+  "waits_for_actual_full600_diagnostic_and_operator_audits": true,
+  "rechecks_source_hashes_qualification_gpu_and_storage": true,
+  "terminates_owned_study_on_low_storage_or_changed_sources": true,
+  "no_automatic_restart": true,
+  "ancillary_timing_and_history_recovery_not_launch_gates": true,
+  "primary_paired_study_started": false,
+  "independent_episode_audit_complete": false,
+  "full_campaign_complete": false
+}

@@ -1,0 +1,36 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "lift_pot",
+    "seed": 300050,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    "instruction": "Lift the gray kitchenpot with rounded edges with both arms",
+    "canonical": {
+      "observation_sha256": "fe6c2578564b2c5d27e9e7f6f86bcbca2ed32940b0b92dcc20f44d5cdf4e9d91",
+      "physics_sha256": "ba5de334cd82b095301a688e35c6f2c3d0d7849094251634c3eed553dca687a5",
+      "rng_sha256": "7309c1f56b26dfffb553528e57807adab992c8c9d2d048f8255dc982cc93eee4",
+      "task_state_sha256": "8f198062fc4eb6843e82f39a92d9bc587f26a1f7506d4256eaf9872e4cab73a7",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 400,
+        "eval_success": false,
+        "instruction": "Lift the gray kitchenpot with rounded edges with both arms"
+      },
+      "raw_frame": "frames/53f9413fde2adb7068be9fcfddf63f6b3f72cc6367436a611ab0e0e7d8ee711e.pt.gz"
+    }
+  }
+}

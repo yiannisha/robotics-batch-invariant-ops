@@ -1,0 +1,69 @@
+{
+  "status": "completed_diagnostic_files_independently_rehashed_and_records_recounted",
+  "files": {
+    "accepted_diagnostic_ready001.json": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_diagnostic001/accepted_diagnostic_ready001.json",
+      "sha256": "480ee38fe1856c342e34baceddda16ee348e85dc84ecd1fed5017b6df64b6ced",
+      "bytes": 558
+    },
+    "audit.launch.json": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_diagnostic001/audit.launch.json",
+      "sha256": "ec011327b6387b6c9f2e514768d2e181cdb16aaef2804aff70e0812c888211a8",
+      "bytes": 1176
+    },
+    "audit.log": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_diagnostic001/audit.log",
+      "sha256": "ee688dc5f5ae0aca65865c9afd3d8f199f2525463fc2c992fe6baf2082119601",
+      "bytes": 2375
+    },
+    "diagnostic.launch.json": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_diagnostic001/diagnostic.launch.json",
+      "sha256": "9237328124f4f4eaf74e28547f7990011b9398fda5b74d397e6fc0fee15196db",
+      "bytes": 969
+    },
+    "diagnostic.log": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_diagnostic001/diagnostic.log",
+      "sha256": "b2bc05c6238132e5302cdc6255526764deb43c163eab75e679739c928972a704",
+      "bytes": 946958
+    },
+    "independent_diagnostic_audit001.json": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_diagnostic001/independent_diagnostic_audit001.json",
+      "sha256": "ee688dc5f5ae0aca65865c9afd3d8f199f2525463fc2c992fe6baf2082119601",
+      "bytes": 2375
+    },
+    "invariance.jsonl.gz": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_diagnostic001/invariance.jsonl.gz",
+      "sha256": "641e2a1ad1764b39c8929679477cba45d5dd56ebd51e1e8503200429a59d3182",
+      "bytes": 25759361
+    },
+    "invariance.jsonl.gz.runtime.json": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_diagnostic001/invariance.jsonl.gz.runtime.json",
+      "sha256": "27e96854c3b08af8ce388b557409ab55258d9ff5dc258064e25c67d50734d61c",
+      "bytes": 8061
+    },
+    "launch_scope.json": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_diagnostic001/launch_scope.json",
+      "sha256": "51ebd42bc2bc3b8f2ac4876f8f30cf132c586c3f0ec9ce579d300ab7f3c7155f",
+      "bytes": 1649
+    },
+    "singleton_fidelity.jsonl.gz": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_diagnostic001/singleton_fidelity.jsonl.gz",
+      "sha256": "1ebca5841597bcd2c0e7073f04df9a693e69b31eeca594336fedb348f529a537",
+      "bytes": 680264
+    }
+  },
+  "arrangement_counts": {
+    "native": 23400,
+    "batch_invariant": 23400
+  },
+  "nonexact_outputs": {
+    "native": 22200,
+    "batch_invariant": 0
+  },
+  "singleton_fidelity_records": 600,
+  "audit_status": "complete_four_model_diagnostic_independently_verified",
+  "arithmetic_reexecuted_by_this_retention_check": false,
+  "operator_qualification_complete": false,
+  "primary_paired_study_started": false,
+  "full_model_campaign_complete": false
+}

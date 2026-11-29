@@ -1,0 +1,26 @@
+{
+  "status": "matched_input_retained_recovery_rejected_at_repeated_expert_eligibility",
+  "task": "place_phone_stand",
+  "seed": 200001,
+  "initial_match_sha256": "03a81cb023f7f6dfd15446d33900843869b14e862bc0e29fbb3758bc1418bd24",
+  "raw_files_sha256": {
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/model_free_initial_seed_search001/attempts/place_phone_stand/heldout/200001/result.json": "da47c224157134fc742904deb9f08a72eaa5812fd154c0948d8dc656dbbab7f0",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/model_free_initial_seed_search001/prepared_candidates/504295a76656c1bf9477a37b1798006753697b6dc492569a9d0317e8dfcaa88e.pt.gz": "03a81cb023f7f6dfd15446d33900843869b14e862bc0e29fbb3758bc1418bd24",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/matched_initial_place_phone001/candidate_lock.json": "882d597a8c28fd3770b402269789bf561515daf51a65d77fee5f74680a0d2759",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/matched_initial_place_phone001/episodes/place_phone_stand/heldout-0/expert_seeds.jsonl": "ff7694f617b06b065cab62e9c2792836056924ba761df81f08e21f276ea31241",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/matched_initial_place_phone001/episodes/place_phone_stand/heldout-0/stderr.log": "291b9bb7041554098e2f74bd4c37da147306f5fe51f85c2476f52df9cff44ce7",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/matched_initial_place_phone001/episodes/place_phone_stand/heldout-0/stdout.log": "f3b45421c98948d69f00dbbba748d91474b0add989e469a54e6dad379c55e5d8",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/matched_initial_place_phone_recovery001.preflight.json": "1b273ee5c014cd4721556ed37677e7c39d2990f39cb07116f1eab75142f14c37",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/matched_initial_place_phone_recovery001.producer.launch.json": "f812ff3d6b70b19244886072254e0de369126c450ed15fb121936e7909996e5d",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/matched_initial_place_phone_recovery001.producer.log": "b3f8f5b7e05e2ad1f698bab6412b14921248380c62ff087633cc58b41031a85d",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/matched_initial_place_phone_recovery001.producer.terminal.json": "56296949d3a02e635b050fd6b4762f0f0b52c23d05b925203095f7daf8e19027",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/matched_initial_place_phone_recovery001.py": "5ff04eb6cf8e83b384cedd22c4290565d2c6fa98f19f0f7db789756956804926",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/matched_initial_place_phone_recovery001.supervisor.launch.json": "32f5f2dd1ddcbc4948a367daecbadceb1f996d108ac3cd18c986fab9f52440b6",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/matched_initial_place_phone_recovery001.supervisor.log": "b992063df7dbb0ebb62bdfd814544f49442e838f955edb7b3fb3104167832d91"
+  },
+  "repeated_expert_eligible": false,
+  "primary_benchmark": false,
+  "historical_trajectory_equivalence_claimed": false,
+  "additional_episode_accepted": false,
+  "full_campaign_complete": false
+}

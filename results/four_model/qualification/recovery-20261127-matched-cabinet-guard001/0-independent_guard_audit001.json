@@ -1,0 +1,100 @@
+{
+  "status": "guarded_historical_request_bytes_independently_verified",
+  "candidate_lock_sha256": "7c3ea705c46d3262d932faf55085116e40ce246d34a17a6ccbc3ee05660de341",
+  "historical_authorities": {
+    "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/results/four_model/current_evidence/lingbot_full200_native_corpus_independent_audit.json": "24d67091b45b1987e0410993a3daac57404f32c712bc4fff8581b2a8037ed267",
+    "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/results/four_model/current_evidence/lingbot_native_corpus_partial_audit.json": "b3134e2aece77a3ad009498186fa5f31552c46d2a79e7a3a992cf3e89434eaa5"
+  },
+  "forward_attempt_records": 6,
+  "recovered_unique_containers": 6,
+  "all_forward_inputs_have_byte_exact_prior_authority": true,
+  "new_prepared_input_identities_introduced_by_forwarding": 0,
+  "request_files_sha256": {
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/matched_initial_cabinet001/requests/5df41e927a5ed21adaded32d39e3e16761c477be07849ae867c9e1aeb8d649bc.pt.gz": "8207b038d61d865e9771b35a3ade48f9ba3b56287d0189c5a92db67969c49aa5",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/matched_initial_cabinet001/requests/824f0253d47d8eb00bd5b8789b4f34868b7cd9ea052c2925ae4d3fb00f97e9a2.pt.gz": "6e4fae9e5a7cd210d9cedaf937cbc223b43e35c403bde081afb9287a0879a251",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/matched_initial_cabinet001/requests/acd285a5ad8ee556779911c0fbd9997561a7eddac47df8b5dfb42ad2a2854363.pt.gz": "661f0428ae944aa0c448455ab9ff97d17af43d49686861c4d15291cad4332882",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/matched_initial_cabinet001/requests/e5a16f97dde76a89df0b7b49de3c515e265b9c504331b8e04afb7011fc0ca951.pt.gz": "0031325c39b0f4fdebe7c56135c877a4cd60a0002ca2c4c1f8faf7846afd32e6",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/matched_initial_cabinet001/requests/aa9b5844407bd1876121630e0c6b5042fe5df7441a5b740a1a6041bcae38bb18.pt.gz": "ef6103b15da2b5aff768f4fdccb8f5287df0bc8fcc7fb238d72840b7b08f1ff5",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/matched_initial_cabinet001/requests/b0c307efd9bd8fbf523cfca138beb987336706a0c69599e9f00f77227172ddd6.pt.gz": "112e7833226d7d4cf68d0634cba6da245c4a9e1f30f3da696f076b34e21bb267"
+  },
+  "verified_forward_inputs": [
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/matched_initial_cabinet001/prepared_candidates/5df41e927a5ed21adaded32d39e3e16761c477be07849ae867c9e1aeb8d649bc.pt.gz",
+      "sha256": "8207b038d61d865e9771b35a3ade48f9ba3b56287d0189c5a92db67969c49aa5",
+      "prepared_input_identity": "933bff59bd0847c645c73e7d532384e5fd8c9e28f0d2b047cdaebe0f6c2128cf",
+      "original_authorities": [
+        {
+          "original_path": "/scratch/hadjiyiannis_3_gmail_com/pi0-libero/four-model-campaign/replay/lingbot-robotwin-campaign-002/requests/5df41e927a5ed21adaded32d39e3e16761c477be07849ae867c9e1aeb8d649bc.pt.gz",
+          "original_sha256": "8207b038d61d865e9771b35a3ade48f9ba3b56287d0189c5a92db67969c49aa5",
+          "authority_sha256": "24d67091b45b1987e0410993a3daac57404f32c712bc4fff8581b2a8037ed267"
+        }
+      ]
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/matched_initial_cabinet001/prepared_candidates/824f0253d47d8eb00bd5b8789b4f34868b7cd9ea052c2925ae4d3fb00f97e9a2.pt.gz",
+      "sha256": "6e4fae9e5a7cd210d9cedaf937cbc223b43e35c403bde081afb9287a0879a251",
+      "prepared_input_identity": "8c957d8799c286786d4040b07f4140fefb5491bcd467f9abc628e9be04c98680",
+      "original_authorities": [
+        {
+          "original_path": "/scratch/hadjiyiannis_3_gmail_com/pi0-libero/four-model-campaign/replay/lingbot-robotwin-campaign-002/requests/824f0253d47d8eb00bd5b8789b4f34868b7cd9ea052c2925ae4d3fb00f97e9a2.pt.gz",
+          "original_sha256": "6e4fae9e5a7cd210d9cedaf937cbc223b43e35c403bde081afb9287a0879a251",
+          "authority_sha256": "24d67091b45b1987e0410993a3daac57404f32c712bc4fff8581b2a8037ed267"
+        }
+      ]
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/matched_initial_cabinet001/prepared_candidates/acd285a5ad8ee556779911c0fbd9997561a7eddac47df8b5dfb42ad2a2854363.pt.gz",
+      "sha256": "661f0428ae944aa0c448455ab9ff97d17af43d49686861c4d15291cad4332882",
+      "prepared_input_identity": "368814678a823441e674d8dda9fc13716050294ed4995115ba161f35c70cdcd5",
+      "original_authorities": [
+        {
+          "original_path": "/scratch/hadjiyiannis_3_gmail_com/pi0-libero/four-model-campaign/replay/lingbot-robotwin-campaign-002/requests/acd285a5ad8ee556779911c0fbd9997561a7eddac47df8b5dfb42ad2a2854363.pt.gz",
+          "original_sha256": "661f0428ae944aa0c448455ab9ff97d17af43d49686861c4d15291cad4332882",
+          "authority_sha256": "24d67091b45b1987e0410993a3daac57404f32c712bc4fff8581b2a8037ed267"
+        }
+      ]
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/matched_initial_cabinet001/prepared_candidates/e5a16f97dde76a89df0b7b49de3c515e265b9c504331b8e04afb7011fc0ca951.pt.gz",
+      "sha256": "0031325c39b0f4fdebe7c56135c877a4cd60a0002ca2c4c1f8faf7846afd32e6",
+      "prepared_input_identity": "5b4680cd7598d6bbdbfa5fae7e3dac0c20a2992279751fcbbbcf6df65e84f63c",
+      "original_authorities": [
+        {
+          "original_path": "/scratch/hadjiyiannis_3_gmail_com/pi0-libero/four-model-campaign/replay/lingbot-robotwin-campaign-002/requests/e5a16f97dde76a89df0b7b49de3c515e265b9c504331b8e04afb7011fc0ca951.pt.gz",
+          "original_sha256": "0031325c39b0f4fdebe7c56135c877a4cd60a0002ca2c4c1f8faf7846afd32e6",
+          "authority_sha256": "24d67091b45b1987e0410993a3daac57404f32c712bc4fff8581b2a8037ed267"
+        }
+      ]
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/matched_initial_cabinet001/prepared_candidates/aa9b5844407bd1876121630e0c6b5042fe5df7441a5b740a1a6041bcae38bb18.pt.gz",
+      "sha256": "ef6103b15da2b5aff768f4fdccb8f5287df0bc8fcc7fb238d72840b7b08f1ff5",
+      "prepared_input_identity": "5fb2aaae8bcbe6008606b319b07b9ac752086bbbbecbf1949a6083847dadf6a7",
+      "original_authorities": [
+        {
+          "original_path": "/scratch/hadjiyiannis_3_gmail_com/pi0-libero/four-model-campaign/replay/lingbot-robotwin-campaign-002/requests/aa9b5844407bd1876121630e0c6b5042fe5df7441a5b740a1a6041bcae38bb18.pt.gz",
+          "original_sha256": "ef6103b15da2b5aff768f4fdccb8f5287df0bc8fcc7fb238d72840b7b08f1ff5",
+          "authority_sha256": "24d67091b45b1987e0410993a3daac57404f32c712bc4fff8581b2a8037ed267"
+        }
+      ]
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/matched_initial_cabinet001/prepared_candidates/b0c307efd9bd8fbf523cfca138beb987336706a0c69599e9f00f77227172ddd6.pt.gz",
+      "sha256": "112e7833226d7d4cf68d0634cba6da245c4a9e1f30f3da696f076b34e21bb267",
+      "prepared_input_identity": "f71de18d3e7257d8976005d77c72cbaff947034974df5368c0bdac06a9d6644c",
+      "original_authorities": [
+        {
+          "original_path": "/scratch/hadjiyiannis_3_gmail_com/pi0-libero/four-model-campaign/replay/lingbot-robotwin-campaign-002/requests/b0c307efd9bd8fbf523cfca138beb987336706a0c69599e9f00f77227172ddd6.pt.gz",
+          "original_sha256": "112e7833226d7d4cf68d0634cba6da245c4a9e1f30f3da696f076b34e21bb267",
+          "authority_sha256": "24d67091b45b1987e0410993a3daac57404f32c712bc4fff8581b2a8037ed267"
+        }
+      ]
+    }
+  ],
+  "forward_ledger_sha256": "31381ab0545ca7726cbef6758634d5f34f89a90022f9ee5bcc261d90c3ec5ecd",
+  "auditor_sha256": "bc676e41b039f2154c03c9f6f4b512de8a299eb9ee2d1376662ba458d70f8676",
+  "primary_corrected_inference_evaluated": false,
+  "historical_trajectory_equivalence_claimed": false,
+  "complete_historical_exposure_coverage": false,
+  "primary_paired_stability_measured": false
+}

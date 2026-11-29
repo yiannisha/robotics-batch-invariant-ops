@@ -1,0 +1,18 @@
+{
+  "pid": 1613670,
+  "start_ticks": "53401105",
+  "command": [
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/envs/lingbot/bin/python",
+    "-m",
+    "scripts.build_lingbot_campaign_replay_manifest",
+    "--directory",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/replay/native_source_reselected_full200_001",
+    "--audit",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/replay/native_source_reselected_full200_001/independent_audit001.json",
+    "--output",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/campaign/recovered_full200_inputs001"
+  ],
+  "observed_utc": "2026-11-27T05:36:27.323375+00:00",
+  "neural_inference_executed": false,
+  "stage_complete": false
+}

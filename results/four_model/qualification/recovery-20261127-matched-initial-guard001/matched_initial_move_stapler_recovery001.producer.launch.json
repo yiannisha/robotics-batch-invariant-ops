@@ -1,0 +1,30 @@
+{
+  "pid": 3486500,
+  "start_ticks": "54988657",
+  "command": [
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/envs/lingbot/bin/python",
+    "-m",
+    "scripts.recover_lingbot_matched_initial_source_v2",
+    "--source",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/lingbot-vla2",
+    "--checkpoint",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/assets/lingbot_vla2/checkpoints/global_step_50000/hf_ckpt",
+    "--qwen-metadata",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/assets/lingbot_qwen_metadata",
+    "--robotwin-source",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/robotwin",
+    "--robotwin-python",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/envs/robotwin/bin/python",
+    "--qualification-union",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/native_guarded_tf32_on001/qualification_snapshots/646c7ab388a6aad37e14b02d78a783a71900c349da99a9221de250bc8bf7b3f0.json",
+    "--matched-initial-result",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/model_free_initial_seed_search001/attempts/move_stapler_pad/heldout/200002/result.json",
+    "--output",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/history_recovery/matched_initial_move_stapler001",
+    "--historical-authority",
+    "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/results/four_model/current_evidence/lingbot_full200_native_corpus_independent_audit.json",
+    "--historical-authority",
+    "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/results/four_model/current_evidence/lingbot_native_corpus_partial_audit.json"
+  ],
+  "utc": "2026-11-27T10:01:02.840883+00:00"
+}

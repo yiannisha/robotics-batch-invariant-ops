@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/scripts/qualify_rdt_source_matrix_ops_v2.py", line 533, in <module>
+    main()
+  File "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/scripts/qualify_rdt_source_matrix_ops_v2.py", line 453, in main
+    target_left=canonical_target(target_left,"left")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/scripts/qualify_rdt_source_matrix_ops_v2.py", line 449, in canonical_target
+    result=torch.empty_strided(value.shape,config[f"source_{which}_stride_b1"],device=value.device,dtype=value.dtype)
+                                           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'source_left_stride_b1'

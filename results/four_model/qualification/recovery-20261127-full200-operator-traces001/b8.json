@@ -1,0 +1,1215 @@
+{
+  "schema_version": 2,
+  "tf32_matmul": false,
+  "tf32_cudnn": false,
+  "adapter": "scripts.model_invariance.adapters.lingbot_robotwin_exact_v2",
+  "adapter_execution_configuration": {
+    "checkpoint_revision": "0451855729ec904f970600e0aec8b84661423afe",
+    "suite": "robotwin_released_50",
+    "precision": "official_constructor_dtype_then_fp32",
+    "flow_steps": 10,
+    "action_chunk_size": 50,
+    "model_action_dim": 55,
+    "language_tokens": 72,
+    "deterministic_moe": "deterministic_token_choice_moe_shared_native_invariant",
+    "tf32": false,
+    "released_atomic_moe_baseline": "separate_nonrepeatable_supplement",
+    "vision_shape_cache": "cleared_each_inference",
+    "output_domains": [
+      "normalized_55",
+      "official_physical_14"
+    ]
+  },
+  "implementation": "native",
+  "batch_size": 8,
+  "request_ids": [
+    "lingbot-robotwin/lift_pot/100000/frame-0/noise-0",
+    "lingbot-robotwin/lift_pot/100000/frame-106/noise-0",
+    "lingbot-robotwin/lift_pot/100002/frame-0/noise-0",
+    "lingbot-robotwin/lift_pot/100002/frame-104/noise-0",
+    "lingbot-robotwin/hanging_mug/100000/frame-0/noise-0",
+    "lingbot-robotwin/hanging_mug/100000/frame-305/noise-0",
+    "lingbot-robotwin/hanging_mug/100001/frame-0/noise-0",
+    "lingbot-robotwin/hanging_mug/100001/frame-899/noise-0"
+  ],
+  "replay_manifest_sha256": "0ad9cd33cea66f70c54206998af47abf0005f9a13f97688d364b4b89d1d8c540",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "torch": "2.8.0+cu128",
+  "driver_sha256": "b43d8bbb6eb44f3ed9099115d534979a9972ac8a10d941fbba8411a69d322000",
+  "operations": [
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            1536,
+            4096
+          ],
+          "stride": [
+            4096,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            2560,
+            4096
+          ],
+          "stride": [
+            4096,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            2560
+          ],
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 4
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            1536,
+            4096
+          ],
+          "stride": [
+            4096,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            4096,
+            4096
+          ],
+          "stride": [
+            4096,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            4096
+          ],
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 4
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            3,
+            8,
+            64,
+            1
+          ],
+          "stride": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            3,
+            8,
+            1,
+            286
+          ],
+          "stride": [
+            2288,
+            286,
+            286,
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::matmul",
+      "keyword_arguments": {},
+      "count": 36
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            3,
+            8,
+            64,
+            1
+          ],
+          "stride": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            3,
+            8,
+            1,
+            51
+          ],
+          "stride": [
+            408,
+            51,
+            51,
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::matmul",
+      "keyword_arguments": {},
+      "count": 360
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            408,
+            704
+          ],
+          "stride": [
+            704,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            768,
+            704
+          ],
+          "stride": [
+            704,
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 360
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            408,
+            768
+          ],
+          "stride": [
+            768,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            32,
+            768
+          ],
+          "stride": [
+            768,
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 360
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            408,
+            768
+          ],
+          "stride": [
+            768,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            704,
+            768
+          ],
+          "stride": [
+            768,
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 720
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            6144,
+            1024
+          ],
+          "stride": [
+            1024,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            1024,
+            1024
+          ],
+          "stride": [
+            1024,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            1024
+          ],
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 24
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            6144,
+            1024
+          ],
+          "stride": [
+            1024,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            3072,
+            1024
+          ],
+          "stride": [
+            1024,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            3072
+          ],
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 24
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            6144,
+            1024
+          ],
+          "stride": [
+            1024,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            4096,
+            1024
+          ],
+          "stride": [
+            1024,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            4096
+          ],
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 24
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            6144,
+            4096
+          ],
+          "stride": [
+            4096,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            1024,
+            4096
+          ],
+          "stride": [
+            4096,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            1024
+          ],
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 24
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            286,
+            2560
+          ],
+          "stride": [
+            732160,
+            2560,
+            1
+          ]
+        },
+        [
+          -1
+        ],
+        true
+      ],
+      "aten_operation": "aten::mean",
+      "keyword_arguments": {},
+      "count": 73
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            286,
+            2560
+          ],
+          "stride": [
+            732160,
+            2560,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            1024,
+            2560
+          ],
+          "stride": [
+            2560,
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 72
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            286,
+            2560
+          ],
+          "stride": [
+            732160,
+            2560,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            4096,
+            2560
+          ],
+          "stride": [
+            2560,
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 36
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            286,
+            2560
+          ],
+          "stride": [
+            732160,
+            2560,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            9728,
+            2560
+          ],
+          "stride": [
+            2560,
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 72
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            286,
+            32,
+            128
+          ],
+          "stride": [
+            1171456,
+            4096,
+            128,
+            1
+          ]
+        },
+        [
+          -1
+        ],
+        true
+      ],
+      "aten_operation": "aten::mean",
+      "keyword_arguments": {},
+      "count": 36
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            286,
+            4096
+          ],
+          "stride": [
+            1171456,
+            4096,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            2560,
+            4096
+          ],
+          "stride": [
+            4096,
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 36
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            286,
+            8,
+            128
+          ],
+          "stride": [
+            292864,
+            1024,
+            128,
+            1
+          ]
+        },
+        [
+          -1
+        ],
+        true
+      ],
+      "aten_operation": "aten::mean",
+      "keyword_arguments": {},
+      "count": 36
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            286,
+            9728
+          ],
+          "stride": [
+            2782208,
+            9728,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            2560,
+            9728
+          ],
+          "stride": [
+            9728,
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 36
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            32,
+            2560
+          ],
+          "stride": [
+            81920,
+            2560,
+            1
+          ]
+        },
+        [
+          1
+        ]
+      ],
+      "aten_operation": "aten::mean",
+      "keyword_arguments": {},
+      "count": 4
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            32,
+            286,
+            286
+          ],
+          "stride": [
+            2617472,
+            81796,
+            286,
+            1
+          ]
+        },
+        -1
+      ],
+      "aten_operation": "aten::softmax",
+      "keyword_arguments": {},
+      "count": 36
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            32,
+            51,
+            337
+          ],
+          "stride": [
+            549984,
+            17187,
+            337,
+            1
+          ]
+        },
+        -1
+      ],
+      "aten_operation": "aten::softmax",
+      "keyword_arguments": {},
+      "count": 360
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            50,
+            1536
+          ],
+          "stride": [
+            76800,
+            1536,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            768,
+            1536
+          ],
+          "stride": [
+            1536,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            768
+          ],
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 10
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            50,
+            55
+          ],
+          "stride": [
+            2750,
+            55,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            768,
+            55
+          ],
+          "stride": [
+            55,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            768
+          ],
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 10
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            50,
+            768
+          ],
+          "stride": [
+            38400,
+            768,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            768,
+            768
+          ],
+          "stride": [
+            768,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            768
+          ],
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 10
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            50,
+            768
+          ],
+          "stride": [
+            39168,
+            768,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            55,
+            768
+          ],
+          "stride": [
+            768,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            55
+          ],
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 10
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            51,
+            4096
+          ],
+          "stride": [
+            208896,
+            4096,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            768,
+            4096
+          ],
+          "stride": [
+            4096,
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 360
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            51,
+            768
+          ],
+          "stride": [
+            39168,
+            768,
+            1
+          ]
+        },
+        [
+          -1
+        ],
+        true
+      ],
+      "aten_operation": "aten::mean",
+      "keyword_arguments": {},
+      "count": 730
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            51,
+            768
+          ],
+          "stride": [
+            39168,
+            768,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            1024,
+            768
+          ],
+          "stride": [
+            768,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            1024
+          ],
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 720
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            51,
+            768
+          ],
+          "stride": [
+            39168,
+            768,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            4096,
+            768
+          ],
+          "stride": [
+            768,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            4096
+          ],
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 360
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            5120
+          ],
+          "stride": [
+            5120,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            2560,
+            5120
+          ],
+          "stride": [
+            5120,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            2560
+          ],
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 2
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            55
+          ],
+          "stride": [
+            55,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            768,
+            55
+          ],
+          "stride": [
+            55,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            768
+          ],
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 10
+    },
+    {
+      "arguments": [
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            8,
+            768
+          ],
+          "stride": [
+            768,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            768,
+            768
+          ],
+          "stride": [
+            768,
+            1
+          ]
+        },
+        {
+          "device": "cuda",
+          "dtype": "torch.float32",
+          "shape": [
+            768
+          ],
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "aten_operation": "aten::linear",
+      "keyword_arguments": {},
+      "count": 1440
+    }
+  ],
+  "mask_capture_extension_sha256": "728548894b45d5d4e153cbaea4b1754fa728d7a871d24fe3e76776cb5e1b33c9",
+  "attention_masks_losslessly_captured": true
+}

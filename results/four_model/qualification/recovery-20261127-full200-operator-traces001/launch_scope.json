@@ -1,0 +1,15 @@
+{
+  "manifest": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/campaign/recovered_full200_inputs001/replay_manifest.json",
+  "manifest_sha256": "0ad9cd33cea66f70c54206998af47abf0005f9a13f97688d364b4b89d1d8c540",
+  "source_sha256": {
+    "scripts/trace_model_operator_shapes_with_masks_v2.py": "728548894b45d5d4e153cbaea4b1754fa728d7a871d24fe3e76776cb5e1b33c9",
+    "scripts/trace_model_operator_shapes_v2.py": "b43d8bbb6eb44f3ed9099115d534979a9972ac8a10d941fbba8411a69d322000",
+    "scripts/build_lingbot_corrected_operator_cases.py": "885107eddf1a37d58754189e2147968088805827a577ccb7e07ca4a641d2c0de",
+    "scripts/model_invariance/adapters/lingbot_robotwin_exact_v2.py": "c757a9592ddf5e52737acf734c50f71a44966bcae13726e6834dae4efb5ca5b0",
+    "scripts/model_invariance/adapters/lingbot_robotwin_exact.py": "2741c85f046d99d3a505cec6fce50acff2d22a72abb935a7a88e0ef881bc629b",
+    "batch_invariant_ops/batch_invariant_ops.py": "28a2f0333b97b323f772ecb5509be24cbf7a3906a9b6d6518e9830e910b323de"
+  },
+  "diagnostic_only": true,
+  "numerical_qualification_complete": false,
+  "primary_paired_study_started": false
+}

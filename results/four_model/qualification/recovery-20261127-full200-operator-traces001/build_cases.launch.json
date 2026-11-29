@@ -1,0 +1,17 @@
+{
+  "pid": 1673802,
+  "start_ticks": "53416665",
+  "command": [
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/envs/lingbot/bin/python",
+    "-m",
+    "scripts.build_lingbot_corrected_operator_cases",
+    "--b1",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_traces001/b1.json",
+    "--b8",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_traces001/b8.json",
+    "--output",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_traces001/cases"
+  ],
+  "started_utc": "2026-11-27T05:39:02.917679+00:00",
+  "completed": false
+}

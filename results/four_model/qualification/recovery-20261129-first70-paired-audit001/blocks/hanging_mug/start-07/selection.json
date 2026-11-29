@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "hanging_mug",
+    "seed": 300008,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "039_mug/base4",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "instruction": "Grab the mug with rounded bottom and handle on the table, rotate it, set it down in the middle, then hang it onto the medium-sized rack.",
+    "canonical": {
+      "observation_sha256": "f374e0c168ad3374fe1a06b997c005997bdcec135fb1ac729072df789ebbe63b",
+      "physics_sha256": "913425123b9b66fb783edf994f1859bfe194ab4e6ea896aeb4f69550ddebc9a5",
+      "rng_sha256": "4d14e35d4a625a4fb6f7a44e9461ec41c6b137f1111ac960f326d878231cc3bd",
+      "task_state_sha256": "ef0d7541c37e0cbb2bcb8a546c5be31e7d1cba75e1638efb5031007b73bcb031",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 900,
+        "eval_success": false,
+        "instruction": "Grab the mug with rounded bottom and handle on the table, rotate it, set it down in the middle, then hang it onto the medium-sized rack."
+      },
+      "raw_frame": "frames/9aa28652b552296c4ad4cb71bad5cf2a323042320b4cdbbdd793617498ba6667.pt.gz"
+    }
+  }
+}

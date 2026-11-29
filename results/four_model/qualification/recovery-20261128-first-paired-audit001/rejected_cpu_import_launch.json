@@ -1,0 +1,23 @@
+{
+  "pid": 1111079,
+  "start_ticks": "65945922",
+  "command": [
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/envs/lingbot/bin/python",
+    "-m",
+    "scripts.audit_lingbot_paired_study_bound_v2",
+    "--directory",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001",
+    "--qualification-union",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/qualification/rigid_qualified_union033.json",
+    "--source",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/lingbot-vla2",
+    "--checkpoint",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/assets/lingbot_vla2/checkpoints/global_step_50000/hf_ckpt",
+    "--qwen-metadata",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/assets/lingbot_qwen_metadata",
+    "--output",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress001/independent_audit.json"
+  ],
+  "partial_cohort_audit": true,
+  "neural_inference": false
+}

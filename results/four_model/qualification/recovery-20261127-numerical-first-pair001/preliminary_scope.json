@@ -1,0 +1,24 @@
+{
+  "status": "preliminary_first_pair_raw_prefix_recounted_not_full_diagnostic_acceptance",
+  "request_noise_pairs": 1,
+  "prescribed_pairs": 600,
+  "raw_prefix_sha256": "8166cbadee4892ba060102387201a25c66f1ce6c22d51313f714925aa6e81f2d",
+  "full_diagnostic_independently_verified": false,
+  "paired_simulator_evidence": false,
+  "modes": {
+    "native": {
+      "arrangements": 39,
+      "output_nonexact": 37,
+      "arrangements_with_nonexact_recorded_stage": 37,
+      "max_output_absolute_error": 0.0032764673233032227,
+      "max_output_rmse": 0.00013489147795444387
+    },
+    "batch_invariant": {
+      "arrangements": 39,
+      "output_nonexact": 0,
+      "arrangements_with_nonexact_recorded_stage": 0,
+      "max_output_absolute_error": 0.0,
+      "max_output_rmse": 0.0
+    }
+  }
+}

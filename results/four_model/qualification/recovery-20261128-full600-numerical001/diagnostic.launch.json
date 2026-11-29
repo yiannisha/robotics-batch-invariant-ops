@@ -1,0 +1,29 @@
+{
+  "pid": 1739615,
+  "start_ticks": "53434030",
+  "command": [
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/envs/lingbot/bin/python",
+    "-m",
+    "scripts.run_model_replay_invariance",
+    "--adapter",
+    "scripts.model_invariance.adapters.lingbot_robotwin_exact_v2",
+    "--manifest",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/campaign/recovered_full200_inputs001/replay_manifest.json",
+    "--output",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_diagnostic001/invariance.jsonl.gz",
+    "--fidelity-output",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_diagnostic001/singleton_fidelity.jsonl.gz",
+    "--split",
+    "diagnostic",
+    "--batch-sizes",
+    "1",
+    "2",
+    "4",
+    "8",
+    "16",
+    "32",
+    "--fail-on-invariant-violation"
+  ],
+  "completed": false,
+  "started_utc": "2026-11-27T05:41:56.567587+00:00"
+}

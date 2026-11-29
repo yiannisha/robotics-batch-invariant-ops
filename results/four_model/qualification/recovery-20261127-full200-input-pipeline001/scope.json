@@ -1,0 +1,23 @@
+{
+  "status": "queued_operational_sources_and_launch_receipts_preserved_only",
+  "utc": "2026-11-27T02:42:53.641129+00:00",
+  "files_sha256": {
+    "prepare_full200_inputs_after_audit001.py": "d8f97f9aa51b662f2660bcfed2efb34d9dbb7461e1d91a51fa879a0b33f369f6",
+    "trace_after_full200_inputs001.py": "073c1a64bb2712352c6a0cbb2e821c6f420f001f811e4f764edec18fb9ffcd32",
+    "trace_after_full200_inputs001.launch.json": "a58e487ee7825bd9bd0f17a8444514c5b8b58d52e5f44c15cd8761a88f5df37b",
+    "trace_after_full200_inputs001.superseded.json": "34e33dfdcb016a769866d55cef5b9b42bf122d1775450c60a10e28ffdd1aadd4",
+    "trace_after_full200_inputs002.py": "f03fe932ae9870593f669669c2f3fce1dcdf162361182f225fe42ebe5f10a603",
+    "trace_after_full200_inputs002.launch.json": "3165f2232cc55b23b53c740d7b6da1bfb202f2a03ebf07e3df20122baeb056b6",
+    "capacity_after_full200_trace001.py": "fa04a797ffb4279f9c3a0e2c3f0cf5e4c337b9acfc401b640090b64bf876409c",
+    "capacity_after_full200_trace001.launch.json": "f2334d932c2e857165b095d1a1ebb64504e130cbe92b259e56c5067cb61fde19",
+    "primary_retention_projection146_001.json": "ddb7c747ec6704a2a525c3f4bbea4a872130f4d77549ddb5381d3fd5f235c6e0"
+  },
+  "source_completed_episodes": 154,
+  "full_source_audit_complete": false,
+  "input_seal_complete": false,
+  "operator_trace_complete": false,
+  "capacity_measurements_complete": false,
+  "numerical_qualification_complete": false,
+  "primary_paired_study_started": false,
+  "committed": false
+}

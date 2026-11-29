@@ -389,3 +389,540 @@ historical trajectory equivalence. Guarded reconstruction continues separately.
 Metadata reconciliation also confirms that all 82 independently audited
 campaign-001 request containers overlap the later campaign-002 authority; this
 does not prove the remaining earlier-bank request roles are recovered.
+
+
+## November 27: full source collection finished; independent acceptance pending
+
+All 200 prescribed source episodes across the 50 tasks are collected, yielding
+1,000 selected inputs (200 diagnostic and 800 preliminary held-out inputs).
+The final manifest SHA-256 is
+`5185983398517ed0419640f8db0ff91f6d184cb3063502f11c60002ebe90ddba`.
+The 192-episode segment terminated before the final eight-episode resume; its
+sealed episode files, source pins, prior audited raw files and all 50 rigid
+reset qualifications were checked before that resume. The collected manifest,
+qualification snapshot and launch receipts are retained in
+`results/four_model/qualification/recovery-20261127-full200-source-collected001/`.
+These are source-input collection records, not primary paired stability results.
+
+The complete source reconstruction audit (`--require-complete`) is running.
+Acceptance still requires its actual completed report and retained-file checks.
+The queued pipeline then derives the versioned held-out reselection, independently
+reconstructs that full derived corpus, seals the numerical input manifest, and
+runs corrected diagnostic-only B1/B8 operator traces and actual B16/B32 capacity
+measurements. The diagnostic supervisor independently recounts capacity before
+running all 600 diagnostic request/noise pairs and singleton fidelity, followed
+by the independent diagnostic audit. Unequal native/invariant feasible batch
+sets stop that automatic handoff for an explicit mode-specific replay plan;
+no feasible arrangements are silently dropped. These queued stages are not
+completed measurements, a numerical freeze, or a held-out freshness seal.
+
+A pre-execution review found that the legacy capacity probe selected companions
+with the older unrelated-episode schedule. The new version
+`scripts/probe_model_large_batches_v2.py` follows the frozen split-local schedule;
+six regression checks passed, including held-out exclusion and rejection of a
+changed frozen companion order. The old queued capacity launcher was stopped
+before any child/model execution and retained with its replacement receipt.
+Operational source and launch records are retained under
+`results/four_model/qualification/recovery-20261127-full200-input-pipeline001/`.
+
+The latest combined historical recovery snapshot retains 673 distinct original
+campaign-002 request containers, including 75 beyond the preceding 598-container
+snapshot. Every retained container and contributing source path was independently
+rechecked against the fixed original 1,077-container authority. All previous
+recovered files are preserved; this snapshot itself executes no inference.
+Complete historical exposure coverage and historical trajectory equivalence
+remain unproven. Primary paired collection has not started; history recovery and
+ancillary timings do not gate it once its numerical, simulator and retention
+requirements pass.
+
+## November 27: complete source reconstruction accepted
+
+The complete source audit finished and independently rebuilt all 200 episodes,
+48,034 raw frames, 1,048 policy calls and 1,000 selected inputs using the official
+CPU transforms without neural inference. All 51,130 retained-file SHA-256 records
+were rechecked afterward; the previous accepted 92-episode raw prefix is preserved.
+The audit SHA-256 is
+`2aeec6145ea187ec761cfcfc38a0177904ea51e707b2b16e0b85bcd40d2f27ce`.
+Compressed exact audit/manifest bytes, auditor source and acceptance scope are in
+`results/four_model/qualification/recovery-20261127-full200-source-audit009/`.
+
+The full200 held-out reselection completed in a separate derived directory,
+changing ten selection rows while preserving all 200 episode records and all
+200 diagnostic rows. Its independent full-corpus reconstruction audit is now
+running. Numerical qualification and the primary paired study remain pending.
+Source reconstruction does not establish singleton/batched model stability,
+paired physical trajectories, or final held-out freshness.
+
+A separate model-free preliminary exposure screen rebuilt the six-key prepared
+input identities from the actual bytes of the 673 recovered historical native
+request containers and all 800 prospective held-out inputs. It found zero
+intersections, excluding noise and request IDs. Report/source/launch evidence is
+retained in `results/four_model/qualification/recovery-20261127-preliminary-heldout-history001/`.
+This covers only the recovered historical subset: the complete historical and
+paired-study exposure checks remain required, and no final freshness seal or
+numerical freeze is claimed.
+
+### Pending corrected operator sweep dispatch fix (2026-11-27)
+
+Preflight review found both versioned linear/remaining sweep runners pinned and archived the v2 qualifier but invoked the unversioned module. Neither corrected sweep has run. Each runner now derives its invoked module from the pinned qualifier filename. A mocked subprocess check exercised all 17 batch/position arrangements per one synthetic case in both runners and verified every dispatch selected its v2 qualifier; no neural inference, GPU arithmetic or operator acceptance is claimed by this check. Actual corrected operator measurements and independent coverage audit remain pending.
+
+### Historical container recovery snapshot 008 (2026-11-27)
+
+The retained combined recovery snapshot now contains 732 original request containers (59 additional to snapshot 007). The original-authority report binding and all 732 retained container SHA256 values were rechecked before copying the report and independent acceptance receipt to `results/four_model/qualification/recovery-20261127-historical-combined008/`. This is partial historical recovery, not complete exposure coverage, new numerical qualification or trajectory evidence. The preliminary held-out exclusion screen still covers snapshot 007 (673 containers), not the additional 59. No commit or push was made.
+
+### Full200 corrected selection independently accepted and inputs sealed (2026-11-27)
+
+The v3 independent audit accepted all 200 episodes and 1,000 selected inputs, verifying source episodes and diagnostics unchanged and held-out exclusion from source native calls and diagnostic inputs. Audit SHA256: `dac3e0b4a05f0965ad6799445fca55d601c0307d7755d13e1e6d07390cb2ae95`. The supervisor reverified all 51,130 retained-file hashes and sealed 200 diagnostic plus 800 held-out observations with three indexed noise samples each. Sealed manifest SHA256: `0ad9cd33cea66f70c54206998af47abf0005f9a13f97688d364b4b89d1d8c540`. Exact compressed audit/manifests and acceptance receipts are retained in `results/four_model/qualification/recovery-20261127-full200-reselection-audit001/`. Actual numerical/operator qualification, paired study and final comprehensive exposure audit remain pending.
+
+### Recovered-runtime B1/B8 traces completed (2026-11-27)
+
+Both actual corrected TF32-off diagnostic-only traces completed and generated the linear, reduction and remaining-operator case sets. Trace hashes and disabled TF32 fields were rechecked before archiving `results/four_model/qualification/recovery-20261127-full200-operator-traces001/`. These are observed operator inventories and generated cases, not completed arithmetic qualification. The B16/B32 capacity producer has started; its actual evidence and independent capacity audit remain pending, followed by the full diagnostic replay.
+
+### Recovered-runtime large-batch capacity accepted; full diagnostic started (2026-11-27)
+
+Actual capacity measurements completed all 24 prescribed arrangements: native and invariant B16/B32, six arrangements each. Independent capacity recount accepted every arrangement and frozen companion identity; both batch sizes are feasible in both modes. Raw records SHA256 `7016f11292e69d538f3a650e99ca1720f82b838ddd8cfbb697691b77c1ace495`; archived under `results/four_model/qualification/recovery-20261127-full200-capacity001/`. The full 200-observation × three-noise diagnostic has now started with batches 1,2,4,8,16,32 in both modes, including singleton fidelity. This launch is not completed numerical qualification or paired trajectory evidence.
+
+### Complete corrected operator measurement queue prepared (2026-11-27)
+
+A source-pinned supervisor now waits for independently accepted full600 numerical diagnostics before using the same GPU for all 33 trace-derived operator cases. It requests 100 seeds across all 17 batch/position arrangements per case (24 linear, six reductions, three remaining cases; 56,100 component records in total), independent complete component audits and final B1/B8 coverage reconciliation. Each failed process retains its logs and stops the supervisor. This is a queued measurement plan, not completed operator evidence. Ancillary timing remains unqualified and is not a primary campaign gate. No commit or push was made.
+
+### First recovered-runtime numerical pair retained (2026-11-27; preliminary)
+
+The first of 600 prescribed request/noise pairs wrote all 78 arrangements: 39 per mode across B1/2/4/8/16/32. A direct raw-prefix recount found native output nonexact in 37/39 arrangements and invariant output plus every recorded stage exact in 39/39. Exact raw prefix, singleton fidelity comparison and runtime provenance are retained in `results/four_model/qualification/recovery-20261127-numerical-first-pair001/`. This single-pair observation is not full diagnostic acceptance or simulator evidence; complete diagnostics and independent audit remain running/pending. Native versus invariant singleton fidelity is separately nonexact and must be quantified in the completed report.
+
+### Historical container recovery snapshot 009 (2026-11-27)
+
+The combined retained bank now contains 819 original SHA-matched request containers, 87 additional to snapshot 008. All recovered containers and contributing source bytes were independently rehashed against the fixed original authority, with all 732 prior containers preserved. Reports are retained under `results/four_model/qualification/recovery-20261127-historical-combined009/`. Complete historical coverage and the final exposure audit remain pending; the earlier preliminary held-out screen covers only 673 historical containers. No new neural inference was executed by combining these banks.
+
+### Historical container recovery snapshot 010 (2026-11-27)
+
+The combined retained bank now contains 868 original SHA-matched request containers, 49 additional to snapshot 009. All recovered and contributing source bytes were independently rehashed against the original authority and the prior 819-container set was preserved. Reports are retained under `results/four_model/qualification/recovery-20261127-historical-combined010/`. This remains partial history recovery; complete historical coverage and final prepared-input exposure acceptance remain pending. No new inference was executed by combining the banks.
+
+### First20 recovered-runtime numerical pairs retained (2026-11-27; preliminary)
+
+An immutable raw prefix now retains the first 20 complete request/noise pairs (1,560 arrangement records plus 20 singleton-fidelity comparisons) and runtime provenance under `results/four_model/qualification/recovery-20261127-numerical-first20-pairs001/`. Direct recount: native 740/780 output comparisons nonexact; invariant 780/780 output comparisons and recorded stages exact. This 20/600 prefix is preliminary and does not replace the required complete independent diagnostic audit or simulator evidence. Full numerical diagnostics remain running.
+
+### Guarded historical producer terminal; combined snapshot 011 (2026-11-27)
+
+The guarded historical producer finished with 188 complete episodes and retained partial/rejected attempts for the other 12; it stopped before forwarding unarchived candidate inputs. Its independent guard audit has started and is not yet accepted. Consolidation now retains 988/1,077 original full200 request containers (120 additional to snapshot 010); all recovered and contributing source hashes were independently rechecked against the original authority and all prior 868 containers preserved. Reports are retained under `results/four_model/qualification/recovery-20261127-historical-combined011/`. The remaining 89 full200 containers, earlier request-role gaps and other required historical categories remain unresolved. Complete historical exposure coverage and final held-out freshness acceptance are not claimed.
+
+### Bounded model-free search for missing historical initial inputs launched (2026-11-27)
+
+All 12 rejected guarded-recovery attempts stopped at call zero. A separate auxiliary scanner now searches up to 100 released expert seeds per affected task/split for first-call containers matching the 89 missing original-authority hashes. It uses the existing transform-only server whose inference method raises, retains all attempted initial candidates and worker logs, excludes the already recovered 988 containers, and stops each phase on its first new exact-authority match. It executes no policy and does not select or modify primary starts. Three focused authority-subtraction tests passed. The numerical diagnostic remains unchanged on GPU3; model-free simulation uses the released GPU4. Search launch is not recovered-byte acceptance, complete history coverage or simulator benchmark evidence.
+
+### Historical forward-guard independent audit accepted (2026-11-27)
+
+The independent guard auditor verified all 982 forward attempts and their 982 unique request containers against original byte authorities, with zero new prepared-input identities introduced by forwarding. Report, lock and complete pre-forward ledger are retained exactly compressed under `results/four_model/qualification/recovery-20261127-historical-guard-audit001/`; all retained request hashes and lock/ledger bindings were rechecked before archival. The combined bank has 988 original containers including six recovered from the corrected source. This establishes guarded input exposure only, not historical trajectory equivalence, complete history coverage or primary paired stability.
+
+The model-free search positive control reproduced `handover_mic/200001/policy-call-0` as an exact original container (SHA256 `9f50bfbe3444559a482b9805974bc07a83d2dd9bf8b9ab65ec8e20b51335505d`), independently checked against the original authority and recovered bank. Launch, source, lock and positive-control receipts are retained under `results/four_model/qualification/recovery-20261127-model-free-history-search001/`. This verifies one reconstruction control; no additional missing container or complete search acceptance is claimed.
+
+The first bounded search phase (`handover_mic`, held-out seeds 200000–200099) completed all 100 seed attempts. Independent recount and retained candidate hashing found 78 prepared candidates, 1 already recovered original match(es), and no match among the 89 missing originals. Exact phase evidence is indexed in `handover_mic_heldout_phase_audit001.json`. This is a bounded negative search result; the other task/split phases continue, and complete historical recovery is not established.
+
+### 2026-11-27 — retained first 50 numerical pairs (preliminary)
+
+The live full-600 diagnostic has progressed beyond 50 pairs. A fixed first-50
+snapshot is retained in
+`results/four_model/qualification/recovery-20261127-numerical-first50-pairs001/`,
+including 3,900 arrangement records, 50 singleton fidelity records, runtime,
+producer source, scope and metric-consistency receipt. The retained prefix has
+exactly 39 arrangements per mode per request/noise pair. Invariant outputs and
+all recorded stages are exact in all 1,950 comparisons; native outputs differ
+in 1,850/1,950 comparisons. Native maximum output absolute deviation is
+0.004018068313598633 and maximum output RMSE is 0.0001704137881450823.
+The existing independent metric checker verified 89,750 metric objects for
+finite errors, counts and original-dtype byte fingerprint consistency. This is
+metadata consistency, not independent arithmetic reexecution, full diagnostic
+acceptance or physical trajectory evidence. The prescribed 600-pair run and
+subsequent operator sweeps remain pending. No simulator policy pairs have been
+launched and no new commits or pushes were made for this snapshot.
+
+### 2026-11-27 — guarded full paired-study handoff queued
+
+A retained operational supervisor now waits for the actual complete full-600
+independent numerical acceptance and complete corrected operator acceptance.
+It does not accept partial prefixes or queued sweeps. Before launching the
+unchanged full paired runner, it rehashes sources, manifest, numerical records,
+component measurements and audits; checks all 50 reset proofs and raw replay
+bindings; and requires the target GPU to have no compute owner. It reassesses
+current scratch free space against twice the observed-size projection plus the
+original 1.5 TB reserve. That projection remains conditional, not a hard bound.
+During the study it monitors free space and source hashes, stopping its owned
+process group while retaining evidence if the reserve is breached or sources
+change. Interrupted study evidence requires review; there is no automatic
+restart. A successful full run is followed by the independent complete episode
+audit, without claiming that this satisfies later held-out, causal or timing
+requirements. Historical recovery and ancillary timings are not launch gates.
+
+Supervisor, source pins, launch receipt and explicit queued-only scope are in
+`results/four_model/qualification/recovery-20261127-primary-handoff001/`.
+The waiting process was verified live (PID 1673408, start ticks 54506418).
+The primary study directory was verified absent: this handoff is not evidence
+of any completed or started policy pairs. No commits or pushes were made.
+
+### 2026-11-27 — second bounded historical seed phase independently checked
+
+The model-free `hanging_mug` diagnostic search completed all 100 seeds
+100000–100099. Independent recount verified all 100 result files and the bytes
+of 79 prepared candidates against the original 1,077-container authority and
+the separately recovered 988-container bank. Two candidates reproduce already
+recovered original containers; none matches any of the remaining 89 missing
+containers. The receipt is
+`results/four_model/qualification/recovery-20261127-model-free-history-search001/hanging_mug_diagnostic_phase_audit001.json`.
+This bounds a negative search result for this seed range only. No neural
+inference was performed by the search, no missing historical exposure was
+recovered, and the full multi-phase search remains incomplete. Primary paired
+study starts are unaffected. The full numerical diagnostic remains active;
+no commits or pushes were made for this phase.
+
+### 2026-11-27 — first new missing container from model-free seed search
+
+The `move_stapler_pad` held-out seed search found an original archived request
+at seed 200002. Independent verification confirmed candidate
+`bd6ee0172fc84cda703c19aa0d94ae0d60238f00f5fe0baa7fcb7b3585ede0b1.pt.gz`
+has original container SHA256
+`94572f8a5c809857e5e4ceb9e12e825509c1c71e5e9b12bee6039521bf25fbf2`
+and was absent from the previously accepted 988-container bank. No neural
+forward was executed by this search. The exact first prepared input is now
+recovered; later policy calls or an entire historical trajectory are not proven.
+The search moved on to its next task/split phase.
+
+Combined snapshot `full200_combined_matches012` independently rehashes all
+989 recovered containers and contributing source files against the original
+1,077-container authority, preserving all prior 988. Its report hash is
+`7354890305b97f3f58d56e083963ec79ec37c2dff1b6296f4007ee5375e8efb2`.
+There are 88 remaining containers in that authority; earlier-source roles and
+other historical categories remain separate outstanding requirements.
+Receipts and report are retained under
+`results/four_model/qualification/recovery-20261127-historical-combined012/`
+and the model-free search archive. Historical exposure coverage is incomplete;
+no paired simulator stability was measured. No commits or pushes were made.
+
+### 2026-11-27 — guarded recovery from independently matched initial seed
+
+The separately versioned `recover_lingbot_matched_initial_source_v2` preserves
+the original guarded TF32-on historical inference path and strict 1,708-tensor
+checkpoint check, while selecting only the independently recovered
+`move_stapler_pad` held-out seed 200002. It verifies that first input against the
+original authority before loading the model, requires exact reproduction of
+that input before the first forward, and keeps the unchanged durable archive
+byte guard before every forward. An unrecognized later input stops the attempt
+before neural execution and retains the partial trajectory and candidate.
+There is no seed substitution or policy-outcome filtering. This auxiliary
+one-seed recovery does not establish historical trajectory equivalence or
+corrected primary model evidence. Five existing guard/audit regression tests
+passed; source review also confirmed the ledger call precedes the neural call.
+
+A fresh availability check found GPU
+`GPU-5fb9d7f1-65cd-ed25-9ba6-d086c3e5ca5b` idle with no compute owner. The
+auxiliary attempt runs there; the full numerical study continues on its
+original GPU. Producer PID 3486500/start ticks 54988657 and supervisor PID
+3486449/start ticks 54988647 were verified live. Independent terminal byte-guard
+audit is queued after this attempt. Source, preflight, launch receipts and
+explicit unaccepted scope are retained under
+`results/four_model/qualification/recovery-20261127-matched-initial-guard001/`.
+No new recovery beyond the first verified container is claimed until actual
+retained bytes are independently checked. No commits or pushes were made.
+
+### 2026-11-27 — matched-seed recovery terminal audit accepted; 996 containers
+
+The selected `move_stapler_pad` seed 200002 recovery completed one episode and
+8 neural calls. Producer exit was zero. The independent byte-guard auditor
+verified every one of the 8 retained forwarded inputs against the original
+archive authority and recorded zero new prepared-input identities introduced
+by forwarding. Its audit SHA256 is
+`2006f737d214a79cd9032093f6df0536894d2b060393ec85bb27ee8a138b28b7`.
+The initial-match bindings, ledger, candidate lock, all 8 request files and
+source episode file were independently rehashed before archiving the terminal
+receipt. This proves guarded input recovery, not historical trajectory
+identity or primary corrected inference behavior.
+
+Combined snapshot `full200_combined_matches013` contains 996/1,077 original
+containers: seven additional containers beyond the separately recovered first
+input and the previous 989-container snapshot. Every retained container and
+contributing source file was independently rehashed against the original
+historic authority, and all previous 989 containers are preserved. The report
+SHA256 is `09f73d1693b52a7285e41c972d9a3bbb1ca5383caf5d635cb598d5bfd80f831d`.
+81 containers from this authority remain missing; other historical roles and
+categories also remain incomplete. Guard audit/ledger/lock and terminal receipts
+are in the matched-initial archive, and the combined report and independent
+hash acceptance are in
+`results/four_model/qualification/recovery-20261127-historical-combined013/`.
+The historical recovery is separate from the still-running full numerical QA
+and has not started any primary paired benchmark episodes. No commits or pushes
+were made.
+
+### 2026-11-27 — retained first 100 numerical pairs (preliminary)
+
+The active full-600 numerical diagnostic completed 100 pairs. A fixed first-100
+snapshot in
+`results/four_model/qualification/recovery-20261127-numerical-first100-pairs001/`
+retains 7,800 arrangement records, 100 singleton fidelity records, runtime and
+producer source. Independent recount confirms 100 distinct request/noise pairs
+and 39 arrangements per mode per pair. Invariant outputs and every recorded
+stage are exact in all 3,900 comparisons; native outputs and recorded stages
+differ in 3,700/3,900 comparisons. Native maximum aggregate output absolute
+error is 0.004018068313598633 and maximum output RMSE is
+0.0001704137881450823. The existing independent metric consistency checker
+verified 179,500 metric objects, including finite errors, mismatch counts and
+original-dtype fingerprints. This is retained-prefix metadata consistency,
+not arithmetic reexecution, complete diagnostic acceptance or physical
+trajectory evidence. The prescribed remaining 500 pairs continue on the same
+pinned path; the full independent audit, operator qualification and primary
+paired benchmark remain pending. No commits or pushes were made.
+
+### 2026-11-27 — place_a2b_left bounded historical phase independently checked
+
+The model-free `place_a2b_left` held-out phase completed all 100 seeds
+200000–200099. Independent recount verified all 100 result files and 90
+prepared candidate files against the original 1,077-container authority and
+the search's frozen 988-container exclusion bank. Two candidates reproduce
+already recovered original containers; none recovers a missing container.
+The phase receipt is retained in the model-free search archive as
+`place_a2b_left_heldout_phase_audit001.json`. This is a bounded negative result,
+not complete historical coverage. The scan has moved to `place_bread_skillet`
+diagnostic seeds, with no neural inference in the search. The separate
+accepted combined recovery bank remains 996 containers. The full numerical
+QA has reached 101/600 pairs and is still active; no primary paired benchmark
+has started. No commits or pushes were made for this phase.
+
+### 2026-11-27 — expanded preliminary historical/held-out overlap screen
+
+The model-free expanded screen compared all 996 recovered original containers
+from combined snapshot 013 with all 800 distinct reserved held-out inputs from
+the independently accepted full-200 reselection corpus. Prepared-neural-input
+identities exclude noise and request IDs. There were zero intersections.
+The report SHA256 is
+`2b9de0db9d2f467bddfe2fd508a2d17835d4402cda8f7e68b0f6056d3ce219e3`.
+Producer SHA256 is
+`916f6a9577a7ac82f13f90b29d471ef6688fa509aac0feecf1f506d987ac1185`.
+Before archiving, independent recount rechecked both manifest/report bindings,
+996/800 distinct identity counts, empty intersection and all 1,796 retained
+input-file hashes. Exact report, producer, prepared-identity helper and launch
+receipt are retained under
+`results/four_model/qualification/recovery-20261127-preliminary-heldout-history002/`.
+
+This is preliminary screening of recovered history only. The remaining 81
+containers, earlier source roles, other historical categories and future full
+paired-study input bank are not covered. It cannot provide final exposure
+acceptance or a freshness seal, and no held-out neural evaluation occurred.
+The full numerical run and historical seed search remain active. No commits
+or pushes were made for this screen.
+
+### 2026-11-27 — place_bread_skillet bounded phase independently checked
+
+The model-free `place_bread_skillet` diagnostic phase completed seeds
+100000–100099. Independent recount checked all 100 result files and 36 prepared
+candidate files against the original archive authority and frozen search
+exclusion bank. There were no original-container matches in this phase and no
+new missing-container recovery. Receipt:
+`results/four_model/qualification/recovery-20261127-model-free-history-search001/place_bread_skillet_diagnostic_phase_audit001.json`.
+This proves a bounded negative search result only; it does not explain why
+other historical inputs remain missing or establish complete exposure coverage.
+No policy inference was used in this search. The combined accepted bank stays
+996/1,077, full numerical QA is active at 118/600 pairs, and primary paired
+benchmark evidence remains absent. No commits or pushes were made.
+
+
+### 2026-11-27 — historical recovery expanded to 1,016 original containers
+
+Accepted combined snapshot 016 contains 1,016/1,077 original request
+containers; 61 remain missing from this authority. Its independent hash
+acceptance preserves all 1,010 containers in snapshot 015 and verifies six
+additional containers against the original authority and retained source
+files. Report SHA256:
+`439d49f05f066e5443ce5ac6718f55a2a8f819f92e215e1c20d3292bce81db16`.
+Evidence is retained in
+`results/four_model/qualification/recovery-20261127-historical-combined016/`.
+
+The guarded `put_bottles_dustbin` seed 100004 recovery completed 13 forwards;
+`put_object_cabinet` seed 100030 completed six. Independent guard audits
+verified every prepared request against previously archived bytes before
+inference. Their audits, locks, ledgers and terminal receipts are retained in
+`recovery-20261127-matched-bottles-guard001/` and
+`recovery-20261127-matched-cabinet-guard001/` beneath the qualification folder.
+These historical TF32-on runs establish recovered input bytes, not corrected
+runtime stability or historical physical trajectory equivalence.
+
+The matched `place_phone_stand` seed 200001 attempt failed repeated expert
+eligibility and stopped before any neural forward. Its already verified
+initial container is retained in the combined bank, but no episode is accepted
+and no substitute seed was used. The rejected attempt and its eligibility
+record are retained in `recovery-20261127-matched-phone-rejected001/`.
+
+The preliminary historical/held-out screen still covers snapshot 013's 996
+containers only; the additional 20 containers have not yet received that
+screen. Historical categories and earlier source roles remain incomplete.
+Full numerical qualification is still running (197/600 complete pairs at this
+observation); the primary paired simulator study has not started. No commits
+or pushes were made for this update.
+
+
+### 2026-11-27 — expanded historical/held-out screen through snapshot 016
+
+The CPU-only screen of all 1,016 recovered historical inputs against 800
+reserved held-out inputs completed with zero prepared-input identity
+intersections, excluding noise and request IDs. Independent verification
+rehashed all 1,816 input files, checked both manifest/report bindings, producer
+hash, distinct identity counts and empty intersection. Report SHA256:
+`db6b2647fdeb483f44037051557862130bae01c1e9f49ce01f7acbbfb0081db8`.
+Exact compressed report, producer, launch, log, identity helper and independent
+receipt are retained in
+`results/four_model/qualification/recovery-20261127-preliminary-heldout-history003/`.
+This supersedes the recovered-bank scope of screen 002, but does not provide
+complete historical exposure coverage or the final freshness seal. No held-out
+neural inference occurred. Primary paired starts remain zero; the full
+numerical run is live at 199/600 pairs. No commits or pushes were made.
+
+
+### 2026-11-27 — retained first 200 numerical pairs (preliminary)
+
+The immutable first-200 prefix retains 15,600 arrangement records and 200
+singleton fidelity records with runtime and producer source in
+`results/four_model/qualification/recovery-20261127-numerical-first200-pairs001/`.
+Independent metadata recount confirms 200 distinct request/noise pairs with
+39 arrangements per mode per pair. All 7,800 invariant comparisons have exact
+outputs and recorded stages. Native outputs and stages differ in 7,400/7,800
+comparisons; maximum aggregate output absolute error is 0.004018068313598633,
+and maximum output RMSE is 0.0001704137881450823. The metric consistency checker
+verified 359,000 metric objects. These are retained-prefix metadata and
+fingerprint checks, not arithmetic reexecution or full-600 acceptance.
+The same pinned numerical producer continues. Physical paired stability and
+comparative success-rate evidence remain pending. No commits or pushes were
+made for this checkpoint.
+
+
+### 2026-11-27 — bounded model-free historical search finished
+
+The scanner terminated with its bounded-search completion report and four
+new initial-container matches overall. The final `scan_object` held-out
+phase independently verifies all 100 result files (seeds 200000–200099),
+26 prepared candidates, two already recovered original matches and zero new
+missing-container matches. Its receipt SHA256 is
+`862d28eb80d1a433a37fea9b9d4998ffaa953eef781418a465cc93d3b2c13723`.
+Receipt and terminal search report are retained in
+`results/four_model/qualification/recovery-20261127-model-free-history-search001/`.
+No neural inference was performed by the scanner. Bounded search completion
+does not establish complete historical exposure coverage; the accepted bank
+remains 1,016/1,077 original containers. Numerical qualification remains live
+at 207/600 pairs, and primary paired simulator starts remain zero. No commits
+or pushes were made.
+
+
+### 2026-11-27 — retained first 300 numerical pairs (preliminary)
+
+The immutable first-300 prefix retains 23,400 arrangement records and 300
+singleton fidelity records with runtime and producer source in
+`results/four_model/qualification/recovery-20261127-numerical-first300-pairs001/`.
+The retained data contain 300 distinct request/noise pairs with 39 arrangements
+per mode per pair. All 11,700 invariant comparisons have exact outputs and
+recorded stages. Native outputs and stages differ in 11,100/11,700 comparisons;
+maximum aggregate output absolute error is 0.0040853023529052734, and maximum
+output RMSE is 0.0002993607652503266. The metric consistency checker verified
+538,500 metric objects. A separate check rehashed the raw/fidelity snapshots,
+producer and scope bindings and recounted both compressed record streams.
+These are retained-prefix metadata and fingerprint checks, not arithmetic
+reexecution or full-600 acceptance. The pinned numerical producer continues.
+Physical paired stability and comparative success-rate evidence remain pending.
+No commits or pushes were made for this checkpoint.
+
+
+### 2026-11-28 — recovered supervision without restarting numerical inference
+
+The numerical producer remained live at 415/600 pairs, but the original
+diagnostic supervisor was absent. The operator and primary handoffs had exited
+while reading the missing diagnostic acceptance file. Their failure logs are
+retained with replacement supervisor sources and launch identities in
+`results/four_model/qualification/recovery-20261128-supervision001/`.
+All 681 original primary source pins were rehashed unchanged. A replacement
+audit supervisor waits on the existing producer identity, then runs the original
+full diagnostic audit and acceptance checks. Replacement operator and primary
+handoffs wait on the recovered supervisor identities with their original
+measurement, audit and resource checks. No numerical inference was restarted,
+no acceptance gate was bypassed, and paired simulator starts remain zero.
+The reason the original diagnostic supervisor disappeared is not established.
+No commits or pushes were made.
+
+
+### 2026-11-28 — retained first 450 numerical pairs (preliminary)
+
+Retained 35,100 arrangement records and 450 singleton fidelity records in
+`results/four_model/qualification/recovery-20261128-numerical-first450-pairs001/`.
+All 17,550 invariant comparisons have exact outputs and recorded stages.
+Native outputs and stages differ in 16,650/17,550 comparisons; maximum output
+absolute error is 0.006842300295829773 and maximum output RMSE is
+0.0003483536899540821. The consistency checker verified 807,750 metric objects;
+a separate check rehashed raw/fidelity/producer/scope bindings and recounted
+both compressed streams. This is partial numerical metadata and fingerprint
+evidence, not arithmetic reexecution, full-600 acceptance or physical paired
+evidence. The existing numerical producer and recovered handoffs remain live.
+No commits or pushes were made.
+
+### 2026-11-28: retained 500-pair numerical checkpoint
+
+Retained the first 500 of 600 diagnostic request/noise pairs in `results/four_model/qualification/recovery-20261128-numerical-first500-pairs001/`, including raw comparisons, singleton fidelity, runtime, producer, scope and metric check. Independently rehashed the retained raw/fidelity files and producer/scope bindings and recounted 39,000 comparison rows and 500 fidelity rows. All 19,500 invariant arrangements were bitwise exact at every recorded stage and output; 18,500 of 19,500 native outputs differed. Maximum native output absolute error was 0.006842300295829773 and maximum RMS error was 0.0003483536899540821. The consistency check covered 897,500 metric objects; it does not reexecute arithmetic. This is preliminary numerical evidence, not full diagnostic acceptance or physical simulator evidence. The existing numerical producer continues; no paired simulator episodes have started.
+
+### 2026-11-28: retained 550-pair numerical checkpoint
+
+Retained the first 550 of 600 diagnostic request/noise pairs in `results/four_model/qualification/recovery-20261128-numerical-first550-pairs001/`, with raw comparisons, singleton fidelity, runtime, producer, scope and metric check. Independently rehashed raw/fidelity files and producer/scope bindings and recounted 42,900 comparison rows and 550 fidelity rows. All 21,450 invariant arrangements were bitwise exact at every recorded stage and output; 20,350 of 21,450 native outputs differed. Maximum native output absolute error remained 0.006842300295829773 and maximum RMS error 0.0003483536899540821. The consistency check covered 987,250 metric objects and did not reexecute arithmetic. This remains preliminary numerical evidence, not full diagnostic acceptance or physical simulator evidence. The existing numerical producer continues; no paired simulator episodes have started.
+
+
+### 2026-11-28: full 600-pair numerical diagnostic accepted
+
+The recovered producer completed all 600 request/noise pairs across 200 diagnostic observations. The independent full diagnostic auditor accepted 46,800 arrangement records and 600 singleton fidelity records; its audit SHA is `ee688dc5f5ae0aca65865c9afd3d8f199f2525463fc2c992fe6baf2082119601`. All 23,400 invariant arrangements have bitwise exact outputs and all recorded stages. Native outputs differ in 22,200 of 23,400 arrangements. Native versus invariant singleton fidelity differs on all 600 records; this is a separate comparison from singleton versus batch stability.
+
+Retained all diagnostic raw data, fidelity, runtime, logs, launch scopes, acceptance and audit in `results/four_model/qualification/recovery-20261128-full600-numerical001/`. A separate retention check rehashed every copied file and recounted both compressed streams; it does not reexecute arithmetic. The operator arithmetic sweep has now started. The full 2,500-start paired simulator study remains pending operator acceptance; no physical trajectory or paired success findings are claimed. No commits or pushes were made.
+
+
+### 2026-11-28: linear qualification accepted; reduction qualifier corrected
+
+All 408 linear arrangements (40,800 measurements) passed independent audit. The first reduction arrangement failed before measurement because the v2 qualifier unconditionally applied matrix-only singleton stride reconstruction to mean operands. New v3 qualifier and sweep files restrict that reconstruction to `source_strided_matmul`; CPU checks verified mean/softmax preserve operands and a null right operand, and matrix stride reconstruction remains exact. Existing neural inference sources and the original qualifier are unchanged.
+
+Recovery002 reused linear records but failed its re-audit because their source archive was not linked. Recovery003 retains that archive link and resumes the reduction/remaining sweeps with full audits and the original primary checks. All failed attempts and control sources are retained in `results/four_model/qualification/recovery-20261128-reduction-layout-fix001/`. No simulator evidence is accepted and no paired episodes have started. No commits or pushes were made.
+
+
+### 2026-11-28: reduction measurements resumed with v4 qualifier
+
+Recovery003 passed the reused linear re-audit but exposed a second matrix-only assumption: serializing singleton right strides for mean/softmax, which have no right operand. The retained v4 qualifier serializes this as null; v3 remains unchanged as failed-attempt provenance. Recovery004 passed linear re-audit and has produced 900 complete reduction measurement rows, all with exact invariant comparisons so far. This partial recount is not full operator acceptance. Operator supervisor PID 730235/start 65839863 and primary handoff PID 730236/start 65839863 were independently observed live. Failed logs, replacement control sources and re-audit are retained in `results/four_model/qualification/recovery-20261128-reduction-layout-fix002/`. Simulator episodes remain pending full qualification. No commits or pushes were made.
+
+
+### 2026-11-28: full corrected operator qualification accepted
+
+All 33 trace-derived operator cases completed 17 arrangements over 100 seeds: 40,800 linear, 10,200 reduction and 5,100 remaining measurements (56,100 total). All component audits and the independent coverage audit passed. Coverage SHA is `4a82de482db88d4ba0a7668c6476405060f1c3b579c1ce212fd45a409c9e35c7`. Raw records, audits, scopes and logs are retained in `results/four_model/qualification/recovery-20261128-full-operator-qualification001/`; a separate retention check rehashed source and retained files, verified decompressed raw bytes and recounted each stream. Detailed per-arrangement logs and qualifier archives remain retained in scratch. Performance remains unqualified. Primary recovery004 is now performing its prelaunch checks; no completed simulator evidence is claimed. No commits or pushes were made.
+
+
+### 2026-11-28: full paired study launched after accepted QA
+
+Primary recovery004 passed full numerical/operator audit bindings, all 50 reset qualification proofs, frozen source checks, scratch projection/reserve and exclusive GPU checks. At 2026-11-28T16:19:30Z it launched the unchanged full paired runner for 2,500 starts and 20,000 episodes, PID 945648/start 65899415. The live process is initializing the model; no completed physical episode results are yet verified. Prelaunch free storage was 11,883,830,976,512 bytes. Launch/control/pin/preflight records and initial logs are retained in `results/four_model/qualification/recovery-20261128-primary-launch001/`. This is launch provenance, not simulator evidence or campaign completion. No commits or pushes were made.
+
+
+### 2026-11-28: first complete paired start independently verified
+
+The first `lift_pot` start (seed 300002) completed all eight conditions/repeats. The unchanged independent bound episode auditor verified 868 observable-state frames, reconstructed 24 policy calls from raw inputs and official CPU transforms/postprocessing, checked indexed noise/companions, canonical resets, exact same-condition repeats and exact invariant singleton/batch actions and trajectories. Native first action divergence is index 50; all four base conditions succeeded (secondary outcome only). This is one start, not aggregate task or campaign evidence. The full study continues at start 1.
+
+Evidence is retained in `results/four_model/qualification/recovery-20261128-first-paired-audit001/`; a separate check rehashed every raw/episode file bound by the audit. The initial audit with CUDA hidden failed during package device-capability import, with no results accepted; the successful audit exposed idle auxiliary GPU4 for that query and performed no neural inference. Both attempts are retained. Raw frame/request archives remain in scratch. Final exposure sealing and numerical acceptance remain separate. No commits or pushes were made.
+
+
+### 2026-11-28: first ten paired starts independently verified
+
+The unchanged bound episode auditor independently verified the first ten `lift_pot` starts: 80 episodes, 8,340 full observable-state frames and 212 reconstructed policy calls. All completed starts passed canonical resets, indexed noise/companion/input/command checks, exact same-condition repeats and exact invariant singleton/batch actions and trajectories. Native first action divergence is index 50 at each of these ten starts. These are preliminary results from one task; no full-task or cross-task inference is claimed.
+
+Audit, launch, logs and ten blocks of episode/selection/summary evidence are retained in `results/four_model/qualification/recovery-20261128-first10-paired-audit001/`; a separate check rehashed all raw and episode files bound by the audit. Raw frame/request archives remain in scratch. The study continues through the eleventh start. Full 2,500-start coverage, final exposure/numerical acceptance and remaining goal requirements are still outstanding. No commits or pushes were made.
+
+
+### 2026-11-28: first thirty paired starts independently verified
+
+The bound episode auditor verified the first thirty `lift_pot` starts: 240 episodes, 25,052 full observable-state frames and 644 reconstructed policy calls. All passed reset, indexed input/noise/companion/command checks, exact same-condition repeats and exact invariant singleton/batch actions and trajectories. These preliminary observations cover one task only. Audit, launch, logs and block evidence are retained in `results/four_model/qualification/recovery-20261128-first30-paired-audit001/`; a separate check rehashed all bound raw and episode files. Raw frame/request archives remain in scratch. The live study has completed 32 starts; full cohort and remaining goal requirements are outstanding. No commits or pushes were made.
+
+### First 50 paired starts independently audited (2026-11-28)
+
+The first task, `lift_pot`, completed 50 starts / 400 episodes. The unchanged bound auditor independently verified 41,848 frames and reconstructed 1,084 policy calls, passing reset, same-condition repeat, and invariant action/trajectory checks for all 50 starts. Audit SHA256: `eb53f71b82a91d7275b7499de73296a3af45367a7082d0168fd886d847ec38ca`. A separate retention pass rehashed all 13753 unique audit-bound files and retained the report and episode files in `results/four_model/qualification/recovery-20261128-first50-paired-audit001/`. Raw banks remain retained on scratch. This is one task of the prescribed 50-task campaign; full-campaign completion and final QA remain pending. The main campaign continues on `hanging_mug`.
+
+
+### First 70 paired starts independently audited (2026-11-29)
+
+The unchanged bound auditor verified 70 starts / 560 episodes across `lift_pot` (50 starts) and `hanging_mug` (20 starts): 150,834 observable-state frames and 3,304 reconstructed policy calls. All audited starts pass canonical reset, same-condition repeat and invariant singleton/batch action and trajectory checks. Audit SHA256: `9a122c93f9a42e6d5280bcb849d1c55497f593939df27ce80e884446a075b575`. A separate retention pass rehashed all 54,819 unique audit-bound files and verified 773 retained report, launch, log and block files in `results/four_model/qualification/recovery-20261129-first70-paired-audit001/`. Raw banks remain retained on scratch. This is partial campaign evidence; full 2,500-start coverage and remaining final acceptance requirements are outstanding. The main campaign continues unchanged. No commits or pushes were made.
+
+
+### First 79 paired starts independently audited (2026-11-29)
+
+The unchanged bound auditor verified 79 starts / 632 episodes across `lift_pot` (50 starts) and `hanging_mug` (29 starts): 201,486 observable-state frames and 4,336 reconstructed policy calls. All audited starts pass canonical reset, same-condition repeat and invariant singleton/batch action and trajectory checks. Audit SHA256: `c747bdb98811e7edfe6e4773ca8e9dafc290397373c26b1faa1583ee309365b7`. A separate retention pass rehashed all 73,777 unique audit-bound files and verified 872 retained report, launch, log and block files in `results/four_model/qualification/recovery-20261129-first79-paired-audit001/`. The initial archive copy stopped on an unpadded directory name; the corrected pass resolves starts from their block summaries and verifies all copies. Raw banks remain retained on scratch. This is partial campaign evidence; full 2,500-start coverage and remaining final acceptance requirements are outstanding. The main campaign continues unchanged. No commits or pushes were made.

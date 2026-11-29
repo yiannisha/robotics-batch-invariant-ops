@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "hanging_mug",
+    "seed": 300017,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "039_mug/base6",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "instruction": "Lift the mug beige smooth cylinder shape from the table, spin it, set it down, and hang it on the medium-sized rack.",
+    "canonical": {
+      "observation_sha256": "ed43eaafba13e936725a17aeecfb491d9ce517a22c66a80761bb3eebba639f95",
+      "physics_sha256": "6a6b3fad3a8b0d73df11814d3d8c3267a672a624e0ea3b5fc1a3221b72e87c7d",
+      "rng_sha256": "51cc45b5939a28b3cd9e62535d2ad97c9c28452c1c9678f8f96cdaabda57bad7",
+      "task_state_sha256": "9102a6da912293d5e844e4978f81518ccb76363d7f0ecde3c633b31e97f22489",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 900,
+        "eval_success": false,
+        "instruction": "Lift the mug beige smooth cylinder shape from the table, spin it, set it down, and hang it on the medium-sized rack."
+      },
+      "raw_frame": "frames/7c8ee93f3e9eb95bd53526750c7df387b423a283b846e7161232748bc32613d9.pt.gz"
+    }
+  }
+}

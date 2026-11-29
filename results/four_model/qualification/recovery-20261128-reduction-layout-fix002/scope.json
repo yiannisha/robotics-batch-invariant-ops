@@ -1,0 +1,66 @@
+{
+  "files": {
+    "operators_after_full200_diagnostic_recovery003.py": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/operators_after_full200_diagnostic_recovery003.py",
+      "sha256": "480506b61a777278d830e9a892bf61365e83c6b638538052a2766891173d3380"
+    },
+    "operators_after_full200_diagnostic_recovery003.log": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/operators_after_full200_diagnostic_recovery003.log",
+      "sha256": "198a6c247d44d5974eae438ff56333b1b6b2fb3ac35207fcc9250d83179bdf5c"
+    },
+    "operators_after_full200_diagnostic_recovery003.launch.json": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/operators_after_full200_diagnostic_recovery003.launch.json",
+      "sha256": "5ff6f26fd5ecd827c710efb6af45ab8ec60ec9dd54cd18a37890d4b647cf758c"
+    },
+    "operators_after_full200_diagnostic_recovery004.py": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/operators_after_full200_diagnostic_recovery004.py",
+      "sha256": "498afb33704b229623ea592da5ea5f2d4a3231b930fa7c4ac44e6e9050dc4ef7"
+    },
+    "operators_after_full200_diagnostic_recovery004.log": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/operators_after_full200_diagnostic_recovery004.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "operators_after_full200_diagnostic_recovery004.launch.json": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/operators_after_full200_diagnostic_recovery004.launch.json",
+      "sha256": "dbf5c3e594176f5c6d009840c6c226d1271cfbc3525ce3d3a176cdea66245c30"
+    },
+    "primary_after_full200_acceptance_recovery003.py": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/primary_after_full200_acceptance_recovery003.py",
+      "sha256": "a8f4b6241ec4df5842cf1ac9d10722aace777dc1ffae34276fbd6730c1fcf036"
+    },
+    "primary_after_full200_acceptance_recovery003.log": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/primary_after_full200_acceptance_recovery003.log",
+      "sha256": "eff3c89a05d2b9a1602687406a740fedaa7070fa27b06527e42f1d9d62604b48"
+    },
+    "primary_after_full200_acceptance_recovery003.launch.json": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/primary_after_full200_acceptance_recovery003.launch.json",
+      "sha256": "93f50abd8df5cbdabe46318cdf7d2110d9a0020a01fd476a5c546b7ad9607398"
+    },
+    "primary_after_full200_acceptance_recovery004.py": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/primary_after_full200_acceptance_recovery004.py",
+      "sha256": "93be89d34612cecfb847f466e1ed5f637a03ad441cfbac96a94af2f81d51e5cc"
+    },
+    "primary_after_full200_acceptance_recovery004.log": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/primary_after_full200_acceptance_recovery004.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "primary_after_full200_acceptance_recovery004.launch.json": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/logs/primary_after_full200_acceptance_recovery004.launch.json",
+      "sha256": "c5e14512559b0589c6501ffdffcfe78e809c88ce9897587f374c3a3189527625"
+    },
+    "arrangement-00.log": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_measurements003/reduction_logs/arrangement-00.log",
+      "sha256": "710dfc301c1923272a3190ff513bd5edcb5a3da7785222ea9d0a5bc60465521c"
+    },
+    "linear_independent_audit.json": {
+      "source": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/numerical/recovered_full200_operator_measurements004/linear_independent_audit.json",
+      "sha256": "6b8f6a9e177c5be6aa46d596db74a99b9ed23e3be1742715a5c6f032c30940b3"
+    }
+  },
+  "preliminary_reduction_complete_rows": 900,
+  "preliminary_invariant_nonexact": 0,
+  "full_operator_qualification_complete": false,
+  "primary_started": false,
+  "recovery003_failure": "None right operand stride serialization",
+  "recovery004_fix": "v4 serializes absent singleton right stride as null, preserves layout-specific reconstruction"
+}
