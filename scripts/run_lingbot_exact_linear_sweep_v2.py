@@ -47,7 +47,7 @@ def main():
         if measured.get(key)==set(range(100)):continue
         for attempt in range(1,4):
             if sha(a.config)!=config_sha or sha(qualifier)!=source_sha:raise ValueError('Source/configuration changed during sweep')
-            command=[sys.executable,'-m','scripts.qualify_lingbot_exact_linear_ops','--config',str(a.config.resolve()),'--output',str(a.output.resolve()),'--resume','--arrangement-keys',key]
+            command=[sys.executable,'-m',f'scripts.{qualifier.stem}','--config',str(a.config.resolve()),'--output',str(a.output.resolve()),'--resume','--arrangement-keys',key]
             log=a.logs/f'arrangement-{i:03d}-attempt-{attempt}.log'
             with log.open('w') as stream:
                 proc=subprocess.Popen(command,stdout=stream,stderr=subprocess.STDOUT,cwd=qualifier.parents[1])
