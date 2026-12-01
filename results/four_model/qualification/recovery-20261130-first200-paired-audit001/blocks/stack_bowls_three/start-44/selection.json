@@ -1,0 +1,36 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "stack_bowls_three",
+    "seed": 300089,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    "instruction": "Pick up the first the light blue bowl with darkened rim and layer the rest above it.",
+    "canonical": {
+      "observation_sha256": "c78f6a949f32268cbcf3ff9e87f3e4cda9fd9e92cacd9e8d9e583e3fa172c6b8",
+      "physics_sha256": "47097aa1758d07e2e9f73119e67ea936cc6aa6db6fccaaf603daf1d8d626aabc",
+      "rng_sha256": "bdd967fc0fe7e1161edc9cad0bc4cd5d5a377823f3482f708e9074e815d0f7bf",
+      "task_state_sha256": "f21b534c66ce5a7ebf9bfb96079b9ed33388d4ddeb3e23c9a856dd529c010f85",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1200,
+        "eval_success": false,
+        "instruction": "Pick up the first the light blue bowl with darkened rim and layer the rest above it."
+      },
+      "raw_frame": "frames/0dcb99ef0a32d7d294daa0fa1d0fe98a15d566804c3ca94f2fb0e69c57a48556.pt.gz"
+    }
+  }
+}

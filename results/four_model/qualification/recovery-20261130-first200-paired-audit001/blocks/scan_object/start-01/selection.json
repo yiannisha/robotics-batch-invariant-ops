@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300004,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base4",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Grab the yellow and black scanner with one arm, take the box with green leafy patterns with the other, then scan the box with green leafy patterns using the yellow and black scanner",
+    "canonical": {
+      "observation_sha256": "6cf48d54da602198f4b8b881443b5f5303d16992c2c5ba158dd1f35c3afec470",
+      "physics_sha256": "51ca3e475a1ddffed8beab749279b1ddd1668399ce671e937a19a74118790f65",
+      "rng_sha256": "d8c7be4075622418dbf7a3fff46f79f6a1ab7f8a840108b0dfb206c2abed96b9",
+      "task_state_sha256": "af944f9590257b2d73599a08a6e7db6eaac8a232c2a9b3d2103fd827d66ce301",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Grab the yellow and black scanner with one arm, take the box with green leafy patterns with the other, then scan the box with green leafy patterns using the yellow and black scanner"
+      },
+      "raw_frame": "frames/675b996e11b09b173a89740a914373fa306a7b10f29329f635e764259d0d9b93.pt.gz"
+    }
+  }
+}

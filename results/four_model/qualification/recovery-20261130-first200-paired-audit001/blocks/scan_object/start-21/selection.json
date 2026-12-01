@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300098,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Grab the small scanner fits in hand in one hand and the box with green leafy patterns in the other, then scan the box with green leafy patterns with the small scanner fits in hand.",
+    "canonical": {
+      "observation_sha256": "100e82ba65dbf9129dc9bfc80d9b1b2cdb9cf3256955c4e678a781f912cb7606",
+      "physics_sha256": "a42a70dec2492416627c6d2318548078e9818a817a836f789481067a330810b8",
+      "rng_sha256": "618713c27b514e061fe70c8cd9b6888bfea118d44d737d39f28cf76a46c8fe21",
+      "task_state_sha256": "302c5e89d5ce9e7110eb47aaf0e9d166675643eed9638257453149c0439be372",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Grab the small scanner fits in hand in one hand and the box with green leafy patterns in the other, then scan the box with green leafy patterns with the small scanner fits in hand."
+      },
+      "raw_frame": "frames/cddb22c6ed70f75d806df38fe028d93e4440b978decab938ded5913e171dedc7.pt.gz"
+    }
+  }
+}

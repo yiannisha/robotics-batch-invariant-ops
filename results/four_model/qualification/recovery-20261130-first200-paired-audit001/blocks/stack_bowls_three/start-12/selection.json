@@ -1,0 +1,36 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "stack_bowls_three",
+    "seed": 300023,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    "instruction": "Start stacking the light blue bowl with darkened rim from the bottom to the top.",
+    "canonical": {
+      "observation_sha256": "bc5d47ce7509b1cd54105b7e9eb66aae87ccfecf94eee4b0e359627085747b49",
+      "physics_sha256": "3010399a936530cd5f599485aeaabe85e1a00ff1eef4c3bacd09a68b3d4bb563",
+      "rng_sha256": "3e313f8164480b0c563fc76023bca52cff15ea83a69ea8ab10ef86a2db374c66",
+      "task_state_sha256": "f21b534c66ce5a7ebf9bfb96079b9ed33388d4ddeb3e23c9a856dd529c010f85",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1200,
+        "eval_success": false,
+        "instruction": "Start stacking the light blue bowl with darkened rim from the bottom to the top."
+      },
+      "raw_frame": "frames/fc356c7b482b140afbbd5a4c64a205f6eeec86e681aff66c52d09d895c38d40f.pt.gz"
+    }
+  }
+}

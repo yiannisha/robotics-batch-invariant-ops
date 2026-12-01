@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300080,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Grab the compact black barcode scanner, then pick up the tea-box with smooth glossy finish, and use the compact black barcode scanner to scan the tea-box with smooth glossy finish.",
+    "canonical": {
+      "observation_sha256": "7fedc72c00555dca139e10d5bc26d9a5b216cdf12a9eff7dfab4c83739fa3864",
+      "physics_sha256": "db7744433894d587a3383dd6c4ae223a7e4dd2541ce3b87e07056b4c92029d0c",
+      "rng_sha256": "01b7dc8e9994f7835df2132ded367f2fea2837d3ebaca2246d3bd7b599028152",
+      "task_state_sha256": "3f5f176b7921782791505bf0b98df4d54e2e305c99e6b7e521b2f27575fee999",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Grab the compact black barcode scanner, then pick up the tea-box with smooth glossy finish, and use the compact black barcode scanner to scan the tea-box with smooth glossy finish."
+      },
+      "raw_frame": "frames/ed0ff200013fe6a88548a7e0b23bc64d1cbb61013618f22122b2ecfec527606c.pt.gz"
+    }
+  }
+}
