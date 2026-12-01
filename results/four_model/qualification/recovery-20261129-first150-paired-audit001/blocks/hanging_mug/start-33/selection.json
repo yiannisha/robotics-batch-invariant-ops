@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "hanging_mug",
+    "seed": 300042,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "039_mug/base0",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "instruction": "Grab the rounded mug with glossy shine from the table, rotate it, and set it in the center. Then hang the rounded mug with glossy shine on the rack with straight and slanted rods.",
+    "canonical": {
+      "observation_sha256": "b228599e768291473c1af2187ad625563c64d4cf82883d87b6d5e7e5ece3ecf0",
+      "physics_sha256": "7b73b0350bfa971f9fbc43d43caf04920424a017d3ee29c3e5e3a2ebc0caa990",
+      "rng_sha256": "50779b396af9e6d32a624e837bb0c505d2395990e9dc9e68af07bcd00d29ba9b",
+      "task_state_sha256": "d2194cbb5ce8374849b5b66c18f34561221e0c5c2d13e9f1142008117e9bf250",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 900,
+        "eval_success": false,
+        "instruction": "Grab the rounded mug with glossy shine from the table, rotate it, and set it in the center. Then hang the rounded mug with glossy shine on the rack with straight and slanted rods."
+      },
+      "raw_frame": "frames/ac2966fd0c99ed9ddcbc7b70ab693625525be70b3ec0f14d6df2c7604debe5a7.pt.gz"
+    }
+  }
+}
