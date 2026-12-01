@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "hanging_mug",
+    "seed": 300055,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "039_mug/base9",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "instruction": "Lift the white coffee mug from the table, spin it, set it down, and hang it on the rack with straight and slanted rods.",
+    "canonical": {
+      "observation_sha256": "4e7d7a1d7572c097a06cb9ef362c899553030fb314435601465c0fc8de875cbe",
+      "physics_sha256": "d52f3e0535e0d976f53c27477ca12ceea7d9ad55427ee61bbe725534c899244b",
+      "rng_sha256": "591aebef4d9cb5d75f4024b1f9e3406e45f20dd36b8db1fc369c0892e81031df",
+      "task_state_sha256": "4e8a101f91949e76e40561ec150f40fd67a6d4ec3b4ac61969da780369f24a90",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 900,
+        "eval_success": false,
+        "instruction": "Lift the white coffee mug from the table, spin it, set it down, and hang it on the rack with straight and slanted rods."
+      },
+      "raw_frame": "frames/b88a548920e13c9f52167549813d65e0dd93bd1afd794c9b1f8be68e15f0f03c.pt.gz"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "hanging_mug",
+    "seed": 300052,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "039_mug/base9",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "instruction": "Pick the medium mug for hot drinks with the left arm, rotate, place it, then hang it on the dark gray rack with flat back.",
+    "canonical": {
+      "observation_sha256": "10f33abddc883c02ee6e6f2a0ef85c23527ab4591ae99e6f49c2e33689222150",
+      "physics_sha256": "2b0a02ae0c498b063d87a6b92fe5635307a3e4d4fb56eaba595eeb0fba5d6b3a",
+      "rng_sha256": "3c69da5ed41ad4a82dfc1997138a56394c0cdebf9a65c5b0f9266b3f759e8429",
+      "task_state_sha256": "4e8a101f91949e76e40561ec150f40fd67a6d4ec3b4ac61969da780369f24a90",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 900,
+        "eval_success": false,
+        "instruction": "Pick the medium mug for hot drinks with the left arm, rotate, place it, then hang it on the dark gray rack with flat back."
+      },
+      "raw_frame": "frames/e5b1f905beb722bae39eb7f8d7d6ce12aff8d7d48221d42ecf40cfc4b377847d.pt.gz"
+    }
+  }
+}

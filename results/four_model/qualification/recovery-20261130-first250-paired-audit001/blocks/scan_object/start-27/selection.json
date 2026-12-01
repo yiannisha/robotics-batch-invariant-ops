@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300125,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base4",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Grab the trigger scanner, take the rectangular green box for tea, and scan the rectangular green box for tea using the trigger scanner.",
+    "canonical": {
+      "observation_sha256": "b8f596f45cd39b00d9f7b0b25bde46833a62ff4778c30872a2b0c1f477a397fa",
+      "physics_sha256": "f22a115ef75f6e1cec2c14b49d84ea931256f130276212094b9a35849cd3346c",
+      "rng_sha256": "3b1ba72059b133f8fb15ca28b40f4c60328e9cc37533a1fb2fd84582f57f107e",
+      "task_state_sha256": "af944f9590257b2d73599a08a6e7db6eaac8a232c2a9b3d2103fd827d66ce301",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Grab the trigger scanner, take the rectangular green box for tea, and scan the rectangular green box for tea using the trigger scanner."
+      },
+      "raw_frame": "frames/10813cf5af0ae82ddbf8cce879a5ede4d30a23e12d6e793db9c4daffb99b3631.pt.gz"
+    }
+  }
+}

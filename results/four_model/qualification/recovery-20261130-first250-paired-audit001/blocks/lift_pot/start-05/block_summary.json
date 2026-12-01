@@ -1,0 +1,20 @@
+{
+  "task": "lift_pot",
+  "initialization": 5,
+  "seed": 300017,
+  "candidate_lock_sha256": "59fdd47dfc2e35b9a5f39300d368348bd64ed89785f2b631a9cf3e298a152794",
+  "all_same_condition_repeats_exact": true,
+  "invariant_actions_and_trajectories_exact": true,
+  "native_first_action_divergence": 50,
+  "success": {
+    "native_singleton": true,
+    "native_dynamic": true,
+    "patched_singleton": true,
+    "patched_dynamic": true,
+    "native_singleton_repeat": true,
+    "native_dynamic_repeat": true,
+    "patched_singleton_repeat": true,
+    "patched_dynamic_repeat": true
+  },
+  "independent_audit_pending": true
+}

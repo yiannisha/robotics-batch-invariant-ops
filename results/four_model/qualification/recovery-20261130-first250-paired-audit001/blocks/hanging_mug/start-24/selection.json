@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "hanging_mug",
+    "seed": 300029,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "039_mug/base6",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "instruction": "Lift the cylindrical mug with handle from the table, spin it, set it down, and hang it on the rack with straight and slanted rods.",
+    "canonical": {
+      "observation_sha256": "ec43f1fe71f1a69f54ac59e02a11e50d74f4d45cb357d72e7b6d2f117da81ecd",
+      "physics_sha256": "ac3ca1c61fcead13da84779231eb9510fef2ead7a50764cf8104b783291806c2",
+      "rng_sha256": "cdb0980a1318d1add4c7bf9b5325447d65234ce1b8f8e66e7a892529f40a627e",
+      "task_state_sha256": "9102a6da912293d5e844e4978f81518ccb76363d7f0ecde3c633b31e97f22489",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 900,
+        "eval_success": false,
+        "instruction": "Lift the cylindrical mug with handle from the table, spin it, set it down, and hang it on the rack with straight and slanted rods."
+      },
+      "raw_frame": "frames/97c9140edc201a1f40aff44dd086eccf95fb911ec77543722f5db9c0c95d7ec2.pt.gz"
+    }
+  }
+}

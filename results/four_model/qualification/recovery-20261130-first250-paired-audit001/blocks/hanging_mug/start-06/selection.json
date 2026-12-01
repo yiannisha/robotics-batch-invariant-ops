@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "hanging_mug",
+    "seed": 300007,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "039_mug/base2",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "instruction": "Pick up the smooth ceramic mug, rotate it, place it on the table, and hang it on the dark gray rack with flat back.",
+    "canonical": {
+      "observation_sha256": "bb6739b610da093d1c3f849959b61dea80e590240655cbc36165096e23328090",
+      "physics_sha256": "8f71f4a3a46dcc43a3a32d8d74fbd707b66bc21b5ab2456929e2e5ade03c07c8",
+      "rng_sha256": "c11fb6bba16b2a3b9c4624124e76f179f7c6ae76320292c2f231e5bf5d8f19db",
+      "task_state_sha256": "ca2882b8a061eb5043d9a0a31a3c1c04d186f288dbbb1d0efea30b55d82c8cca",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 900,
+        "eval_success": false,
+        "instruction": "Pick up the smooth ceramic mug, rotate it, place it on the table, and hang it on the dark gray rack with flat back."
+      },
+      "raw_frame": "frames/a98a65405bdb0ba4f1964893b557cd65a78c3eb6169d92d49c3d38c6d77b0795.pt.gz"
+    }
+  }
+}

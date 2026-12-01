@@ -1,0 +1,36 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "lift_pot",
+    "seed": 300077,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    "instruction": "Together lift the dark gray cooking kitchenpot up",
+    "canonical": {
+      "observation_sha256": "a940bc6ea5e677c5f0d6ee254a4c9a0f8a25f11e297d66f1c96532310a35d047",
+      "physics_sha256": "1e083ee020eac55ac818793fa5476185c50542292f9ec0232a18b32f787a44f0",
+      "rng_sha256": "c762d3131a926ed16005c5e1f7e77ca5da0b087442c0a9b802e278b26829cb16",
+      "task_state_sha256": "d7518b847f509278435cf54da1a1c0827d7f3f5db4188eee01bd4bdd9fef6c44",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 400,
+        "eval_success": false,
+        "instruction": "Together lift the dark gray cooking kitchenpot up"
+      },
+      "raw_frame": "frames/2e5e0bb0b77786a0803ec4ab4b9ce15bdf29937c26ac990933604820b191b2e5.pt.gz"
+    }
+  }
+}
