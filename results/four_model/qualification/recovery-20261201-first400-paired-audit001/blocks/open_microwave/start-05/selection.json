@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "open_microwave",
+    "seed": 300009,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "044_microwave/base1",
+        "{a}": "left"
+      }
+    },
+    "instruction": "Open the dark gray microwave using the left arm.",
+    "canonical": {
+      "observation_sha256": "e7efa799fd122c3dea8f4d30232a7a80b24a62fe26d2dcaacae0c89d81844f77",
+      "physics_sha256": "740e14e5f946c8b3b5d86cda273473c9c441867a9cea9ad0a641859d073d8751",
+      "rng_sha256": "da63d34adee86fc5c15419f685ad47a8acb5b1eb0551b78b799c2f85e2cc5a9a",
+      "task_state_sha256": "b99810a0ceb8eebf56e9c94f0e7b1e36733cea217087f9f68efef4b410348e26",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1500,
+        "eval_success": false,
+        "instruction": "Open the dark gray microwave using the left arm."
+      },
+      "raw_frame": "frames/b6900ee31adc5bfb3f33f69356da1ad41d69f0d967c73fdf5b16f21aa62490ce.pt.gz"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "hanging_mug",
+    "seed": 300022,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "039_mug/base2",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "instruction": "Grab the cylindrical mug, turn it, set it on the table, then hang it on the medium-sized rack.",
+    "canonical": {
+      "observation_sha256": "dcb701d8fe6b5b14b78e377729a1efbc4fc963ac86ccf366426257b5a8f3d149",
+      "physics_sha256": "bce71f9d30f6454306cdd9e6a7f9ad024271da8ad6e8cd123d7de841240a5251",
+      "rng_sha256": "99b0376c558d3535d4ff6d3d1fd5c4d9ced7412696d9da006a97b03fc84b8ba5",
+      "task_state_sha256": "ca2882b8a061eb5043d9a0a31a3c1c04d186f288dbbb1d0efea30b55d82c8cca",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 900,
+        "eval_success": false,
+        "instruction": "Grab the cylindrical mug, turn it, set it on the table, then hang it on the medium-sized rack."
+      },
+      "raw_frame": "frames/2a06e37385b16011da41dd88fa3610ec479bd6662c8e8c348dcdc7698960389d.pt.gz"
+    }
+  }
+}

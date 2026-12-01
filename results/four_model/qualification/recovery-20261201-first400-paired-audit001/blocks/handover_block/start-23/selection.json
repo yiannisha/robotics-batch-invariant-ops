@@ -1,0 +1,34 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "handover_block",
+    "seed": 300025,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {}
+    },
+    "instruction": "Grab the red block with the left arm.",
+    "canonical": {
+      "observation_sha256": "f635c87349e2ea9ea4b151f69a1b6403bbb705e97f25bc790f898fb3691659cc",
+      "physics_sha256": "cc239700b73b5e67b10a5d0f7200132b6d4cf833bbefce69043b8cbfad99427a",
+      "rng_sha256": "00cf75db6cd84e0e20fe0823bccb20d722ef7e189c70e1e0b562fe484999ea76",
+      "task_state_sha256": "edab612ffd580c5f035ee0ff616d719d10c703ab73e2d0a9f9454fdbddc43a58",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 800,
+        "eval_success": false,
+        "instruction": "Grab the red block with the left arm."
+      },
+      "raw_frame": "frames/77fecdf89895ff5601d4bfe86ffb35e88df5396ba92e7acd93ad869ea89ae0b7.pt.gz"
+    }
+  }
+}

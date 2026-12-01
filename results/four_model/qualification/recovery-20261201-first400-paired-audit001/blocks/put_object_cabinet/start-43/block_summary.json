@@ -1,0 +1,20 @@
+{
+  "task": "put_object_cabinet",
+  "initialization": 43,
+  "seed": 300265,
+  "candidate_lock_sha256": "59fdd47dfc2e35b9a5f39300d368348bd64ed89785f2b631a9cf3e298a152794",
+  "all_same_condition_repeats_exact": true,
+  "invariant_actions_and_trajectories_exact": true,
+  "native_first_action_divergence": 50,
+  "success": {
+    "native_singleton": false,
+    "native_dynamic": false,
+    "patched_singleton": false,
+    "patched_dynamic": false,
+    "native_singleton_repeat": false,
+    "native_dynamic_repeat": false,
+    "patched_singleton_repeat": false,
+    "patched_dynamic_repeat": false
+  },
+  "independent_audit_pending": true
+}

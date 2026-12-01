@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "open_microwave",
+    "seed": 300035,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "044_microwave/base0",
+        "{a}": "left"
+      }
+    },
+    "instruction": "Pull the medium-sized rectangular microwave with textured top open with the left arm.",
+    "canonical": {
+      "observation_sha256": "6a7887ad227a78ebdbed996edfa6f3be226bd93c9f05d86718e8a722b711e360",
+      "physics_sha256": "ef83c1731f792487896b8828ad306799118fbffe623c5313c3749af055da77d4",
+      "rng_sha256": "017a83065d39eadf65c7ab53e9b25c2ade70fa189119ae50b85fbbc4b0daaf09",
+      "task_state_sha256": "09ec236493e649b41e14e8840e47590376cea80aeb6169c60ccdbf061ec34454",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1500,
+        "eval_success": false,
+        "instruction": "Pull the medium-sized rectangular microwave with textured top open with the left arm."
+      },
+      "raw_frame": "frames/d5bdb8406a170b4dc52ad6ef819507872d5ca9351b0478fae378e59d9fadcff7.pt.gz"
+    }
+  }
+}

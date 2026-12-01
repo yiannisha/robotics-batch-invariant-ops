@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300248,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "107_soap/base1",
+        "{B}": "036_cabinet/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Open the cabinet with smooth finish's drawer and set the hand-sized gray soap inside with the other arm.",
+    "canonical": {
+      "observation_sha256": "264d83e0a89f594d76b27c50bcda2da64ea288316be7dad6ac9bf03fd82c2a2e",
+      "physics_sha256": "a1a17457e3a51e49783d139da1a26920d6eb161f5c70b1e6ca864b8e9b0a4e1d",
+      "rng_sha256": "1bf721a143e606c585b01b023b059432f4acbf8cdbf6c1a0ae3b24799de84307",
+      "task_state_sha256": "3f5964c8ac78bd05a121d724b446ac2be5a3a5eb79b1bac011092b9516ae1c0b",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Open the cabinet with smooth finish's drawer and set the hand-sized gray soap inside with the other arm."
+      },
+      "raw_frame": "frames/2e28345966de5e00e3275a58d99f2fe7da4f7c82cdf01bf765194f2c0428d32b.pt.gz"
+    }
+  }
+}

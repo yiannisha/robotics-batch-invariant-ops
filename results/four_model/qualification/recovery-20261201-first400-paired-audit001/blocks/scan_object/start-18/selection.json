@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300086,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base2",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Pick the handheld scanner with blue activation trigger, grab the light beige cube, and scan the light beige cube with the handheld scanner with blue activation trigger.",
+    "canonical": {
+      "observation_sha256": "a3db6c9d8803ba0aef2b15e08b0c9646b5dfc8803d2229f9ffaa32aa1deb69f9",
+      "physics_sha256": "7a281748ca895d1e80ed995246cd4020f5c0e111e0f7087e76adbb7876484641",
+      "rng_sha256": "51b1f135f35723deb67f19b32279faabb7fc1206234b9728d1ac0fdcf0a8934f",
+      "task_state_sha256": "e4a36304f93a680320878f21f75e7eac3572fd3581090520c57a5cea03b3863e",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Pick the handheld scanner with blue activation trigger, grab the light beige cube, and scan the light beige cube with the handheld scanner with blue activation trigger."
+      },
+      "raw_frame": "frames/466cf5e9532751301757d09e4a62614b93bf270a2a4980e791f67e8ca217d2e9.pt.gz"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "hanging_mug",
+    "seed": 300011,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "039_mug/base1",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "instruction": "Grab the medium black mug from the table, rotate it, and set it in the center. Then hang the medium black mug on the rack with straight and slanted rods.",
+    "canonical": {
+      "observation_sha256": "93d38441475e543ba4cd7fe72fb70a59dd1dfe129447e202d602b85cdd251fea",
+      "physics_sha256": "5f5e916fe89aa42e8917158d590b11c705b741d5a2e14d25930d7fe57aacc7ff",
+      "rng_sha256": "7921d8b69e08a1e2b3e9c081c0fb5c4998a0c35e0cca7eaa62cfd868f6981322",
+      "task_state_sha256": "d7c1e692d9ab3798342c639d86b99fffb198fe78906194d41e1d28fc3839830e",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 900,
+        "eval_success": false,
+        "instruction": "Grab the medium black mug from the table, rotate it, and set it in the center. Then hang the medium black mug on the rack with straight and slanted rods."
+      },
+      "raw_frame": "frames/688cd0a53bc90f64944dfe3b278f84a666de59180429f5a1271839ae7e1984b4.pt.gz"
+    }
+  }
+}

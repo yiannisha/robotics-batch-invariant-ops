@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300241,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "077_phone/base2",
+        "{B}": "036_cabinet/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Open the cabinet with light wood panels's drawer and set the smartphone with black display inside with the other arm.",
+    "canonical": {
+      "observation_sha256": "396d78120576462f20b8694783958bc55155ed5de16b38153d9c36d8428b2a36",
+      "physics_sha256": "e11c454aa80bf422ecc5baed87eb5b95ab5a66e93be2f2790ff6ce6cf8dee004",
+      "rng_sha256": "f42338ec4f39ca94ea4ac2a387fd79bf63154d959845b5d59ab95a0b0294c176",
+      "task_state_sha256": "3d1a7943f318218e5b2e12e590c64c06ee8bd944b7580bda9ca6ff728ef1e909",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Open the cabinet with light wood panels's drawer and set the smartphone with black display inside with the other arm."
+      },
+      "raw_frame": "frames/f898841ccef05d56723df37bdfccf77dddd3a18e8125ffba8098ac9ca0b81191.pt.gz"
+    }
+  }
+}

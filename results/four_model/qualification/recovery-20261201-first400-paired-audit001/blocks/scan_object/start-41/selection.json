@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300169,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Lift the scanner with wide top section in one hand and grab the beige box with golden decoration with the other, then scan it.",
+    "canonical": {
+      "observation_sha256": "602d50f86e7d7613d5a7fcd53cf29e13845a33e8254f5f9e99496db0d94a6454",
+      "physics_sha256": "d25403b53d31b7d667daddb657490d2916d2540ed78cda6ff177706f8dfa4587",
+      "rng_sha256": "ba7e91fec31c968b6bb4dd9e4ee38e63221b7f118ef9d7383e5271d0122561f5",
+      "task_state_sha256": "a8c7db88a61c309d00fdbaaf1ad43ce1a3ce3873b0ea0d49adfa8105ee060c29",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Lift the scanner with wide top section in one hand and grab the beige box with golden decoration with the other, then scan it."
+      },
+      "raw_frame": "frames/f30a93f486f1010419da765d577a772b710ac6b20c5af588e8714647b007f166.pt.gz"
+    }
+  }
+}

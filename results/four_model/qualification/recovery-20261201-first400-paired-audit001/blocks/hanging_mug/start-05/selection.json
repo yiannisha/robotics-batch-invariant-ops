@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "hanging_mug",
+    "seed": 300006,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "039_mug/base4",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "instruction": "Grab the mug shaped like a cylinder from the table, rotate it, and set it in the center. Then hang the mug shaped like a cylinder on the medium-sized rack.",
+    "canonical": {
+      "observation_sha256": "0f6ed5257f8b2b4ec8fee1ab6db1f5ba4f2ce5f40198a79eb716d07739f93187",
+      "physics_sha256": "1f8979799f180861044499ae2e310a0dd01c4295ba6f7969e5d6889e351ffd8a",
+      "rng_sha256": "24c4317a94df04f60214cd0ee54ed62eb2cedafb2073cccf04cbf3ec9d25d854",
+      "task_state_sha256": "ef0d7541c37e0cbb2bcb8a546c5be31e7d1cba75e1638efb5031007b73bcb031",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 900,
+        "eval_success": false,
+        "instruction": "Grab the mug shaped like a cylinder from the table, rotate it, and set it in the center. Then hang the mug shaped like a cylinder on the medium-sized rack."
+      },
+      "raw_frame": "frames/be476bd7dc16709061e4128497e26362ea0f9286ee15d906b5678d9abca39cd1.pt.gz"
+    }
+  }
+}

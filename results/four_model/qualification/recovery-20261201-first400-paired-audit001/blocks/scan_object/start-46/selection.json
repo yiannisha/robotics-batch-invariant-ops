@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300182,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "024_scanner/base4",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Pick up the plastic yellow gun-shaped scanner, hold the black tea-box with golden details, and scan it with the plastic yellow gun-shaped scanner",
+    "canonical": {
+      "observation_sha256": "32c541440fd9a6c40ade2e89c3ba0c43e312c9a3b2c7c8b24f8d9eea8ed4b856",
+      "physics_sha256": "a7b3c128769a3b956c0ebd9c99800d79bc1ead71ee754db55adc756231d25bca",
+      "rng_sha256": "f09a5ec0cc8e0fe4a23e08027487a36341fa5e509518cb6fe7052eceab7908d9",
+      "task_state_sha256": "7062ccc0123b98cfaceae68f82a8e36f3483282a34cf7e788812b1b13105c11b",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Pick up the plastic yellow gun-shaped scanner, hold the black tea-box with golden details, and scan it with the plastic yellow gun-shaped scanner"
+      },
+      "raw_frame": "frames/2d2cf40f04294975812926d57088f06bca1cd02a3d29596ddd62d86dd4f9e8b7.pt.gz"
+    }
+  }
+}

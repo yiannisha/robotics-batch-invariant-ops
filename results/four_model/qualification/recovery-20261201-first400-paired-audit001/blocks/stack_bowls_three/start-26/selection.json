@@ -1,0 +1,36 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "stack_bowls_three",
+    "seed": 300054,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    "instruction": "Stack the three the light blue bowl with darkened rim one above the other.",
+    "canonical": {
+      "observation_sha256": "1cdda0a41f333c4e59532570eb79a8b61c0052094346d49102a42b1ec6ae76b1",
+      "physics_sha256": "14b9ef1b18dcd2d5da9b77fa6e505311e2cbe0afb63d34b3048537ecbb29cf76",
+      "rng_sha256": "4884d6363c866edb070a545ee2acab433832eef38d0fbf4ccaec2fefd16a856c",
+      "task_state_sha256": "f21b534c66ce5a7ebf9bfb96079b9ed33388d4ddeb3e23c9a856dd529c010f85",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1200,
+        "eval_success": false,
+        "instruction": "Stack the three the light blue bowl with darkened rim one above the other."
+      },
+      "raw_frame": "frames/970cdf00669b330362cfcb339f3089d75cfc9e357bd87893fc0437aeba576030.pt.gz"
+    }
+  }
+}

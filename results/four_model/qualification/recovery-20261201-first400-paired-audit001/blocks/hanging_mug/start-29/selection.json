@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "hanging_mug",
+    "seed": 300036,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "039_mug/base8",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "instruction": "Grab the dark mug with a curved handle from the table, rotate it, and set it in the center. Then hang the dark mug with a curved handle on the rack with straight and slanted rods.",
+    "canonical": {
+      "observation_sha256": "1009e6df411741ac9a01b7b205feef61d21bc08e9fcd99640b74cdf52b65b423",
+      "physics_sha256": "da20c85317081533cc3cc1e1147c3b87e4df86a3dbe8264cc0cd57005ed552b4",
+      "rng_sha256": "a05838d06f0de26427de23cd081ed7e402a3c89dc09b08055de9b97f7767f637",
+      "task_state_sha256": "4340fd1849174000ed8c14ef3b58deef35571975ab925f73caedcdeb5f1bcda9",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 900,
+        "eval_success": false,
+        "instruction": "Grab the dark mug with a curved handle from the table, rotate it, and set it in the center. Then hang the dark mug with a curved handle on the rack with straight and slanted rods."
+      },
+      "raw_frame": "frames/0941d0d53137a280c88247d430f037e1469111a51ef5b5ccadbfb23e1bab4039.pt.gz"
+    }
+  }
+}

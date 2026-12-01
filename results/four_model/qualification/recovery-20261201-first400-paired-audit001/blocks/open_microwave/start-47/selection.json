@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "open_microwave",
+    "seed": 300056,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "044_microwave/base0",
+        "{a}": "left"
+      }
+    },
+    "instruction": "Locate the medium gray microwave with top vents and open it using the left arm.",
+    "canonical": {
+      "observation_sha256": "e5783412cddc1b5dc644733d1d123419ad6175646bc68bd8e03d40891e599585",
+      "physics_sha256": "700d0780142c7c08a4fe624271cf8b79a42db0ce033688cf7e34e80f70853920",
+      "rng_sha256": "fac1fd35b23482779ab8991eda048a3335bfb6c1a27f66ef5a905b34f080b27e",
+      "task_state_sha256": "01063ace066537462e5ad15b792531212d98a9321787eecaf42ae404d27d910a",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1500,
+        "eval_success": false,
+        "instruction": "Locate the medium gray microwave with top vents and open it using the left arm."
+      },
+      "raw_frame": "frames/da461eed166bb26198b71b0b6d6492253d14dc8d084290b461cae26f8b98b007.pt.gz"
+    }
+  }
+}

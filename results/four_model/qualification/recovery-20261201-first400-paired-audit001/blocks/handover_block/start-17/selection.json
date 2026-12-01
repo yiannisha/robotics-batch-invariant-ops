@@ -1,0 +1,34 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "handover_block",
+    "seed": 300017,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {}
+    },
+    "instruction": "Pick up the red block and switch arms.",
+    "canonical": {
+      "observation_sha256": "8e9d2cf429cef3712a42601056ab8d8119bf3958cc8a17464c6b21c0f795d765",
+      "physics_sha256": "1adc0eea93fe23faf1825549d9df3a1e81a6a2e951146e8e8d5ac5f778dea3a9",
+      "rng_sha256": "236f8143be3b572888ba08594c143f39856079f4c3591091866cd2a69ea9d46e",
+      "task_state_sha256": "edab612ffd580c5f035ee0ff616d719d10c703ab73e2d0a9f9454fdbddc43a58",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 800,
+        "eval_success": false,
+        "instruction": "Pick up the red block and switch arms."
+      },
+      "raw_frame": "frames/50c83d70b8b48c13c4f3b087cd96794c373c655faaf46c91f9a448c24717e234.pt.gz"
+    }
+  }
+}

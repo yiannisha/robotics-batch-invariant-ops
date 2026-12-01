@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300268,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "075_bread/base4",
+        "{B}": "036_cabinet/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Pull out the drawer of the slanted wooden cabinet and set the loaf-shaped brown bread into it.",
+    "canonical": {
+      "observation_sha256": "d7b4524a891793d5ee7fbad8dd60a30b04a7c736f627675c13dfb63c0df5a7de",
+      "physics_sha256": "82197d629c659f4d14033631833f2cbb65f6c68c1dca8afdc71bc9bb35669cc8",
+      "rng_sha256": "8e6f71395762f569a146fdc8ca916a257870d2448a2bcd81665e6356fae0713a",
+      "task_state_sha256": "d7af71a785bcb1fc526aad162b61a92ab63a4a6fb28ca65099345abf9375497b",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Pull out the drawer of the slanted wooden cabinet and set the loaf-shaped brown bread into it."
+      },
+      "raw_frame": "frames/1c5095296042a4d65323381cbd36749f60f8dc84b1e73d8b4d17d78cfca91fee.pt.gz"
+    }
+  }
+}

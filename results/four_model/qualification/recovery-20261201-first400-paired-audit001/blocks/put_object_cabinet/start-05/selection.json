@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300033,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "057_toycar/base3",
+        "{B}": "036_cabinet/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Pull out the drawer of the cabinet with light wood panels and set the bright green toycar into it.",
+    "canonical": {
+      "observation_sha256": "0cf4bfc9c2636333384cc179e83da58b344f6877aaa0eeacdb1268ae74460ec4",
+      "physics_sha256": "0a65160725c89c2e4b92f5ad3fac81a410dd3548036f603f199c77fc12abc14a",
+      "rng_sha256": "e8061f506db72babb23ea926a7d7670e47529e9c5d5d13d77631dbe4b7d5b5ad",
+      "task_state_sha256": "c4cf7ad41b860674af5ab67d8467190ced2830a61d2d0915c2b95d902bc998ef",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Pull out the drawer of the cabinet with light wood panels and set the bright green toycar into it."
+      },
+      "raw_frame": "frames/b9feead636a4029e29e8f431303bbb460499a5747d3c2de19280b74fa742e511.pt.gz"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "stack_bowls_three",
+    "seed": 300027,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    "instruction": "Grab the small smooth brown-rimmed bowl, stack them one by one.",
+    "canonical": {
+      "observation_sha256": "01b7e32d2e6289ac88e9b58e6d6eebc762a885389ddd27ae99324b75ee67bb39",
+      "physics_sha256": "7779f6112a864a360809c641d5f86bc417213ed0c2526396772430a628e06fc6",
+      "rng_sha256": "714069990f6f0be8537598da0877e1626ba595c543e5f3edaabc0627c8708fb5",
+      "task_state_sha256": "f21b534c66ce5a7ebf9bfb96079b9ed33388d4ddeb3e23c9a856dd529c010f85",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1200,
+        "eval_success": false,
+        "instruction": "Grab the small smooth brown-rimmed bowl, stack them one by one."
+      },
+      "raw_frame": "frames/968df86add38407e83f2040e6ef77f09d62f259b507fcd49ef2c62d2975a6a1b.pt.gz"
+    }
+  }
+}

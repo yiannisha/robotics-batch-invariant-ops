@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "hanging_mug",
+    "seed": 300014,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "039_mug/base8",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "instruction": "Grab the mug with white logo print, turn it, set it on the table, then hang it on the medium-sized rack.",
+    "canonical": {
+      "observation_sha256": "d5840489ccd7c08cf2c62afa14c4d6270d5f4952d29e054ea9d47c7c14f5d2ea",
+      "physics_sha256": "7ffdff191eaf9d1afc56208ad0cb11a959092782605a8502eab69d681cf627bd",
+      "rng_sha256": "f0127a22313e6e24671dbcf9d07c7009409133958142acdc2817a0670ed7e26d",
+      "task_state_sha256": "4340fd1849174000ed8c14ef3b58deef35571975ab925f73caedcdeb5f1bcda9",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 900,
+        "eval_success": false,
+        "instruction": "Grab the mug with white logo print, turn it, set it on the table, then hang it on the medium-sized rack."
+      },
+      "raw_frame": "frames/316798d7b284d303b7635edb089816f7522e5c25891df5897fd5127cf213e396.pt.gz"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300004,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "047_mouse/base2",
+        "{B}": "036_cabinet/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Open the cabinet with light wood panels's drawer and set the hand-sized black-gray mouse inside with the other arm.",
+    "canonical": {
+      "observation_sha256": "6d1c8fe5e966c0b438873e26246193db965bc85ff11c4c082e92a952a0559640",
+      "physics_sha256": "cc9170469e7572a25656ca824498272adccfe8b019de40d735b2f3b3b46a4b2f",
+      "rng_sha256": "bf782fc7ddfffab742e7dff6b01cccb1edb4c41e3f8053206f018bee85cf1bcc",
+      "task_state_sha256": "3d791995dd998ec26d712239a799c2dd8969a865bc741ae402decabdb79123f4",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Open the cabinet with light wood panels's drawer and set the hand-sized black-gray mouse inside with the other arm."
+      },
+      "raw_frame": "frames/0f61b6b0c45d003a7a33344caa29328e53b3dc3631fb0aaec5afecfa2eed4666.pt.gz"
+    }
+  }
+}

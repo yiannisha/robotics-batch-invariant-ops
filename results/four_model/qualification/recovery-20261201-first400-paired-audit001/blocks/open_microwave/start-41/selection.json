@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "open_microwave",
+    "seed": 300050,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "044_microwave/base0",
+        "{a}": "left"
+      }
+    },
+    "instruction": "Use the left arm to open the gray and yellow rectangular microwave.",
+    "canonical": {
+      "observation_sha256": "88294cceb1b28c5fdd079b9ea9b79a9f6b2f8ef0d0363ce249f609495af4be3f",
+      "physics_sha256": "d325fe1cf41d7e6a88132b3bf87b240ae4cdc865ebadd7336d28ff102c45a254",
+      "rng_sha256": "9fe0136ff2cd819ca0a3973dfd628c0aa3517d58f33889190aaf2cce61fb7670",
+      "task_state_sha256": "4564989f9cac7ee640450951342884c3d90373c0fa60c90ca41156f4bbcf4df8",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1500,
+        "eval_success": false,
+        "instruction": "Use the left arm to open the gray and yellow rectangular microwave."
+      },
+      "raw_frame": "frames/c57024603346763ed1fb7660003970c96973c157666c20e0791053a5414137e3.pt.gz"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300245,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "047_mouse/base1",
+        "{B}": "036_cabinet/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Pull out the drawer of the cabinet with light wood panels and set the flat-bottomed mouse into it.",
+    "canonical": {
+      "observation_sha256": "a089699eb0a2b91553291a77c834d62fa0a93fa02f85a7da9716758f112320ff",
+      "physics_sha256": "9cd6164c0c8b479a43e0a5a26038056dea331ec925afaa679d72511918d1a5fd",
+      "rng_sha256": "3cb50ac3e63fe11af7b6a4e3a6df28576904e61d0943b65148060f3f9c8587de",
+      "task_state_sha256": "ccbd05df94c91b75c7cd4a6f1a51636fadf56ed76f71f4e59fb6fe45cbe0940d",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Pull out the drawer of the cabinet with light wood panels and set the flat-bottomed mouse into it."
+      },
+      "raw_frame": "frames/a15b1d453791d8ea2dec35ca7e5543e9075c2f8b4128c8ebfebe09b408fd92e3.pt.gz"
+    }
+  }
+}

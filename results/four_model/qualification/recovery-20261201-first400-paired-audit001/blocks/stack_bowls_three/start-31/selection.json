@@ -1,0 +1,36 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "stack_bowls_three",
+    "seed": 300063,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    "instruction": "Put the small smooth brown-rimmed bowl in a pile, largest to smallest.",
+    "canonical": {
+      "observation_sha256": "d69b785373c23fe3f474c8f902f00804aa2fa2db869fafbddb04b07aab0d6327",
+      "physics_sha256": "654698f3b6fac97af831186993847cbb8f2890895247b9b2c396a8302e65f446",
+      "rng_sha256": "4ca755eda581d6a6859aad33eb2f3c15d689fdfa32d164e566a7b6cb00d10ee3",
+      "task_state_sha256": "f21b534c66ce5a7ebf9bfb96079b9ed33388d4ddeb3e23c9a856dd529c010f85",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1200,
+        "eval_success": false,
+        "instruction": "Put the small smooth brown-rimmed bowl in a pile, largest to smallest."
+      },
+      "raw_frame": "frames/d564ffd5a272a57481b0cd64716ba5fd7d562e6f8900bf7f238a6edd04ece45c.pt.gz"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "stack_bowls_three",
+    "seed": 300064,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    "instruction": "Stack the first the smooth bowl with glossy finish, then the second, then the third.",
+    "canonical": {
+      "observation_sha256": "8ed0a1a97319bb1a03455bb66fe37749f299ec965c49014e49842c94f98846d0",
+      "physics_sha256": "dcae0abd49cc3173cadf52f33806e30aafc36a03cc2b8286030242104264eaf7",
+      "rng_sha256": "b8f41c241c0e8016da4a281fb089f15efcbc6a1197cc1a67986049e424531b8e",
+      "task_state_sha256": "f21b534c66ce5a7ebf9bfb96079b9ed33388d4ddeb3e23c9a856dd529c010f85",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1200,
+        "eval_success": false,
+        "instruction": "Stack the first the smooth bowl with glossy finish, then the second, then the third."
+      },
+      "raw_frame": "frames/8e23fbbbd33e2580c4cb2f4b41258d6328036a3e16d56f4a27aaf9a4262f6513.pt.gz"
+    }
+  }
+}

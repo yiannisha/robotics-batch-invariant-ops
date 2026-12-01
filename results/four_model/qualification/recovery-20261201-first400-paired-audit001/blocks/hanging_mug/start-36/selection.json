@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "hanging_mug",
+    "seed": 300046,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "039_mug/base0",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "instruction": "Pick the mug for liquids black ceramic body from the table, rotate it, place it in the middle, and hang it onto the medium-sized rack.",
+    "canonical": {
+      "observation_sha256": "0139f3e660084ad858a08c35fb9e288f1b03bf9d2fed52397dc4534380b5e1ea",
+      "physics_sha256": "3e9138646fccf7600a6fd3f8af21245c3c487f89cec9b3d22bdb6fa8ae6f3801",
+      "rng_sha256": "9f9f7ecfb7a5d138fe117c20564d1cd8f42ed1d98f0e892f3b4d5eac1a2d01f1",
+      "task_state_sha256": "d2194cbb5ce8374849b5b66c18f34561221e0c5c2d13e9f1142008117e9bf250",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 900,
+        "eval_success": false,
+        "instruction": "Pick the mug for liquids black ceramic body from the table, rotate it, place it in the middle, and hang it onto the medium-sized rack."
+      },
+      "raw_frame": "frames/85edbaf3b23624babbb26a878e7ef38f37012ad23b8fed563d75a4459ce9b87a.pt.gz"
+    }
+  }
+}

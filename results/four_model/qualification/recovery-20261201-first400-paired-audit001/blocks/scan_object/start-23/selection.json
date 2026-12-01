@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300108,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Grab the compact barcode scanner, take the small tea box, and scan the small tea box using the compact barcode scanner.",
+    "canonical": {
+      "observation_sha256": "1822e4855ed0494293b8a70c89e64411a66c645190cdc9f36de22db178658f61",
+      "physics_sha256": "e5b14c6875b0e6d7e81b19c9332118acef857f6b8d733de5085a7a9df4e58a3a",
+      "rng_sha256": "26d87e0b0e9ff61cb6677941fe9cc96025fa535c74eb4fa520e246a77e7aacaa",
+      "task_state_sha256": "cf7c33bd7fcecb79d3afcb429cb73d2b5b1ebdd85ec40a25f2ec1e2cc923cb1d",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Grab the compact barcode scanner, take the small tea box, and scan the small tea box using the compact barcode scanner."
+      },
+      "raw_frame": "frames/215ea4b7f4885118468bd7e83b9eb62bf21cc1689189f475c2617aa500592f68.pt.gz"
+    }
+  }
+}
