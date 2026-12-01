@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300136,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Pick the scanner for barcode scanning, grab the beige box with golden decoration, and scan it with the scanner for barcode scanning.",
+    "canonical": {
+      "observation_sha256": "b824d8c51f3bb22588c0d382523a0375414ee95ff33c7b00342c19ef91da2ab4",
+      "physics_sha256": "6da8063e214e0024e9e54e4b1c3eb66facb87baca036388bc34d04dd3918a3fe",
+      "rng_sha256": "2eb34cd99526c87532f2987230e93a6da481e1963c3a2a1046315d58ead199f4",
+      "task_state_sha256": "a8c7db88a61c309d00fdbaaf1ad43ce1a3ce3873b0ea0d49adfa8105ee060c29",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Pick the scanner for barcode scanning, grab the beige box with golden decoration, and scan it with the scanner for barcode scanning."
+      },
+      "raw_frame": "frames/61900338b71a61c680ed082b47f694f4160e574893e26770bdf6baf3d30417c8.pt.gz"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "click_bell",
+    "seed": 300003,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "050_bell/base0",
+        "{a}": "right"
+      }
+    },
+    "instruction": "Click the lightweight bell with smooth surface's top center on the table.",
+    "canonical": {
+      "observation_sha256": "55350debc18042a65a4548b4fc3fd22bea3821ef177b2b99b52252a245892682",
+      "physics_sha256": "a6adcba91b010e6f73c139169f632c866f773545453ce046a722fb259391d097",
+      "rng_sha256": "f51cd7d422741baca1931e33d9d2dc83004639809e019b674ab7809daa294ca3",
+      "task_state_sha256": "5a4d3b15f02ba4982a9542e5f842815909a6e3f6f09799a8b939cc59318bf0cc",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 400,
+        "eval_success": false,
+        "instruction": "Click the lightweight bell with smooth surface's top center on the table."
+      },
+      "raw_frame": "frames/90d2b688098522f248e9f74504ff690134821df298c2320161e7a54cb272a7ec.pt.gz"
+    }
+  }
+}

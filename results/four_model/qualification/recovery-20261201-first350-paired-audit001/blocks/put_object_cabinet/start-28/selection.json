@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300193,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "107_soap/base3",
+        "{B}": "036_cabinet/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Open the slanted wooden cabinet's drawer and set the skincare soap bar inside with the other arm.",
+    "canonical": {
+      "observation_sha256": "ff652d9551c7056e61adf15c488a4387b31cd59b86aab22d3907bbe058149c2c",
+      "physics_sha256": "cddcc79d90c6a26b0d9c59ffce0a5f8920065b5fbbb705242a38282fd6012669",
+      "rng_sha256": "ddc957618c287e15dd0049ff1e7070c2b1e265656a1cf32137665952e3301c98",
+      "task_state_sha256": "541d98b63abf2d7b914e256fbc8fcd9b704ee629f0dd2b38d78a344e61b56e94",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Open the slanted wooden cabinet's drawer and set the skincare soap bar inside with the other arm."
+      },
+      "raw_frame": "frames/d5dc6ee667d3b2f9a3b4cb312f67af49e7f0bf53f20d10f2b6e42ce6d5e72e5d.pt.gz"
+    }
+  }
+}

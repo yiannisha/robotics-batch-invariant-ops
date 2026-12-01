@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300105,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "073_rubikscube/base1",
+        "{B}": "036_cabinet/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Open the slanted wooden cabinet's drawer and set the red, blue, green, yellow rubikscube inside with the other arm.",
+    "canonical": {
+      "observation_sha256": "788058acc1ba8ef72cba82af7a7bbdd0902fdfb17a33f3baa6bad43324dbaa0a",
+      "physics_sha256": "ec77d46732280a5fbdac70c02ac4a965e91e7e46b50264f87edd66bd0bbc4047",
+      "rng_sha256": "9a3bc64b94524b57fb0a205b5162de726d2bfaf5b07d1a11f63f226ce3685737",
+      "task_state_sha256": "42b54fab7aa7d09533c15101ece020db0ee40770005123d15db86704b203eb70",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Open the slanted wooden cabinet's drawer and set the red, blue, green, yellow rubikscube inside with the other arm."
+      },
+      "raw_frame": "frames/cb4a950089f88814609a41227ae5b409e46773fc5023aa4f2b3137befc4b049d.pt.gz"
+    }
+  }
+}

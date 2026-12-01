@@ -1,0 +1,36 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "stack_bowls_three",
+    "seed": 300086,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    "instruction": "Pick up the first the smooth bowl with glossy finish and layer the rest above it.",
+    "canonical": {
+      "observation_sha256": "f24f5faba5fc4b0def5d9488899484b45734327ca74482848d2028edc6a04122",
+      "physics_sha256": "7d8aa288ad523c049a0cabda2f4b0265554177a16a845d46e6627445505dd3b0",
+      "rng_sha256": "ab113c5a228cc29c70754b8e373b4bca4aeda3531c7216858b50854b11cc3ebf",
+      "task_state_sha256": "f21b534c66ce5a7ebf9bfb96079b9ed33388d4ddeb3e23c9a856dd529c010f85",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1200,
+        "eval_success": false,
+        "instruction": "Pick up the first the smooth bowl with glossy finish and layer the rest above it."
+      },
+      "raw_frame": "frames/13987fed6dbd79b97f346934e6669b3bc68d532e7f520cbc3d53052a27158906.pt.gz"
+    }
+  }
+}

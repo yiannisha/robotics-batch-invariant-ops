@@ -1,0 +1,34 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "handover_block",
+    "seed": 300004,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {}
+    },
+    "instruction": "Pass the red block to the right arm and set it down.",
+    "canonical": {
+      "observation_sha256": "cd5118ca5a718759f81aee904f37b258b9cb9eb3199f0073b32c479a1abcddf3",
+      "physics_sha256": "7bfed2c91b628ff2c2a3ccc9306b8d139a6c7d4475b0528623c40530216e02b2",
+      "rng_sha256": "efff3f339d79457cb7c4ce93829f6af606f62e12c4108ac13a910e1f5e7006af",
+      "task_state_sha256": "edab612ffd580c5f035ee0ff616d719d10c703ab73e2d0a9f9454fdbddc43a58",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 800,
+        "eval_success": false,
+        "instruction": "Pass the red block to the right arm and set it down."
+      },
+      "raw_frame": "frames/8694f171b66fd0c04f8faec73c206550b72282e257f545634466f53786a59298.pt.gz"
+    }
+  }
+}

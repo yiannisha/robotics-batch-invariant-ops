@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300179,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "107_soap/base2",
+        "{B}": "036_cabinet/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Pull out the drawer of the cabinet with smooth finish and set the soap bar shaped rectangular into it.",
+    "canonical": {
+      "observation_sha256": "065735ad141ef190cb2968c89b94a61965fe3d7995e72209723be105c8c84b87",
+      "physics_sha256": "bfdaa0f58e8bffb3fa86a01fcba78eac17d07c3ddb87346c6595b14e0d6245af",
+      "rng_sha256": "2d77e3b366e7beefb29ea3e56d90f156713973c06f572a8cd6272748c7d0b8f9",
+      "task_state_sha256": "120f9d09e5546b4449691fffd1e39abd955323615240bbd30e64972f574063f4",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Pull out the drawer of the cabinet with smooth finish and set the soap bar shaped rectangular into it."
+      },
+      "raw_frame": "frames/20f38c8a6c0b114a5267d14723b7ee09414f1654699edb9d2a8765ddc3a0d2ba.pt.gz"
+    }
+  }
+}

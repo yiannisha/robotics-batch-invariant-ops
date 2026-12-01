@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "click_bell",
+    "seed": 300035,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "050_bell/base0",
+        "{a}": "left"
+      }
+    },
+    "instruction": "Use the left arm to press the lightweight bell with smooth surface's top center.",
+    "canonical": {
+      "observation_sha256": "0b4af3f495c4f69e05c24e90f17d0797dd1cfedec2fe8dd14d6c6ace8ee7c137",
+      "physics_sha256": "9dd7512937aba4eaf018a293b72c3a8c0e9b0078d63f835bc466485813e7c4ec",
+      "rng_sha256": "017a83065d39eadf65c7ab53e9b25c2ade70fa189119ae50b85fbbc4b0daaf09",
+      "task_state_sha256": "04aa235f4767b09498ba732f9739065f5ff089f550cce2d57aab540a64e649a9",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 400,
+        "eval_success": false,
+        "instruction": "Use the left arm to press the lightweight bell with smooth surface's top center."
+      },
+      "raw_frame": "frames/42fc54ac3e1b8a0e8d13b7fd79549c00a2a3f587e82de661ca983f1c4e0ba0d0.pt.gz"
+    }
+  }
+}

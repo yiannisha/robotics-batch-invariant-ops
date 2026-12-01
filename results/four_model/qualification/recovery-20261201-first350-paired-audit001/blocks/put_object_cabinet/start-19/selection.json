@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300119,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "036_cabinet/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Open the cabinet with light wood panels's drawer and set the palm-sized black stapler inside with the other arm.",
+    "canonical": {
+      "observation_sha256": "6ba5deb0ba44380384a9b0f3a9db1bb3e43ea8a7fc4a7b8242a933bda5adbbb1",
+      "physics_sha256": "dcc08271e112d858603af4d795338fc82aaf3dbc8109429952b9ba7cd9679be3",
+      "rng_sha256": "af96abc8409d67a4f69690a0c677c5b014ba3e7c0a7c01cc478a9daddae33544",
+      "task_state_sha256": "418a1bd95c6fa3c739db21b51cc6fa8c3cf962f91b92b8893fabbeb9be8efdb4",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Open the cabinet with light wood panels's drawer and set the palm-sized black stapler inside with the other arm."
+      },
+      "raw_frame": "frames/e45bc432890f236bf93b1ec1610ab2ebcbeaa595aa5870a922db547533a08579.pt.gz"
+    }
+  }
+}

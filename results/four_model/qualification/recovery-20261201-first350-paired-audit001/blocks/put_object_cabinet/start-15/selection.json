@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300100,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "077_phone/base0",
+        "{B}": "036_cabinet/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Open the cabinet with smooth finish's drawer and set the white-sided phone inside with the other arm.",
+    "canonical": {
+      "observation_sha256": "6e685d9ad4a9ade503ed4d7149d024d608ca42110070413049e600c5134faa1a",
+      "physics_sha256": "640595ec3a05e501add395af036b010c28965b42cc2349293ab8dbedbdd98e86",
+      "rng_sha256": "4ebc1d262ec1d33cfe254b8f4ab00fea75fa8d460e236449a8ada2c0cb257d64",
+      "task_state_sha256": "00dc67c761ef5cda7050fdc5c44cefb60bfd33b4d90820a745ba4db17439a4ad",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Open the cabinet with smooth finish's drawer and set the white-sided phone inside with the other arm."
+      },
+      "raw_frame": "frames/7e1df2dcfa10cec707a8752cbb57c0cb56214137ccf4cf4add46309ecefc4b85.pt.gz"
+    }
+  }
+}

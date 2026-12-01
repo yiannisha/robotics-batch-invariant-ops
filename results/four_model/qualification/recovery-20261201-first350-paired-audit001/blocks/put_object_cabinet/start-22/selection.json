@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300143,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "036_cabinet/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Pull out the drawer of the slanted wooden cabinet and set the black box with smooth surface into it.",
+    "canonical": {
+      "observation_sha256": "8468d3d4fd71cb4039848c9e50f8d322a3e3b193c10becd19b450c21b84fbde6",
+      "physics_sha256": "57fbf31e8fd1ac8f14acffcc438e2fb3c01d71778a883d7a290a41cb99450dc5",
+      "rng_sha256": "12ddbb9bb01880c68f0a8101e9782eaa1fc337261deb0f752da4ef9c3870e036",
+      "task_state_sha256": "2d7ce45fdace641ab4d276026ec7d976e02ac72baf1d3b09f6c619f06eda889b",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Pull out the drawer of the slanted wooden cabinet and set the black box with smooth surface into it."
+      },
+      "raw_frame": "frames/e36e44cfe1d25cfc057322c0d92842e36a01d05b2abef637efe1507ba00aaacd.pt.gz"
+    }
+  }
+}

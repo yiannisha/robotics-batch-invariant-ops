@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300282,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "057_toycar/base3",
+        "{B}": "036_cabinet/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Pull out the drawer of the cabinet with smooth finish and set the plastic toycar into it.",
+    "canonical": {
+      "observation_sha256": "9cb3738457236a5231b7fa86aa7aa1a1048e4da9b0ef49cce227a1dfcbd2c7be",
+      "physics_sha256": "4d7896cabe27021fbabe50e03a143ecd385af3a716f868b0d0aa3bce96d88e25",
+      "rng_sha256": "b43e2c87df4ae7b1931b8e524625d104d322a1a1ddb70af1694ac4037a7f2e06",
+      "task_state_sha256": "1f6203845d66e4d0f50817e3c986013e909ad31f6c45403633cd71165a4f26b7",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Pull out the drawer of the cabinet with smooth finish and set the plastic toycar into it."
+      },
+      "raw_frame": "frames/c6d2b6ec69f686e1b770a0cf480c9fb1a4c70f03655bcc047b447d122b4d09d2.pt.gz"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300216,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "073_rubikscube/base0",
+        "{B}": "036_cabinet/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Open the slanted wooden cabinet's drawer and set the handheld rubikscube inside with the other arm.",
+    "canonical": {
+      "observation_sha256": "b830c43833a9ab6b755f8f44ffad332b6c462d86de643131f13180a65dd57851",
+      "physics_sha256": "093cf0a79f1b2ee01a6c9535fd125649ba2bd8f8f9e514e49ce0ac7784119483",
+      "rng_sha256": "5dc5e1c10ef323c87b8c75912cac6da1b87785d26325b3f849e02513f2e5ed58",
+      "task_state_sha256": "622d5c4e195721bfdbc9a2d1f08ee2b2f5ca14471e9ad5d3c24a4f2dc4560117",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Open the slanted wooden cabinet's drawer and set the handheld rubikscube inside with the other arm."
+      },
+      "raw_frame": "frames/acee35ff0928e4cd8c6c99a82ce618a7b4d5e017ddbd2126c4d70f192ba4c5a5.pt.gz"
+    }
+  }
+}

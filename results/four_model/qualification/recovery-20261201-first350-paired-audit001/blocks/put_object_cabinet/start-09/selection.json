@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300064,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "107_soap/base1",
+        "{B}": "036_cabinet/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Open the cabinet with smooth finish's drawer and set the solid gray rectangular cleaning soap inside with the other arm.",
+    "canonical": {
+      "observation_sha256": "7316458391e861751a9b5b6baeb991f3f9f2478966455e44683681a04cb04d0d",
+      "physics_sha256": "607c0cf71cf712015ff1185ebb8a51d935eaafda3772fbb923d03c3edd949ea3",
+      "rng_sha256": "0f6814d2d602a642f1c63f20595237ba5cf1ea4cf7cce74a14ac3f25f19b3a7c",
+      "task_state_sha256": "dac54a481e8ada296eb301a5a3751057fd45d1154ff715f8ca9d5fed2693a6a9",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Open the cabinet with smooth finish's drawer and set the solid gray rectangular cleaning soap inside with the other arm."
+      },
+      "raw_frame": "frames/a0544b6d2c993ad674e06a44ba2708933e6da8e62ebfa747578e749cba811204.pt.gz"
+    }
+  }
+}

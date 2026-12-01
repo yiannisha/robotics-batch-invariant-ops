@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "click_bell",
+    "seed": 300021,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "050_bell/base1",
+        "{a}": "left"
+      }
+    },
+    "instruction": "Use the left arm to press the bell with raised round top's top center.",
+    "canonical": {
+      "observation_sha256": "42652b48cccad71ace883d9f0a1263a2ce50361aa048ca1cd1ab0fb8c951a21b",
+      "physics_sha256": "59b100c9155ab9ecaf88d15bc5b5b076b5dca13323d836d1d4c44d6298f0c5a8",
+      "rng_sha256": "662dd51c939c873b2388b7904c428d02c04c3e78f703de638ea8fcb2bcb3ac12",
+      "task_state_sha256": "622666882001483c45733467401af6a39915e2a3a3f350dd412723bee3b40cf0",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 400,
+        "eval_success": false,
+        "instruction": "Use the left arm to press the bell with raised round top's top center."
+      },
+      "raw_frame": "frames/cb64c3f3af0601f45979d00530b2a2194a95dc63e547e47c0ea43c54b075519b.pt.gz"
+    }
+  }
+}

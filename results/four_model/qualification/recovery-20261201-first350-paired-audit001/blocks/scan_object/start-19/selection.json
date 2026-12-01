@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300087,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "024_scanner/base4",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Grab the plastic yellow gun-shaped scanner, take the tea-box with smooth glossy finish, and scan the tea-box with smooth glossy finish using the plastic yellow gun-shaped scanner.",
+    "canonical": {
+      "observation_sha256": "4c2764d53060ce2b1a9889772b8b2161b02163dd7b452fc6e0165128f0b031ec",
+      "physics_sha256": "b921452348b278838f1800822d942b5c2aa8731f72f92e82681c72bdb2009de6",
+      "rng_sha256": "ca6b9d50115b61f308e1170ff8f3c9602a7b19b4c1ae642754aaf85a946fa456",
+      "task_state_sha256": "384346ade7bc73014b863bf7a12ddd5d72072fbff8bd18c7756df02bd51cd5a6",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Grab the plastic yellow gun-shaped scanner, take the tea-box with smooth glossy finish, and scan the tea-box with smooth glossy finish using the plastic yellow gun-shaped scanner."
+      },
+      "raw_frame": "frames/8dd189ea1bb0c61c5ccc079ec3e025e9fed2fcd23db3248fc34a8a0f1aac99fd.pt.gz"
+    }
+  }
+}

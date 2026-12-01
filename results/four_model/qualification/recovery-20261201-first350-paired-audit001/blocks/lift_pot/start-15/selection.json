@@ -1,0 +1,36 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "lift_pot",
+    "seed": 300043,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    "instruction": "Lift the kitchenpot with two side handles using both arms",
+    "canonical": {
+      "observation_sha256": "6603edf769288f4d0d6c30317b7bd7e08bc672fafb14b3928da77fce9b3de478",
+      "physics_sha256": "fe0596f33bfd918f15ff9e7130a7cded4d56e58478967708405fcbedc0ab67c1",
+      "rng_sha256": "224e920d4abc97ab48a27452c08c3b1c0faec075e84a4579b34a35d5997cbfad",
+      "task_state_sha256": "fef5af1756866408458111fafde913f3cc49d222d58ed55a4066aa7f011bad14",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 400,
+        "eval_success": false,
+        "instruction": "Lift the kitchenpot with two side handles using both arms"
+      },
+      "raw_frame": "frames/34cc60040b07ead97eb129f63fc54dbe77faaf40ebb3d777bdde76bffb7e65bd.pt.gz"
+    }
+  }
+}

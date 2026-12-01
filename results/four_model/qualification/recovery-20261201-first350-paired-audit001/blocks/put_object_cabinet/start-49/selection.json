@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300294,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "036_cabinet/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Open the cabinet with light wood panels's drawer and set the compact stapler inside with the other arm.",
+    "canonical": {
+      "observation_sha256": "9225605ba04d7700def63dc07cac28f9622b0c22c0436c99d14b35cdf4a60945",
+      "physics_sha256": "4dc0eca2890502affc4be1fb8006eb0cf00d928b83b09ddcca98adfa6d4c0d6e",
+      "rng_sha256": "d092318f95c72aaa9d7be03fd4977ecd0ca2aede9e9fa8f0ecdeaae8e6907e47",
+      "task_state_sha256": "b49816fbd931d33324024257880b097c0932aba06b2b00b95cd4fae53efc0bb2",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Open the cabinet with light wood panels's drawer and set the compact stapler inside with the other arm."
+      },
+      "raw_frame": "frames/e4046778158ae3b1213db114be54257aa084890d449e3fededa4d46c84983197.pt.gz"
+    }
+  }
+}

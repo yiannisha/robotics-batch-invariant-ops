@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300129,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base4",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Grab the yellow and black scanner, take the beige box with golden decoration, and scan the beige box with golden decoration using the yellow and black scanner.",
+    "canonical": {
+      "observation_sha256": "99cc3582112057547a0dedc4379491d04c65e44d7c5fa18e6ab9bc2cf9ffa802",
+      "physics_sha256": "cd35db3e7863de21f5c94c70da5c47c348d1eb5b721f2f6b5d6742a5c6d426d8",
+      "rng_sha256": "e0d1c699f327a667bd6dfdeec4fc0b1c23b48ecf2d6d2ac670dd66ee748eba45",
+      "task_state_sha256": "28fa1c33ff32daf8eedc082171b7c307ea450c9bf1757f3d9e25ed141f3333f1",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Grab the yellow and black scanner, take the beige box with golden decoration, and scan the beige box with golden decoration using the yellow and black scanner."
+      },
+      "raw_frame": "frames/4092c398d8e230fd8205990d49997396ae0a6eebfed99612362d76a7ec643605.pt.gz"
+    }
+  }
+}

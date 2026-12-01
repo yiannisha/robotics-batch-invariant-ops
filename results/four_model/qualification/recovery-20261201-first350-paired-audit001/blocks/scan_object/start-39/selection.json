@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300165,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "024_scanner/base1",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Grab the scanner for barcode scanning, take the medium tea-box for gatherings, and scan the medium tea-box for gatherings using the scanner for barcode scanning.",
+    "canonical": {
+      "observation_sha256": "729231bb223af56e6285fb6aef7fde3529913acd2855bfd700b34307df701fc9",
+      "physics_sha256": "994fc039b061d13e5b9a030d5b3b4b27ac0828f032aa2ee6964f572668d9466d",
+      "rng_sha256": "6da129950bf406ad692c77fa451441bb2007a1cf27825e18769c6ecb5556a5b4",
+      "task_state_sha256": "75ab74cdb1cd2be4521e98ec13df5e4edb5d5bea30fd8dd6bd7e881ca77dabd3",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Grab the scanner for barcode scanning, take the medium tea-box for gatherings, and scan the medium tea-box for gatherings using the scanner for barcode scanning."
+      },
+      "raw_frame": "frames/3ae4b1551578839f8666f50ecfec01e517011773b2a3c294466b5e2cfc13fcd1.pt.gz"
+    }
+  }
+}

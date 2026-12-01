@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300095,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "047_mouse/base1",
+        "{B}": "036_cabinet/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Open the cabinet with smooth finish's drawer and set the mouse with scroll wheel inside with the other arm.",
+    "canonical": {
+      "observation_sha256": "55b058e375b690f45ef0fbc653fa6d40bdf0ae7114fe48f1a2c880f2c91b5502",
+      "physics_sha256": "b87dc744b5cc323e5d6126539f97985163e5b3ca5c6128fb0948edd205789a8e",
+      "rng_sha256": "997a855d948f6fa45e2d0d67445c733e9a32d81e5fab7b791c9028e6eb3499ac",
+      "task_state_sha256": "1e417ced1999f33e5c3b8807e503b6d5a0e6561c2138b2c6be8b2e468ee3dc16",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Open the cabinet with smooth finish's drawer and set the mouse with scroll wheel inside with the other arm."
+      },
+      "raw_frame": "frames/4fdb604a603ed4d9ba5308afcb8f72648676a795509456206c3e85ded3db64ac.pt.gz"
+    }
+  }
+}
