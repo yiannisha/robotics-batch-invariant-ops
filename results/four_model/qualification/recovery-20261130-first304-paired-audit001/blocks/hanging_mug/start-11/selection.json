@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "hanging_mug",
+    "seed": 300012,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "039_mug/base9",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "instruction": "Pick up the simple white cylindrical mug, rotate it, place it on the table, and hang it on the dark gray rack with flat back.",
+    "canonical": {
+      "observation_sha256": "b036d88ca20b83b7afaa32cef4c696e6ddaa0efc6c6d926d66ef8801f9de43b0",
+      "physics_sha256": "f133f8d88144ce3d12ca21eac0a8a3ce9a9c6374f1d0ab89598680d17181fbc9",
+      "rng_sha256": "fb3ed31dddd1be5d2ed1eba5e5ee98e3ce152e4c46921e54820a365de4e2863f",
+      "task_state_sha256": "4e8a101f91949e76e40561ec150f40fd67a6d4ec3b4ac61969da780369f24a90",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 900,
+        "eval_success": false,
+        "instruction": "Pick up the simple white cylindrical mug, rotate it, place it on the table, and hang it on the dark gray rack with flat back."
+      },
+      "raw_frame": "frames/adaa722d46da49062cca69272cde2378dbe28ef2576c10aa655dbc332185c396.pt.gz"
+    }
+  }
+}

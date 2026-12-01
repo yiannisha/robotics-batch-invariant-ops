@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "click_bell",
+    "seed": 300023,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "050_bell/base1",
+        "{a}": "left"
+      }
+    },
+    "instruction": "Use the left arm to press the palm-sized bell's top center.",
+    "canonical": {
+      "observation_sha256": "6878aad784f863984b2f4112ae411110b6f1cbbf06695014508435a9fae60e51",
+      "physics_sha256": "7ced643abfe9785264cbbdffb29c04c7acd5bbc4bdca131fe29fcd41c123ff95",
+      "rng_sha256": "d9e5ba40a5df6b05eb693c18dea69f61a7f1d7c8c7dab80ea30e55c32dc98390",
+      "task_state_sha256": "622666882001483c45733467401af6a39915e2a3a3f350dd412723bee3b40cf0",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 400,
+        "eval_success": false,
+        "instruction": "Use the left arm to press the palm-sized bell's top center."
+      },
+      "raw_frame": "frames/01a683fa3b2d9d5a1e7405dd698a80e794e8ad5cdc91ba4da508ac83c7d37b90.pt.gz"
+    }
+  }
+}

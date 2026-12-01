@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300170,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Pick up the compact black barcode scanner, hold the tea box with green leaves, and scan it with the compact black barcode scanner",
+    "canonical": {
+      "observation_sha256": "e0c61ebd6d15468b82cef08595149323ca7eb1261f079ad8badd1ec92a17d9f0",
+      "physics_sha256": "137b897485d3e950a2e31a9e89640174aa56423cf118cfeeea6198e948432f4f",
+      "rng_sha256": "88e0ba5c0745dc395c7d684ed87afde0c68b4ba3830afb60e9c36d3e5fce4256",
+      "task_state_sha256": "d2c918dca42fb5fda4d2be0c43016cb8b1ccb90f4e352d764dc3289b9db570e6",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Pick up the compact black barcode scanner, hold the tea box with green leaves, and scan it with the compact black barcode scanner"
+      },
+      "raw_frame": "frames/787c80a61c44b5d83d55ca36009e84c938f11a616aedd216c17599a6f8e1c2bc.pt.gz"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "click_bell",
+    "seed": 300022,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "050_bell/base1",
+        "{a}": "right"
+      }
+    },
+    "instruction": "Click the bell with raised round top's top center on the table.",
+    "canonical": {
+      "observation_sha256": "1b0ecd422453a38e10b33cd989d071b9788cd97a78027b640ce516c45f5d8331",
+      "physics_sha256": "f0574d8f890a0b5440a20ac045f93544825d7853e5a31a862782c36250004902",
+      "rng_sha256": "bdf478ca418349ba93ddba4b6a8b1aa4fcc3a4d9bfaed5929949d0225e38ae62",
+      "task_state_sha256": "4b5ec43dd8741e0cd59936edea61e0344124f1ad1bd9306ef28ab535acb29b47",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 400,
+        "eval_success": false,
+        "instruction": "Click the bell with raised round top's top center on the table."
+      },
+      "raw_frame": "frames/4aca3512c69b88ac216df5d9e37ad2b69aa888117393492015f2eede74ccfe85.pt.gz"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300083,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Grab the black scanner with ergonomic handle, then pick up the tea-box with small handle, and use the black scanner with ergonomic handle to scan the tea-box with small handle.",
+    "canonical": {
+      "observation_sha256": "32005dcae629ac6f5728ee76d77feee6bab93bfe861581b9da4dbc7745e63496",
+      "physics_sha256": "2aace49b708140449acfa6f03200e98834e49154a74d5330fc105e9464cd5f94",
+      "rng_sha256": "d707feb815292b38ed6ef731a53186263467869803b0a0c256de38d069d7cb4e",
+      "task_state_sha256": "292487228e0fc809477c61f24a661d3612553d6c27957aba2386a2c17bdab995",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Grab the black scanner with ergonomic handle, then pick up the tea-box with small handle, and use the black scanner with ergonomic handle to scan the tea-box with small handle."
+      },
+      "raw_frame": "frames/46abbc85c8805f270c8b2c65b08162f89a442a525e3c95c19fa112554b079993.pt.gz"
+    }
+  }
+}

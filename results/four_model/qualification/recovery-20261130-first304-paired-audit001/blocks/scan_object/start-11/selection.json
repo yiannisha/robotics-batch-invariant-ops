@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300035,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Pick the compact black barcode scanner, grab the medium tea-box for gatherings, and scan the medium tea-box for gatherings with the compact black barcode scanner.",
+    "canonical": {
+      "observation_sha256": "78960624383518c2f2a3b2164e60bc0ee2bf6662a9fd723bac0cd628eff379b8",
+      "physics_sha256": "2907b1e6d4662376f8a61163ae5fbe9854dc881dfae2d85a23e4d3dc99da1797",
+      "rng_sha256": "f3576fb318fc48285586279f74708f93f2116a6251d055c00ebf93a09d637d8e",
+      "task_state_sha256": "a4aab91877656280ab39410091c0af75d3970ea41f9dfaf2ccec4229fc6ef1ba",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Pick the compact black barcode scanner, grab the medium tea-box for gatherings, and scan the medium tea-box for gatherings with the compact black barcode scanner."
+      },
+      "raw_frame": "frames/6971cb66d2a62196494fef5c61a350ced87c9d34e86e58da09f7cba9d99af9f5.pt.gz"
+    }
+  }
+}

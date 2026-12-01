@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "hanging_mug",
+    "seed": 300039,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "039_mug/base3",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "instruction": "Lift the printed beige mug from the table, spin it, set it down, and hang it on the medium-sized rack.",
+    "canonical": {
+      "observation_sha256": "59f4336d20cfcfc9feecc66c5b3c4b603b831958fe55c5d925752228058d0b4a",
+      "physics_sha256": "b8d4b24843fbff3f8729f247f63504006b356ea39f96d97d12b7383e829cb1cc",
+      "rng_sha256": "232fa367d5b0b477e4baa2d43cb68ae1cd81a856f03eb8aaf8a89e2a3fadee08",
+      "task_state_sha256": "3d729aff62475cd583fe7e9469c28e369db7d77d96a4bd3d8e4a376ad8571abe",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 900,
+        "eval_success": false,
+        "instruction": "Lift the printed beige mug from the table, spin it, set it down, and hang it on the medium-sized rack."
+      },
+      "raw_frame": "frames/326c3b5a217488abec25d3264ebf88f40663a0cf09911acb6531129ba66b83a5.pt.gz"
+    }
+  }
+}

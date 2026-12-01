@@ -1,0 +1,36 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "stack_bowls_three",
+    "seed": 300068,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    "instruction": "Grab the smooth bowl with glossy finish, stack them one by one.",
+    "canonical": {
+      "observation_sha256": "c8b605afb4fdb2d6452e537baeae2f50e0a417042b27482baae0a97fa4b9d544",
+      "physics_sha256": "2a150bd0473647048b16e5588bc30a9fa7866722697847e8a4368d47f00d87c2",
+      "rng_sha256": "3e5bdd63daea01113cc13a3e41ffc3c63e242bc5bf695bb4761b66879e1f1662",
+      "task_state_sha256": "f21b534c66ce5a7ebf9bfb96079b9ed33388d4ddeb3e23c9a856dd529c010f85",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1200,
+        "eval_success": false,
+        "instruction": "Grab the smooth bowl with glossy finish, stack them one by one."
+      },
+      "raw_frame": "frames/7dbe53f443e534032230c83794d75cb1fddd8a48654bd83ba917bae07a69570b.pt.gz"
+    }
+  }
+}

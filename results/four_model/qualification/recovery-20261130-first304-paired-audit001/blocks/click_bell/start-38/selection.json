@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "click_bell",
+    "seed": 300038,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "050_bell/base0",
+        "{a}": "right"
+      }
+    },
+    "instruction": "Use the right arm to press the smooth metal bell's top center.",
+    "canonical": {
+      "observation_sha256": "e81da0da962ff63d7b00fea6108ae0f3379d2ba8b32a5ca06e775d3b0ce5e74a",
+      "physics_sha256": "ccb7448885180d5f51bf8e97936f849f2f2850e05add6e2328d97c52d299e301",
+      "rng_sha256": "52d1d359337a32e3adf30b84aeaffa49307b35d2eb773fd3e9e9933ef438dc38",
+      "task_state_sha256": "5a4d3b15f02ba4982a9542e5f842815909a6e3f6f09799a8b939cc59318bf0cc",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 400,
+        "eval_success": false,
+        "instruction": "Use the right arm to press the smooth metal bell's top center."
+      },
+      "raw_frame": "frames/473b2dcced34369efc8a1467c5ea442b145ea6072fb501ddb5daae0120c0197a.pt.gz"
+    }
+  }
+}

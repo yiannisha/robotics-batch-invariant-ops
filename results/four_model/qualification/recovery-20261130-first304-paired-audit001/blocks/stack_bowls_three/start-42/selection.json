@@ -1,0 +1,36 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "stack_bowls_three",
+    "seed": 300080,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    "instruction": "Put the light blue bowl with darkened rim in a pile, largest to smallest.",
+    "canonical": {
+      "observation_sha256": "e27eb8f723f9568c663d6e36606057a429f06a8693d66a1f24a52680370165f2",
+      "physics_sha256": "4a69a5eabaa05beb673fb34811d491adc9d3ce07e59a87a1822bd6b820cb34b0",
+      "rng_sha256": "bdc45ded1fe019a194a51bbf88f7fb811b8837412f8cb46b85b1b4feedb2d05f",
+      "task_state_sha256": "f21b534c66ce5a7ebf9bfb96079b9ed33388d4ddeb3e23c9a856dd529c010f85",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1200,
+        "eval_success": false,
+        "instruction": "Put the light blue bowl with darkened rim in a pile, largest to smallest."
+      },
+      "raw_frame": "frames/a4b2c3652db003bbceae3e30a60cf202834213481426cbba259b9d5bbf437540.pt.gz"
+    }
+  }
+}

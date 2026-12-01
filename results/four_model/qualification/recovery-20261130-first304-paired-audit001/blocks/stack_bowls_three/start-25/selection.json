@@ -1,0 +1,36 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "stack_bowls_three",
+    "seed": 300052,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    "instruction": "Stack the smooth bowl with glossy finish by placing smallest on top.",
+    "canonical": {
+      "observation_sha256": "bfa9b515b88f13d3311e9fd936809c19cd91d96e11797d1b7ae645509db5b787",
+      "physics_sha256": "871a8068d726421476c9b3c53bcc94839c55784da68631eea953ee94d56915ce",
+      "rng_sha256": "feb1b0e7b87b6f1dec3b576bf377cf28352792e9d64d03c365103b02979eeab2",
+      "task_state_sha256": "f21b534c66ce5a7ebf9bfb96079b9ed33388d4ddeb3e23c9a856dd529c010f85",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1200,
+        "eval_success": false,
+        "instruction": "Stack the smooth bowl with glossy finish by placing smallest on top."
+      },
+      "raw_frame": "frames/044a4da2b381bfc92296384b8c264697a981ce3e9221f577313bdf54019a8fb7.pt.gz"
+    }
+  }
+}

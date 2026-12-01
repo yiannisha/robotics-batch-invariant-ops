@@ -1,0 +1,36 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "stack_bowls_three",
+    "seed": 300073,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    "instruction": "Start stacking the small smooth brown-rimmed bowl from the bottom to the top.",
+    "canonical": {
+      "observation_sha256": "f562b38ce507960e6d34cefbbbab0bfe3096d5b1c4f57d802e9aaf3fdb714b03",
+      "physics_sha256": "72f3138f84f2f0e5fcdbda712f7530b19d9ae656a9f290de938b2bf795428a3e",
+      "rng_sha256": "5d36813b1089f22620b70e1b421beb6e52237e077fc2d0a73a75f136e2ecb824",
+      "task_state_sha256": "f21b534c66ce5a7ebf9bfb96079b9ed33388d4ddeb3e23c9a856dd529c010f85",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1200,
+        "eval_success": false,
+        "instruction": "Start stacking the small smooth brown-rimmed bowl from the bottom to the top."
+      },
+      "raw_frame": "frames/95ea193a1989fb9e3cb7d8819e0289a51f7ff127a265fca66608ced12777ec48.pt.gz"
+    }
+  }
+}

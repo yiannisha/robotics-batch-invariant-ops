@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "click_bell",
+    "seed": 300018,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "050_bell/base1",
+        "{a}": "left"
+      }
+    },
+    "instruction": "Click the top center of the blue bell with glossy finish.",
+    "canonical": {
+      "observation_sha256": "bfa3401d07331c51bf89a41b20d248e27abccdc581b65f0a79e35bd80c7d8ceb",
+      "physics_sha256": "5f555e3d20ab3b5488949779b895b9e13161ba1ea0782a6ed93bab06b9cc805e",
+      "rng_sha256": "b681754811a4e665093d85894cfb16747bb56f4d08787f7c87211d881274b067",
+      "task_state_sha256": "622666882001483c45733467401af6a39915e2a3a3f350dd412723bee3b40cf0",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 400,
+        "eval_success": false,
+        "instruction": "Click the top center of the blue bell with glossy finish."
+      },
+      "raw_frame": "frames/448c1ca55f173b54a2df6d14d4e0941003ea2c49f5b8b5479e1bfcf07a97ca2f.pt.gz"
+    }
+  }
+}

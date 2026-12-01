@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "hanging_mug",
+    "seed": 300034,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "039_mug/base6",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "instruction": "Grab the beige mug on the table, rotate it, set it down in the middle, then hang it onto the dark gray rack with flat back.",
+    "canonical": {
+      "observation_sha256": "3e610c616d831150c6148d89e6f0781477bae83ae24333d1ba74ef07bd7cd3e8",
+      "physics_sha256": "67fe4f7226667266b8eabfcb8ff46dae2d3d696aa3554e3a87e8da69c8d68b8b",
+      "rng_sha256": "08b0e807f8fca7bef016de6ed005cecc5b6bb04b12669598a8b9417c81b0d729",
+      "task_state_sha256": "9102a6da912293d5e844e4978f81518ccb76363d7f0ecde3c633b31e97f22489",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 900,
+        "eval_success": false,
+        "instruction": "Grab the beige mug on the table, rotate it, set it down in the middle, then hang it onto the dark gray rack with flat back."
+      },
+      "raw_frame": "frames/e905fc95a2376523d260d37ecb4844377dd29388f9eb8a18ea2ccdf54b1593f8.pt.gz"
+    }
+  }
+}

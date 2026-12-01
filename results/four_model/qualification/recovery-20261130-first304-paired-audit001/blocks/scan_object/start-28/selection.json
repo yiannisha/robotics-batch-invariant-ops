@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300126,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "024_scanner/base2",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Take the black scanner with ergonomic handle, pick the glossy tea-box, and use the scanner to perform the scan.",
+    "canonical": {
+      "observation_sha256": "e04dbee2816b4d891be6d7720c7796787a054676a223b58b1f805887985372cb",
+      "physics_sha256": "914c3d2d46039d8b51fec37d897fdba6a6bd298911763d269212e69ddd63a312",
+      "rng_sha256": "0d1b8272cae971864dc7fac00490c45bf4109c7ce7f828ae632b2f86bbb96cb6",
+      "task_state_sha256": "292487228e0fc809477c61f24a661d3612553d6c27957aba2386a2c17bdab995",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Take the black scanner with ergonomic handle, pick the glossy tea-box, and use the scanner to perform the scan."
+      },
+      "raw_frame": "frames/6c59375d11d5b8a22a32e4cd7f312fa6476b254d4102bb7fdd5f14459f285158.pt.gz"
+    }
+  }
+}

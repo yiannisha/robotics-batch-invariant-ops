@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300186,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Grab the barcode scanner, then pick up the tea box with green leaves, and use the barcode scanner to scan the tea box with green leaves.",
+    "canonical": {
+      "observation_sha256": "ad3388688c302f2aae211b686c599b84d56773526ba598c3a90fe814a32abfec",
+      "physics_sha256": "e6b6778415d9452f8dee7075941c970c1e10100857a97d0703cb3de4e7556000",
+      "rng_sha256": "336973834c39d1055def9e94246a03ad7bac33aafc79d650d4c3689f46c38414",
+      "task_state_sha256": "d2c918dca42fb5fda4d2be0c43016cb8b1ccb90f4e352d764dc3289b9db570e6",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Grab the barcode scanner, then pick up the tea box with green leaves, and use the barcode scanner to scan the tea box with green leaves."
+      },
+      "raw_frame": "frames/8f83f6b21fecebb3d01fdc4017ea7eeac2c7024f3f5916a0e643da7111e5136f.pt.gz"
+    }
+  }
+}

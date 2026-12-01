@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "click_bell",
+    "seed": 300008,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "050_bell/base1",
+        "{a}": "left"
+      }
+    },
+    "instruction": "Click the palm-sized bell's top center on the table.",
+    "canonical": {
+      "observation_sha256": "9a5b1998053df8866b23a81ef59a980a80343a224bfc5234cb04b22d44e138a7",
+      "physics_sha256": "afe7b82a072c685adde014ed029aaf577a033e35673dbd6a6c2ce8e267821544",
+      "rng_sha256": "8b24f121ad1394b8a31b86c533d1a4dc38d21ef5e53a43e8d2516547a67662ae",
+      "task_state_sha256": "622666882001483c45733467401af6a39915e2a3a3f350dd412723bee3b40cf0",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 400,
+        "eval_success": false,
+        "instruction": "Click the palm-sized bell's top center on the table."
+      },
+      "raw_frame": "frames/5593cb0c9ee4bc2ea696251dcd8a29201e4f9e2d8a55f885a92cdcd078264eb9.pt.gz"
+    }
+  }
+}
