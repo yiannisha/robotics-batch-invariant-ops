@@ -7,3 +7,6 @@ __pycache__/
 build/
 dist/
 .venv/
+
+# Oversized audit report is published as a verified lossless gzip copy.
+/results/four_model/qualification/recovery-20261201-first450-paired-audit001/independent_audit.json

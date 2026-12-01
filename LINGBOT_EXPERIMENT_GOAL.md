@@ -926,3 +926,53 @@ The unchanged bound auditor verified 70 starts / 560 episodes across `lift_pot` 
 ### First 79 paired starts independently audited (2026-11-29)
 
 The unchanged bound auditor verified 79 starts / 632 episodes across `lift_pot` (50 starts) and `hanging_mug` (29 starts): 201,486 observable-state frames and 4,336 reconstructed policy calls. All audited starts pass canonical reset, same-condition repeat and invariant singleton/batch action and trajectory checks. Audit SHA256: `c747bdb98811e7edfe6e4773ca8e9dafc290397373c26b1faa1583ee309365b7`. A separate retention pass rehashed all 73,777 unique audit-bound files and verified 872 retained report, launch, log and block files in `results/four_model/qualification/recovery-20261129-first79-paired-audit001/`. The initial archive copy stopped on an unpadded directory name; the corrected pass resolves starts from their block summaries and verifies all copies. Raw banks remain retained on scratch. This is partial campaign evidence; full 2,500-start coverage and remaining final acceptance requirements are outstanding. The main campaign continues unchanged. No commits or pushes were made.
+
+
+### First 100 paired starts independently audited (2026-11-29)
+
+The unchanged bound auditor verified 100 starts / 800 episodes across `lift_pot` and `hanging_mug` (50 starts each): 317,748 observable-state frames and 6,700 reconstructed policy calls. All audited starts pass canonical reset, same-condition repeat and invariant singleton/batch action and trajectory checks. Audit SHA256: `6f35c8c5eb68fb8e3246ba641d45105bef715a928c86506239e033cbcb495a8b`. A separate retention pass rehashed all 117,568 unique audit-bound files and verified 1,103 retained report, launch, log and block files in `results/four_model/qualification/recovery-20261129-first100-paired-audit001/`. Raw banks remain retained on scratch. This covers two tasks of the prescribed 50-task campaign; full 2,500-start coverage and remaining final acceptance requirements are outstanding. The main campaign continues unchanged on `stack_bowls_three`. No commits or pushes were made.
+
+
+### First 150 paired starts independently audited (2026-11-29)
+
+The unchanged bound auditor verified 150 starts / 1,200 episodes across `lift_pot`, `hanging_mug` and `stack_bowls_three` (50 starts each): 554,470 observable-state frames and 11,606 reconstructed policy calls. All audited starts pass canonical reset, same-condition repeat and invariant singleton/batch action and trajectory checks. Audit SHA256: `14af5cd52f2e5088de41d1f7e15cda734c67cca7c78c9bfa67fc8eed7a275802`. A separate retention pass rehashed all 205,431 unique audit-bound files and verified 1,653 retained report, launch, log and block files in `results/four_model/qualification/recovery-20261129-first150-paired-audit001/`. Raw banks remain retained on scratch. This covers three tasks of the prescribed 50-task campaign; full 2,500-start coverage and remaining final acceptance requirements are outstanding. The main campaign has completed 182 starts and continues unchanged on `scan_object`. No commits or pushes were made.
+
+
+### First 200 paired starts independently audited (2026-11-30)
+
+The unchanged bound auditor verified 200 starts / 1,600 episodes across `lift_pot`, `hanging_mug`, `stack_bowls_three` and `scan_object` (50 starts each): 621,236 observable-state frames and 13,192 reconstructed policy calls. All audited starts pass canonical reset, same-condition repeat and invariant singleton/batch action and trajectory checks. Audit SHA256: `b3ec034238b2edbe82b7cf8823b9992eb09b8169b8234d52a5909291dcc66945`. A separate retention pass rehashed all 228,532 unique audit-bound files and verified 2,203 retained report, launch, log and block files in `results/four_model/qualification/recovery-20261130-first200-paired-audit001/`. Raw banks remain retained on scratch. This covers four tasks of the prescribed 50-task campaign; full 2,500-start coverage and remaining final acceptance requirements are outstanding. The main campaign has completed 230 starts and continues unchanged on `handover_block`. No commits or pushes were made.
+
+
+### First 250 paired starts independently audited (2026-11-30)
+
+The frozen `progress011` independent audit verified 250 paired starts / 2,000 episodes across the first five tasks, including 750,506 raw frames and 15,992 reconstructed policy calls. All audited blocks passed reset, same-condition repeat, and invariant action/observable physical trajectory checks. The audit uses official CPU transforms without neural inference. Report SHA-256: `00ae3ac23b93d0aed3b4b0b6eddb3c8e02b16b46493ab8d0aa20602ed7eacc48`.
+
+A separate retention pass rehashed all 275,714 unique audit-bound raw and episode files against the report and verified all 2,753 copied report/launch/log/episode/block evidence files. Evidence and receipt: `results/four_model/qualification/recovery-20261130-first250-paired-audit001/`. Raw banks remain retained on scratch. This is prefix evidence only: the full 2,500-start campaign, final numerical QA acceptance, and remaining goal requirements are incomplete. The live primary run continued without configuration changes or restarts.
+
+
+### First 304 paired starts independently audited (2026-11-30)
+
+The unchanged `progress012` bound auditor independently verified 304 starts / 2,432 episodes across six complete tasks and four cabinet starts: 824,232 observable-state frames and 17,744 reconstructed policy calls. All audited blocks passed canonical reset, same-condition repeat, and invariant singleton/batch action and physical trajectory checks. Official CPU transforms and postprocessing were used without neural inference. Report SHA-256: `88c0d15c5f1472bb7bb02acaa51febe1a56743928ad5e02c86b82f7d2b5b3ba5`.
+
+A separate retention pass rehashed all 301,504 unique audit-bound raw and episode files and verified 3,347 archived report/launch/log/block files. Evidence and receipt: `results/four_model/qualification/recovery-20261130-first304-paired-audit001/`. Raw banks remain retained on scratch. This is partial campaign evidence; full 2,500-start coverage, final numerical acceptance and remaining goal requirements are outstanding. The primary campaign continues unchanged. No commits or pushes were made.
+
+
+### First 350 paired starts independently audited (2026-12-01)
+
+The unchanged `progress013` bound auditor independently verified 350 starts / 2,800 episodes across seven complete tasks: 945,292 observable-state frames and 20,400 reconstructed policy calls. All audited blocks passed canonical reset, same-condition repeat, and invariant singleton/batch action and physical trajectory checks. Official CPU transforms and postprocessing were used without neural inference. Report SHA-256: `abb2de22964166dfca9f72db3f36db9157fac94c2abeb5429d650bf15dd11dc9`.
+
+A separate retention pass rehashed all 345,509 unique audit-bound raw and episode files and verified 3,853 archived report/launch/log/block files. Evidence and receipt: `results/four_model/qualification/recovery-20261201-first350-paired-audit001/`. Raw banks remain retained on scratch. This is partial campaign evidence; full 2,500-start coverage, final numerical acceptance and remaining goal requirements are outstanding. The primary campaign continues unchanged. No commits or pushes were made.
+
+
+### First 400 paired starts independently audited (2026-12-01)
+
+The unchanged `progress014` bound auditor independently verified 400 starts / 3,200 episodes across eight complete tasks: 1,131,606 observable-state frames and 24,302 reconstructed policy calls. All audited blocks passed canonical reset, same-condition repeat, and invariant singleton/batch action and physical trajectory checks. Official CPU transforms and postprocessing were used without neural inference. Report SHA-256: `f98c3c17068d36d2f00982ebdba97facf3f09e4243f16766ace6af70f1532a2d`.
+
+A separate retention pass rehashed all 414,484 unique audit-bound raw and episode files and verified 4,403 archived report/launch/log/block files. Evidence and receipt: `results/four_model/qualification/recovery-20261201-first400-paired-audit001/`. Raw banks remain retained on scratch. This is partial campaign evidence; full 2,500-start coverage, final numerical acceptance and remaining goal requirements are outstanding. The primary campaign continues unchanged. No commits or pushes were made.
+
+
+### First 450 paired starts independently audited (2026-12-01)
+
+The unchanged `progress015` bound auditor independently verified 450 starts / 3,600 episodes across nine complete tasks: 1,317,138 observable-state frames and 28,240 reconstructed policy calls. All audited blocks passed canonical reset, same-condition repeat, and invariant singleton/batch action and physical trajectory checks. Official CPU transforms and postprocessing were used without neural inference. Report SHA-256: `68097c2e459aecedeb37b999be6266c5277cdbe5247460ded0000dd6cf57f2ab`.
+
+A separate retention pass rehashed all 483,199 unique audit-bound raw and episode files and verified 4,953 archived report/launch/log/block files. Evidence and receipt: `results/four_model/qualification/recovery-20261201-first450-paired-audit001/`. Raw banks remain retained on scratch. This is partial campaign evidence; full 2,500-start coverage, final numerical acceptance and remaining goal requirements are outstanding. The primary campaign continues unchanged. No commits or pushes were made.
