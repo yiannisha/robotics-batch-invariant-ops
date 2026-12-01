@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "hanging_mug",
+    "seed": 300004,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "039_mug/base0",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "instruction": "Pick the rounded mug with glossy shine with the left arm, rotate, place it, then hang it on the rack with straight and slanted rods.",
+    "canonical": {
+      "observation_sha256": "1d414d5f14f20025fce10c2e5fc55172f1d13aca3c000ef4d9538c8969a55f31",
+      "physics_sha256": "3de0527d9435a870e661c176f26c92b29b64a4158265bcff482cc780d70a8721",
+      "rng_sha256": "0a8120221f278f01317fd1535ef63a2ac0c01cae3eee5638c59e06670b90cb85",
+      "task_state_sha256": "d2194cbb5ce8374849b5b66c18f34561221e0c5c2d13e9f1142008117e9bf250",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 900,
+        "eval_success": false,
+        "instruction": "Pick the rounded mug with glossy shine with the left arm, rotate, place it, then hang it on the rack with straight and slanted rods."
+      },
+      "raw_frame": "frames/c8d5795c4c1ca9ffca0adfe81f4fd7b134698d31dfd8b8e064db33ce3204cf96.pt.gz"
+    }
+  }
+}

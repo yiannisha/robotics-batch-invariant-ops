@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300163,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Grab the compact barcode scanner in one hand and the rectangular green box for tea in the other, then scan the rectangular green box for tea with the compact barcode scanner.",
+    "canonical": {
+      "observation_sha256": "2ac68ac86ce416caa7923203215eb698f3896f7c64a2f388a069dff3c7f73600",
+      "physics_sha256": "06bd4acffcf1db8d6214e11818caafd498e4525ebcbbaa1be0a7742eb5b10364",
+      "rng_sha256": "b2a0cbe35c302bab2f2e4e6bed34e492a567af31c51090cca9f6cdc312174552",
+      "task_state_sha256": "71ac0072dab384c68a2fab97fb17d6c8c59f08ac65aa41f01beb9070a4e5bbea",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Grab the compact barcode scanner in one hand and the rectangular green box for tea in the other, then scan the rectangular green box for tea with the compact barcode scanner."
+      },
+      "raw_frame": "frames/ab9cafb6796a114c382051eb1840b5cd14ead0eb5ed9704b4e440a136687d780.pt.gz"
+    }
+  }
+}

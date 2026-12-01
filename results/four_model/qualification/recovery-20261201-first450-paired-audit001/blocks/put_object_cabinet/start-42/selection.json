@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300259,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "036_cabinet/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Pull out the drawer of the slanted wooden cabinet and set the blue stapler for holding papers into it.",
+    "canonical": {
+      "observation_sha256": "ffd9243f1fd16e7d0731df24c75a067fcf677081ad726cc2d835d4f6706db377",
+      "physics_sha256": "5157e2b09bf31b251274e0719b3182e3c4197f4e00fc932153b689e007ed704d",
+      "rng_sha256": "c2613df1d5c43be298254d05c902ba04e6ea14b74812ecfd157462ffd807971d",
+      "task_state_sha256": "9dab5955c25b79de4c5054490ec03a952afa9a326035b1023c866353658f372a",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Pull out the drawer of the slanted wooden cabinet and set the blue stapler for holding papers into it."
+      },
+      "raw_frame": "frames/22b33e638fc421f5bf78666b80c7d8baa036affff242113b1d4c78ea86220737.pt.gz"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "click_bell",
+    "seed": 300001,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "050_bell/base0",
+        "{a}": "right"
+      }
+    },
+    "instruction": "Use the right arm to press the medium-sized bell's top center.",
+    "canonical": {
+      "observation_sha256": "c530f48162c4fcd24e07f6991535a83a7e0cb7e2ca79351a3fcf5e958b945e61",
+      "physics_sha256": "f223e09caea31efe3bfe7f2c538cdc8f2df03fd313710380147644e02406a06e",
+      "rng_sha256": "194b28a6dd439ee00a0ffd40455712cc2cb7f0641b77665c4031f7f5046a906f",
+      "task_state_sha256": "5a4d3b15f02ba4982a9542e5f842815909a6e3f6f09799a8b939cc59318bf0cc",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 400,
+        "eval_success": false,
+        "instruction": "Use the right arm to press the medium-sized bell's top center."
+      },
+      "raw_frame": "frames/e855777acce386cf2759cafbca19dacb860d5f35dd134bbf04f6db7d7e68ffca.pt.gz"
+    }
+  }
+}

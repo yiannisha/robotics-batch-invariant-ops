@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300212,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "113_coffee-box/base5",
+        "{B}": "036_cabinet/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Open the slanted wooden cabinet's drawer and set the box with coffee graphics inside with the other arm.",
+    "canonical": {
+      "observation_sha256": "e2f7df6cd239c7dee11ed5033b9c183d4937dc3af19e780ab90f2b23276cdc71",
+      "physics_sha256": "25fcc189c8949922904963525803fe297a8fa7f12a16aa172506ea1f14e8300e",
+      "rng_sha256": "2a5e86ea992b24f3a23802f38445da844be77b9414edb83ae5fa74848c275d63",
+      "task_state_sha256": "4343cfa43fbf5f5a0542bd1d71e11e0bbfec7d84ae9927a5f0f03c08b80d85a0",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Open the slanted wooden cabinet's drawer and set the box with coffee graphics inside with the other arm."
+      },
+      "raw_frame": "frames/807e5bfe64f805de91f1cf5fffd47ec07f38ab412910b559b79ca3702e2f796f.pt.gz"
+    }
+  }
+}

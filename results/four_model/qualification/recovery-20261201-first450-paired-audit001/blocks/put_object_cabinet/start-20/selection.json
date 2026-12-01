@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300136,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "073_rubikscube/base2",
+        "{B}": "036_cabinet/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Pull out the drawer of the cabinet with smooth finish and set the rubikscube for puzzle solving into it.",
+    "canonical": {
+      "observation_sha256": "99596f285866a8a78f5996bf32688e2886b7a7947304ac5e2c8b409b20398417",
+      "physics_sha256": "230f3ac811417f31e50bbecd7d777b42c6f278f85931c34b945e666a7cacc51c",
+      "rng_sha256": "dc6976a35b271cc586f349df2ea4c4a5e0f84e43bb63a5e3500585c60017f14c",
+      "task_state_sha256": "9b8ab6c512a41404899c34b5b866baf5a12973c628a763c64a1e64781e2a6e21",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Pull out the drawer of the cabinet with smooth finish and set the rubikscube for puzzle solving into it."
+      },
+      "raw_frame": "frames/cf083e370ac94f22d85e45ac796d8205b512f580f2e965edf545bf2e5ee55a2f.pt.gz"
+    }
+  }
+}

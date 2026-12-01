@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "open_microwave",
+    "seed": 300054,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "044_microwave/base1",
+        "{a}": "left"
+      }
+    },
+    "instruction": "Locate the medium-sized microwave with angled walls and open it using the left arm.",
+    "canonical": {
+      "observation_sha256": "c02be4d4fff3f2e04d95a001223613ea19adeea54a6acb879631426a8cb45c0b",
+      "physics_sha256": "7e626f856784e680e90db0b802787ea0762236a10ef54a88bc3c11434e990800",
+      "rng_sha256": "5db7d8d7b64f64bd6a312ac6cb95f5563d3455cd220557fa64b749422c8b4c6c",
+      "task_state_sha256": "dc1c54bfed707f31d13c7b30530aabf0a59bc3b8ca93125fbfb1dd3abff14960",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1500,
+        "eval_success": false,
+        "instruction": "Locate the medium-sized microwave with angled walls and open it using the left arm."
+      },
+      "raw_frame": "frames/78700d20454817136a6b5f867e10506aa3b3e715f878304e8c857cfecfedcefa.pt.gz"
+    }
+  }
+}

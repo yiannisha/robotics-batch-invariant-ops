@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300265,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "036_cabinet/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Pull out the drawer of the slanted wooden cabinet and set the gold text on playing cards box into it.",
+    "canonical": {
+      "observation_sha256": "49859db746143165e7148d10275b80264871d9c9327f669c93cb01d558220694",
+      "physics_sha256": "651378f10bb79808971d0457811894c432edf406d7f27b57452f3eff08dffe64",
+      "rng_sha256": "0be5baaba8570bda457fde8d3452101a071be08b632854dc54d0b686afe06855",
+      "task_state_sha256": "39a7307207e4e6a9dcd9494f75cdc0d35272caf8bcae6dadea1b93c0294c7845",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Pull out the drawer of the slanted wooden cabinet and set the gold text on playing cards box into it."
+      },
+      "raw_frame": "frames/5230e5181f109fe1a34a650112f0ca959d4539dfc38d9701555918739765fd91.pt.gz"
+    }
+  }
+}

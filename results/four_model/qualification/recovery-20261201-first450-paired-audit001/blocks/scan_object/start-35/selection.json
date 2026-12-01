@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300154,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "024_scanner/base1",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Take the compact barcode scanner, pick the red tea-box with golden designs, and use the scanner to perform the scan.",
+    "canonical": {
+      "observation_sha256": "10ef5e80a3c364f12227e36924fb6851b1e2d69b7e61410ae8bd565b6de29e94",
+      "physics_sha256": "9167c651b8d31d6b02538ee7bdd8db420ea73ba5fceb9a966f6a34df4acf414d",
+      "rng_sha256": "a8dad6a129c2220569ca5aa3c3a911c466090676c48d8b6cdd489836440c1139",
+      "task_state_sha256": "75ab74cdb1cd2be4521e98ec13df5e4edb5d5bea30fd8dd6bd7e881ca77dabd3",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Take the compact barcode scanner, pick the red tea-box with golden designs, and use the scanner to perform the scan."
+      },
+      "raw_frame": "frames/a17e23a87d3a11420b56e6bf4d2a9a8529703c33b51b499cc23f3cd6372a9a35.pt.gz"
+    }
+  }
+}

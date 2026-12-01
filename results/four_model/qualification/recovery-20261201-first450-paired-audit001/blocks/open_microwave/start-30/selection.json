@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "open_microwave",
+    "seed": 300038,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "044_microwave/base1",
+        "{a}": "left"
+      }
+    },
+    "instruction": "Use the left arm to pull the handle of the kitchen microwave with slanted shape.",
+    "canonical": {
+      "observation_sha256": "25e7a9a6f1dcd14c6e84a0d3d62b1241f0896ef5161979475f2dc4b1c405b71c",
+      "physics_sha256": "7992ac93ff6679869a6dd6d78ac2bf79c3810c39fee5124079d62ee2411282db",
+      "rng_sha256": "52d1d359337a32e3adf30b84aeaffa49307b35d2eb773fd3e9e9933ef438dc38",
+      "task_state_sha256": "883c3680aa5877107f39fb8cc1cdebb6804a022d945974fa8fec48f5ebf8e498",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1500,
+        "eval_success": false,
+        "instruction": "Use the left arm to pull the handle of the kitchen microwave with slanted shape."
+      },
+      "raw_frame": "frames/46108be1182642795d5ac5fbd36b24527a5e7b7ba4691c74766304240a125924.pt.gz"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300043,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "047_mouse/base2",
+        "{B}": "036_cabinet/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Pull out the drawer of the cabinet with smooth finish and set the hand-sized black-gray mouse into it.",
+    "canonical": {
+      "observation_sha256": "6d328f04c7f2a4873206a561db6f727c75bc6bde5ec3b8552a0c594a793485a4",
+      "physics_sha256": "4dff581ea47db629e06ff3b65cb8200b7522c9a568f1993fb406ab09faaa0c59",
+      "rng_sha256": "44c3f5806cde729fc9bb54889ec03d3f27b881f01d83cb3a7def88c7ee3c7667",
+      "task_state_sha256": "5f10136242014925463d42d8a16b4f5522979f0adf174e3633a98a1c1e608ba3",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Pull out the drawer of the cabinet with smooth finish and set the hand-sized black-gray mouse into it."
+      },
+      "raw_frame": "frames/a7838946a6e974a153f7422d4eeec21606fc211a537d0d58603328e5bb72858a.pt.gz"
+    }
+  }
+}

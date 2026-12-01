@@ -1,0 +1,34 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "handover_block",
+    "seed": 300043,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {}
+    },
+    "instruction": "Grab the red block with the left arm, switch to the right arm, and set it on the blue pad.",
+    "canonical": {
+      "observation_sha256": "e53985f318955d0f211a0148c19ca2d456a5df92cd3ee508dd9059c2bc5727b7",
+      "physics_sha256": "86b85633158da62b8db29c3dbdb5b9b12b32da97cffe7378f955545069955de6",
+      "rng_sha256": "68849a61e25ad6bec513f9f676e45dba0be98db8c23c35ab9d7a209cdbbff4eb",
+      "task_state_sha256": "edab612ffd580c5f035ee0ff616d719d10c703ab73e2d0a9f9454fdbddc43a58",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 800,
+        "eval_success": false,
+        "instruction": "Grab the red block with the left arm, switch to the right arm, and set it on the blue pad."
+      },
+      "raw_frame": "frames/97b270f04a0075c82d59ccf688c2915c5b7f7dc5305581ec2857fda4284d267a.pt.gz"
+    }
+  }
+}

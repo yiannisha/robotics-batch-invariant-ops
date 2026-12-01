@@ -1,0 +1,41 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "stack_blocks_three",
+    "seed": 300017,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{C}": "blue block",
+        "{a}": "right",
+        "{b}": "left",
+        "{c}": "left"
+      }
+    },
+    "instruction": "Move red block, green block, and blue block to the table's center and stack them.",
+    "canonical": {
+      "observation_sha256": "160d6a51d329a3cc3274bb70374e63961bd5ef6af45b000948edcf758654dbdb",
+      "physics_sha256": "24121eba4ce04c4c67e98d15dd0b5e0df428e31e6162da76982666e13bfbb1be",
+      "rng_sha256": "efdcd58cd1a1d25122240c8f7afcc6d8d5ddcfe5a2d040fbc545261e605187ec",
+      "task_state_sha256": "8c7020c24c199d558968350bbc5e5a08ebc3833ce1738b9a9e4570262d624f40",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1200,
+        "eval_success": false,
+        "instruction": "Move red block, green block, and blue block to the table's center and stack them."
+      },
+      "raw_frame": "frames/5999b858fef1b05848a96f8a8ca5a834c7d25eda3bece7c73e647a323627325a.pt.gz"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300057,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Grab the small scanner fits in hand, then pick up the black tea-box with golden details, and use the small scanner fits in hand to scan the black tea-box with golden details.",
+    "canonical": {
+      "observation_sha256": "14523d11e06fc1ac43699f5bb4ea1f8e59645ce898fd33ffd95930e4eb2170c3",
+      "physics_sha256": "d8c9d03fc73ea4e7c4116b9c77c5a200d5a295bf0dab4b1a50047c621625d38b",
+      "rng_sha256": "2189845aae053411258aa10c6bd056d44ab7b3d3d5ddbb792bdb6e5a5b01e9d0",
+      "task_state_sha256": "20facdd7bb1ff49937b896fbf16219e2534339a521890f48638d20b86ad59855",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Grab the small scanner fits in hand, then pick up the black tea-box with golden details, and use the small scanner fits in hand to scan the black tea-box with golden details."
+      },
+      "raw_frame": "frames/5e70d397f1bc0db5b3163b055e62569e0694f508d230891909d8a6f6d0a54bf3.pt.gz"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "open_microwave",
+    "seed": 300033,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "044_microwave/base1",
+        "{a}": "left"
+      }
+    },
+    "instruction": "Grab the dark gray microwave's handle and pull to open it.",
+    "canonical": {
+      "observation_sha256": "1f83ebabdf7aeaf26e03952bebf37eef8918e10cb2728272d5320af4803ff1c1",
+      "physics_sha256": "9efe2579488f4b5275b7004946b6aa3a04ffd10027e04dbd1af3cfbf503af3b4",
+      "rng_sha256": "21c6a4fbc82bcfbf5ce688eeef85e644ab2a69888a8c9f426ae9141c877852dc",
+      "task_state_sha256": "b0a6fa8414b076f85534dfc4b1a13f1af4909c62258e57a0627423481f68a3aa",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1500,
+        "eval_success": false,
+        "instruction": "Grab the dark gray microwave's handle and pull to open it."
+      },
+      "raw_frame": "frames/03c15ace167a2175e56d9ca8d5aea276c8a37fdb873d91a0f9d92525d05209ca.pt.gz"
+    }
+  }
+}

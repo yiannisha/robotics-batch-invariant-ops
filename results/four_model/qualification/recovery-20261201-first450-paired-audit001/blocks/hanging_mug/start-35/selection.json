@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "hanging_mug",
+    "seed": 300045,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "039_mug/base7",
+        "{B}": "040_rack/base0"
+      }
+    },
+    "instruction": "Grab the beige mug on the table, rotate it, set it down in the middle, then hang it onto the medium-sized rack.",
+    "canonical": {
+      "observation_sha256": "52f68c93ba6ec492437a151316f1ea3fd35dd2a8056b594b7765796d30a5bb15",
+      "physics_sha256": "6952dc33608395b1e935721229f51c943c27f3979c524d705e2ab7b954120817",
+      "rng_sha256": "d20cd1edcc6d5c7845c378b29cfe9256337a04cfa9bb0979ca4dbbf1e00c07d8",
+      "task_state_sha256": "cf0a5bd2857a5b3b70935fede519948790564c0f099b1d15b041e02a7e33fe91",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 900,
+        "eval_success": false,
+        "instruction": "Grab the beige mug on the table, rotate it, set it down in the middle, then hang it onto the medium-sized rack."
+      },
+      "raw_frame": "frames/0e81c319f6f44f52b65229eb8b00f78cc8a7f85d0669e72de09bed8135d06806.pt.gz"
+    }
+  }
+}

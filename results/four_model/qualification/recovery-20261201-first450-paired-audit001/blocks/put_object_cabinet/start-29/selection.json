@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300198,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "036_cabinet/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Open the slanted wooden cabinet's drawer and set the small packet of playingcards inside with the other arm.",
+    "canonical": {
+      "observation_sha256": "2774feb138f5c2a8266388a4e145ee9de15e74467b010a199718f3d42b6d24b1",
+      "physics_sha256": "30770b72f5cfec4b330db9049fbacb07207d375d3a0a508ec775f1eb2b887bfa",
+      "rng_sha256": "d47150975e9307b6042c84eebb978072d19087bd24be75be6ca2981d6147c5d3",
+      "task_state_sha256": "2ed1f8245e9bb7ee1db6cb422f572b1292d8d303ee3645b008972893028ce339",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Open the slanted wooden cabinet's drawer and set the small packet of playingcards inside with the other arm."
+      },
+      "raw_frame": "frames/759f1a5f638793fd11cb142b1eeef4e2cc6324eb91ebbb3ecae0172808afeca8.pt.gz"
+    }
+  }
+}

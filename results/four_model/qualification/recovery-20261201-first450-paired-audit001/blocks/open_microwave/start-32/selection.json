@@ -1,0 +1,37 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "open_microwave",
+    "seed": 300041,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "044_microwave/base1",
+        "{a}": "left"
+      }
+    },
+    "instruction": "Grab the medium-sized microwave with angled walls's handle and pull to open it.",
+    "canonical": {
+      "observation_sha256": "372ba28b8ac5d5baaae904c2e8be5a6d194484e51260841fdb8063aebec4749c",
+      "physics_sha256": "636062da48305192248177c9858842f93a1e45bcf1ca172b12d5d4fe5748fb7a",
+      "rng_sha256": "7b51ca6bb27ffb37098cd3c6482476ff590e2d98c07ecfc68ab7fc5941fff1dd",
+      "task_state_sha256": "8d3574c947f451e206e9b94d915be728e55eefd3b6a8958d44c2c868fd333f08",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1500,
+        "eval_success": false,
+        "instruction": "Grab the medium-sized microwave with angled walls's handle and pull to open it."
+      },
+      "raw_frame": "frames/e58ac5c98e9e142e17cf166e44dc65ecf8651815ab1f95c893e96188606ba62e.pt.gz"
+    }
+  }
+}

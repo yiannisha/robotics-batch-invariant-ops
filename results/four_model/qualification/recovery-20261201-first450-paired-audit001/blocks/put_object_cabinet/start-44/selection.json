@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300266,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "047_mouse/base1",
+        "{B}": "036_cabinet/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Pull out the drawer of the cabinet with smooth finish and set the hand-sized wireless mouse into it.",
+    "canonical": {
+      "observation_sha256": "6c039d5ee94042927310978283b5bf561caa1ec6a305257899be86335c18d908",
+      "physics_sha256": "e2713e85b3536637c426ca4211b48bdc7f270f48bbfddd46a2c9f5f180aeeab6",
+      "rng_sha256": "a19ceda945d855d2e3f42ceaa4d7086d23372d122878871ba4f94e2fee4efb76",
+      "task_state_sha256": "ad97a4ae2796f3d9981947d2275db0b6e30f507ac9efb47827139a0809491db3",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Pull out the drawer of the cabinet with smooth finish and set the hand-sized wireless mouse into it."
+      },
+      "raw_frame": "frames/9f0b04543436463222bbccaf6152c388d242018166520b6c682cbeecc5085d6e.pt.gz"
+    }
+  }
+}

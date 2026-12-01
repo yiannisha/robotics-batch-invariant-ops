@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300162,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "075_bread/base1",
+        "{B}": "036_cabinet/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Open the cabinet with smooth finish's drawer and set the bread loaf with soft surface inside with the other arm.",
+    "canonical": {
+      "observation_sha256": "4391855ba734c72c5da76a6d60c8ba2a81c83d0be78dc5196cfea55dba5655fb",
+      "physics_sha256": "572a053b2533deeedaedfe9353356c2aa2c7a73c74248c87d141132487fe5527",
+      "rng_sha256": "38a9d1a39644c067c94608705b54dd5df158e85277c7691fcde3a5d0e45e6331",
+      "task_state_sha256": "494a2013f8ca5f124048f966da9134ca80e6da063e462d8e21b5b83600e016c8",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Open the cabinet with smooth finish's drawer and set the bread loaf with soft surface inside with the other arm."
+      },
+      "raw_frame": "frames/2bb92946d2c0e9ae9eaf4fea7dab33e63452a2cec1f19a4b3e247f3389e60654.pt.gz"
+    }
+  }
+}

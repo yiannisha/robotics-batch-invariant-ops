@@ -1,0 +1,41 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "stack_blocks_three",
+    "seed": 300027,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{C}": "blue block",
+        "{a}": "left",
+        "{b}": "right",
+        "{c}": "right"
+      }
+    },
+    "instruction": "Bring red block, green block, and blue block to the center, stacking blue block on green block and green block on red block.",
+    "canonical": {
+      "observation_sha256": "36dcd54db6e662cb19d9c29b37323c03f3ba3885745988ec27e114583a1172ee",
+      "physics_sha256": "753598da3889c486f15d66ebb949a5be77ed6f4ffa7b5d6489247331a9454c44",
+      "rng_sha256": "7130491b3b9e748ea136418796566206852725dfc0c004ecd29098d90aae4eb1",
+      "task_state_sha256": "8c7020c24c199d558968350bbc5e5a08ebc3833ce1738b9a9e4570262d624f40",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1200,
+        "eval_success": false,
+        "instruction": "Bring red block, green block, and blue block to the center, stacking blue block on green block and green block on red block."
+      },
+      "raw_frame": "frames/6695d16bf4f235f6663bf7be2fe29f0ce38c0f142222720347d83dfb72e02689.pt.gz"
+    }
+  }
+}

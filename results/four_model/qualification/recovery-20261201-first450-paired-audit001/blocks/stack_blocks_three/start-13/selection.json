@@ -1,0 +1,41 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "stack_blocks_three",
+    "seed": 300013,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{C}": "blue block",
+        "{a}": "left",
+        "{b}": "right",
+        "{c}": "right"
+      }
+    },
+    "instruction": "Place red block, green block, and blue block at the table's center, then stack blue block on green block and green block on red block.",
+    "canonical": {
+      "observation_sha256": "d925aa13c6b4cced9fd13c5731b54873aad36c38cf2b0e8f784c6768b0bdd801",
+      "physics_sha256": "22951368b0d05d3cf14f8a0d3c4c88f8788fd17e4085aada8467b4c1fbe0a423",
+      "rng_sha256": "d8274230e54d4585683dc0ce0e1f012ec92861414c7593ffc22143f78c47b7a9",
+      "task_state_sha256": "8c7020c24c199d558968350bbc5e5a08ebc3833ce1738b9a9e4570262d624f40",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 1200,
+        "eval_success": false,
+        "instruction": "Place red block, green block, and blue block at the table's center, then stack blue block on green block and green block on red block."
+      },
+      "raw_frame": "frames/f11b9356059366faba14d64434e04f182943a92a9f6ce743a83bb07b41337897.pt.gz"
+    }
+  }
+}

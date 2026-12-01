@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "put_object_cabinet",
+    "seed": 300231,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "073_rubikscube/base1",
+        "{B}": "036_cabinet/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    "instruction": "Pull out the drawer of the cabinet with light wood panels and set the hand-sized rubikscube with colored squares into it.",
+    "canonical": {
+      "observation_sha256": "20f53e7b984b03353e71419f13f83301841eb564299003d8277800fd114f2a06",
+      "physics_sha256": "1c5c0dbcae650ab09dadaec22b3859b0a4891b2b82ecea6405206bf4d21c21df",
+      "rng_sha256": "322428a8826cddf2bbd4bea4aad7cb7d520e8fbaacc5546e95696af4e7ed120d",
+      "task_state_sha256": "3f980241abdf27f431f27eb4ff1cff9d890f0f0db7378e9a807256e360382a38",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 700,
+        "eval_success": false,
+        "instruction": "Pull out the drawer of the cabinet with light wood panels and set the hand-sized rubikscube with colored squares into it."
+      },
+      "raw_frame": "frames/ac014bc2448352f6e118506402e077c98e5d3e8a1d56e4812e8efbf676a76f19.pt.gz"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "scan_object",
+    "seed": 300006,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "024_scanner/base4",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    "instruction": "Take the plastic yellow gun-shaped scanner, pick the tea-box with small handle, and use the scanner to perform the scan.",
+    "canonical": {
+      "observation_sha256": "8e0be9b9f74a2ca1b51107567c964be9685d19a2d1a8ce732cc5dd4f738e074e",
+      "physics_sha256": "98c3c18c39bf24f3d1aac0cc980084920c8ae53b36095b89410cb8420d327aef",
+      "rng_sha256": "3f1cceb1ad98f19746a5d98a8db9aee3514b25717470ad194bb93b839ee59e64",
+      "task_state_sha256": "384346ade7bc73014b863bf7a12ddd5d72072fbff8bd18c7756df02bd51cd5a6",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 500,
+        "eval_success": false,
+        "instruction": "Take the plastic yellow gun-shaped scanner, pick the tea-box with small handle, and use the scanner to perform the scan."
+      },
+      "raw_frame": "frames/37a37092f597557710a56e5bcf4a4682ff664f91738620bdc86d06d35d609601.pt.gz"
+    }
+  }
+}

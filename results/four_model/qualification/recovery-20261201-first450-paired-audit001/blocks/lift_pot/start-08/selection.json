@@ -1,0 +1,36 @@
+{
+  "request": {
+    "op": "expert",
+    "task": "lift_pot",
+    "seed": 300028,
+    "test_num": 100,
+    "instruction_type": "unseen"
+  },
+  "selection": {
+    "eligible": true,
+    "episode_info": {
+      "cluttered_table_info": [],
+      "texture_info": {
+        "wall_texture": null,
+        "table_texture": null
+      },
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    "instruction": "Lift the dark gray cooking kitchenpot upward using arms.",
+    "canonical": {
+      "observation_sha256": "11c31a1adfe761391ea25990e78c64a67c7832689934f8540b97b2fca25d2698",
+      "physics_sha256": "16d390804dc5b0778b9cc388ebd1585f1e47e7a79f3e8b58e8837caf5570d2c7",
+      "rng_sha256": "0996bd5fb63acd6dde352ab90513422f01ae9ab4d5f326319b7ccfe1417eb556",
+      "task_state_sha256": "2647942b4876ba0968881a3d6a46c66da5329a115299df1b51c8d421181a27dd",
+      "controller": {
+        "take_action_count": 0,
+        "step_limit": 400,
+        "eval_success": false,
+        "instruction": "Lift the dark gray cooking kitchenpot upward using arms."
+      },
+      "raw_frame": "frames/9353376e08063c5afee494437067d27f68473524e2a799194e45d0d44026e349.pt.gz"
+    }
+  }
+}
