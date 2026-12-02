@@ -1,0 +1,40 @@
+{
+  "status": "stale_configuration_rejected_and_Kit_child_reaped",
+  "expected_failure": true,
+  "success_campaign_started": false,
+  "guard_receipt": {
+    "pid": 3359752,
+    "start_ticks": "94358939",
+    "command": [
+      "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/envs/sim/bin/python",
+      "-m",
+      "scripts.run_dreamzero_droid_episode",
+      "--scene",
+      "1",
+      "--gpu-uuid",
+      "GPU-b03defa1-ef8a-de89-5d3b-d05b46a5cb0b",
+      "--geometry",
+      "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/droid_geometry_candidate.json",
+      "--output",
+      "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/guard_configuration_failure001",
+      "--collect-only",
+      "--observation-bank",
+      "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/oracle_keys001/bank",
+      "--oracle-mode",
+      "read-only",
+      "--simulation-identity",
+      "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/oracle_simulation_identity001.json",
+      "--oracle-manifest-sha256",
+      "c818759260664d8f902d6033a0d9242b27228fb58fb05fb8f85b17e2408db2de"
+    ],
+    "guard_source_sha256": "9768604deb0fb174ce1f1e795d44eb88cf3e5948cd2d35679d8f500179564ed4",
+    "episode_source_sha256": "eaffdfa10b5b01edbaa590331bc8a2b726b580055cafb79726f7b8607fd71479",
+    "timeout_seconds": 180.0,
+    "exit_code": -9,
+    "failure_reason": "Python traceback in episode process",
+    "child_reaped": true,
+    "successful": false
+  },
+  "log": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/logs/guard_configuration_failure001.log",
+  "qualified_episode_source_unchanged": true
+}

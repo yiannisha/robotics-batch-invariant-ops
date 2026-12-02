@@ -1,0 +1,113 @@
+{
+  "status": "scoped_dreamzero_candidate_prepared",
+  "completed_utc": "2026-12-01T23:25:12.369890+00:00",
+  "success_campaign_started": false,
+  "active_DreamZero_GPU_processes": false,
+  "native_RTX_determinism_qualified": false,
+  "native_RTX_success_benchmark_ready": false,
+  "renderer_failure_probes_retained": 14,
+  "qualified_configuration": "finite content-addressed genuine-render sensor map, frozen read-only; eager paired native/invariant, B1/B2 slot0, scene1 default start,450 controls",
+  "full_pilot_cold_episodes": 8,
+  "raw_policy_requests_audited": 456,
+  "raw_files_audited": 1368,
+  "same_condition_repeats_exact": true,
+  "invariant_cross_batch_full_trajectories_exact": true,
+  "custom_geometric_success_scorer_tasks": [
+    1,
+    3
+  ],
+  "excluded_tasks": {
+    "2": "no stable positive physical fixture"
+  },
+  "scene3_additional_reset_evidence": "450 fixed-command cold controls and57 cached observation times exact; jitter16 controls exact; full neural scene3 replay not measured",
+  "future_rate_evaluation_acceptance": "all predeclared starts/conditions must pass frozen read-only closed-loop replay; no outcome-based start/task filtering; report cached-render scope and both success flip directions",
+  "unit_tests_passed": 31,
+  "receipts": {
+    "full_horizon_cached_render_qualification.json": {
+      "sha256": "ce2960f68e483ede53146e16d83a477c9b839db81f688ce956be1d942791419a",
+      "bytes": 2518
+    },
+    "full_horizon_raw_audit.json": {
+      "sha256": "83513f3863ff5c28e41f17ac9cc7d5a4a6c250e97defe846acccf7b0b63f7c22",
+      "bytes": 263783
+    },
+    "frozen_observation_manifest.json": {
+      "sha256": "081c207c6994b01192b2b2db88eba4ab7484e19862763d1f36c123af1b331c5d",
+      "bytes": 42742
+    },
+    "frozen_observation_configuration.json": {
+      "sha256": "8e4c60e6e7ef8ab44eb5f4f1df998449f5f17409c28660a889cd699dd64aabb2",
+      "bytes": 5766
+    },
+    "qualified_source_pins.json": {
+      "sha256": "f3c8310419ae931e47267a0038452abaa432c2490a3c92625724c734b5a9b89f",
+      "bytes": 2017
+    },
+    "cached_renderer_cold_reset_receipt.json": {
+      "sha256": "ff63968bcc0ed792870af4e0917cbb2e3d81254f6ebcca49cad4b196a687cde1",
+      "bytes": 2753
+    },
+    "scene3_reset_qualification.json": {
+      "sha256": "0fe92467d6a05e3014951a841e097ecd0209c42d5fb5199d09c13fceabb2c012",
+      "bytes": 2819
+    },
+    "failure_cleanup_qualification.json": {
+      "sha256": "823872571597162baa84b4928321fd7cfb3794df9f14192ff8b3ce111a2e04a0",
+      "bytes": 1720
+    },
+    "success_fixture_summary.json": {
+      "sha256": "6b70e36630cd9d7a6ef8ce66a4ed9da73c9fb03d986f1a8a3c0985e52e5eac56",
+      "bytes": 8906
+    },
+    "native_renderer_failure_summary.json": {
+      "sha256": "e41a99768bdb5028e8a4eba72823be41904f9cde58256281d690401aee250d7e",
+      "bytes": 15351
+    },
+    "native_cfg_memory_pressure_qualification.json": {
+      "sha256": "56e34f116981b28d2f389ebc438b0ade8cb94c75c78310a38066c0d5ef30d9b1",
+      "bytes": 6313
+    },
+    "invariant_cfg_memory_pressure_qualification.json": {
+      "sha256": "0ef33c6984cbb6b6bce65194a716a5d018714a0157faea416d536d47b8de1322",
+      "bytes": 6300
+    },
+    "auxiliary_hub_identity.json": {
+      "sha256": "73d377d0e4069f9e9fd37474b28d3cdab90a24a61dff02fbaa7890a6aeedc155",
+      "bytes": 3422
+    },
+    "environment_retention.json": {
+      "sha256": "a4cb371fa49f83412951751aba2ac17ec71157ab7406cd8b9c5a17a31f6492c1",
+      "bytes": 942
+    },
+    "simulation_identity.json": {
+      "sha256": "81413cea37d7506d3f6163041e306ebb6b49b076a32f9d4800249b91155b91d0",
+      "bytes": 3522
+    },
+    "predeclared_custom_starts.json": {
+      "sha256": "91df9a72e19f88716024ab8a84381a9f61434e908efb518bb52553f1ca875546",
+      "bytes": 18040
+    }
+  },
+  "all_DreamZero_script_source_sha256": {
+    "scripts/audit_dreamzero_droid_pilot.py": "75bc407fa56e8b3634ca1b1086280b9ec72e398f5b828195c513c6a924e43391",
+    "scripts/build_dreamzero_droid_geometry.py": "b4d2c30cbd6fbd6a96bfb6ef55460434508399ae836889168ae4724818d6f436",
+    "scripts/dreamzero_droid_oracle_state.py": "7ebdeb97e7ea5a0679da38724b1690aec0ecd0d7ad610e39f5c105d09864d436",
+    "scripts/dreamzero_droid_runtime.py": "83e1c9bc0bdf8c2a8c3a926c90b55f248589cc28b311aa4a3603fc890fc0456c",
+    "scripts/dreamzero_droid_success.py": "f924e2e13677bfe36dd0dadcefa91c01a0698f16b9dcfc5f07c1ad1679e6c5d6",
+    "scripts/dreamzero_observation_oracle.py": "3cdbadec08795165bb92de0ca573ed93d167819edbe26c20507d809ee0b690e6",
+    "scripts/generate_dreamzero_droid_starts.py": "70936f6934b10bc9f6c650204793d6efc53018c74ea08626068c392937de8947",
+    "scripts/probe_dreamzero_droid_renderer.py": "25e36797d9d383bb6e92b9ef2553bbf1154789f060568623c509a9dab1dc2fa9",
+    "scripts/qualify_dreamzero_droid_reset.py": "e137bd7b29525207a905abb4ee8eb149c9e318f05eea01310d8f67c62174805b",
+    "scripts/qualify_dreamzero_droid_scene_repeat.py": "d8ad2c5e8d3189365c8e08e8e4ea9b81426e7cb553740f44d6237007a69467df",
+    "scripts/qualify_dreamzero_paired_inference.py": "b2d6910725950d8870578a47901180f824030b5e31df0b56861448efc5ccc658",
+    "scripts/run_dreamzero_droid_episode.py": "eaffdfa10b5b01edbaa590331bc8a2b726b580055cafb79726f7b8607fd71479",
+    "scripts/run_dreamzero_droid_episode_guarded.py": "9768604deb0fb174ce1f1e795d44eb88cf3e5948cd2d35679d8f500179564ed4",
+    "scripts/run_dreamzero_droid_pairs.py": "77fc5210540149e812c2c3b7a28f51ab9171dc95b830cc9707b542c0ac918d62",
+    "scripts/run_dreamzero_native_worker.py": "0c01087ebfcd9a3a1bcec12ee6024415ab7faf91ed7c4dde007f150c30d3d5a5",
+    "scripts/run_dreamzero_paired_worker.py": "53f8eb8f5ffdacb2c6062cac9cedddf1ae8585e0052a48c95c29ca20b0dac3ed",
+    "scripts/summarize_dreamzero_pairs.py": "aabab2c442833d817155602baff14b00bf5415da874e47e74c6f48c8e10d755d",
+    "scripts/validate_dreamzero_droid_success.py": "ab6c10a1eae840daa685a8ae148394ceda36a4c99e0082644a8d560e15a219f2"
+  },
+  "research_document": "research/dreamzero/success_campaign_preparation.md",
+  "raw_scratch_root": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201"
+}

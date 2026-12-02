@@ -1,0 +1,615 @@
+{
+  "purpose": "candidate_layouts_for_future_success_campaign_preparation",
+  "success_campaign_started": false,
+  "selected_using_policy_outcomes": false,
+  "full_episode_qualification_required_before_use": true,
+  "generator_sha256": "70936f6934b10bc9f6c650204793d6efc53018c74ea08626068c392937de8947",
+  "starts": [
+    {
+      "file": "scene1_start000.json",
+      "sha256": "8ea8b6032390acef5930e36f13bad132135aa5998ccae6a0aede3bdf8b73286c",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 1,
+        "index": 0,
+        "seed": 42,
+        "bank_seed": 20261201,
+        "bodies": {},
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": true
+      }
+    },
+    {
+      "file": "scene1_start001.json",
+      "sha256": "d4cc586a339bb99b9025630c224e0d22f9c0bc6b8d1c66c2cdcbf98dc136a3e8",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 1,
+        "index": 1,
+        "seed": 43,
+        "bank_seed": 20261201,
+        "bodies": {
+          "rubiks_cube": {
+            "translation_world": [
+              -0.0046719587269575605,
+              -0.019680598899024872,
+              0.0
+            ],
+            "yaw_degrees": 5.6378807719311315
+          },
+          "_24_bowl": {
+            "translation_world": [
+              -0.01591540425640455,
+              -0.006324124697097573,
+              0.0
+            ],
+            "yaw_degrees": 3.9182852528041003
+          }
+        },
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": false
+      }
+    },
+    {
+      "file": "scene1_start002.json",
+      "sha256": "dc0fdb15bdc3add466e27c47380e9995768cc6011ad12e8a466030892292c431",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 1,
+        "index": 2,
+        "seed": 44,
+        "bank_seed": 20261201,
+        "bodies": {
+          "rubiks_cube": {
+            "translation_world": [
+              0.0005783885578275264,
+              0.0027287636581280125,
+              0.0
+            ],
+            "yaw_degrees": -0.23188309486511116
+          },
+          "_24_bowl": {
+            "translation_world": [
+              -0.0017488583369902472,
+              -0.015940862776752864,
+              0.0
+            ],
+            "yaw_degrees": 0.3109079923819067
+          }
+        },
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": false
+      }
+    },
+    {
+      "file": "scene1_start003.json",
+      "sha256": "22f21d8e3b3ff503a8e50a66330704a191fbe048f48dfa5372979cb77306cc45",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 1,
+        "index": 3,
+        "seed": 45,
+        "bank_seed": 20261201,
+        "bodies": {
+          "rubiks_cube": {
+            "translation_world": [
+              -0.01932889366623284,
+              0.02127493416599216,
+              0.0
+            ],
+            "yaw_degrees": 9.757375949664596
+          },
+          "_24_bowl": {
+            "translation_world": [
+              0.0160557296800557,
+              0.0178006063026634,
+              0.0
+            ],
+            "yaw_degrees": 7.65915749852455
+          }
+        },
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": false
+      }
+    },
+    {
+      "file": "scene1_start004.json",
+      "sha256": "7c0dcb3069f6150e49659bf63397698b225ee46d901c6d713234e97a2d0baf13",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 1,
+        "index": 4,
+        "seed": 46,
+        "bank_seed": 20261201,
+        "bodies": {
+          "rubiks_cube": {
+            "translation_world": [
+              -0.021850137238017955,
+              0.001983960116838091,
+              0.0
+            ],
+            "yaw_degrees": 8.438513972386172
+          },
+          "_24_bowl": {
+            "translation_world": [
+              -0.019434815615254487,
+              0.01354624427267338,
+              0.0
+            ],
+            "yaw_degrees": -6.16365675793956
+          }
+        },
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": false
+      }
+    },
+    {
+      "file": "scene1_start005.json",
+      "sha256": "ea70fc524d75383421e5ca1664a723baec8eb2d3562eec54269702446f77ec83",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 1,
+        "index": 5,
+        "seed": 47,
+        "bank_seed": 20261201,
+        "bodies": {
+          "rubiks_cube": {
+            "translation_world": [
+              -0.019539475592034103,
+              -0.015566589991575348,
+              0.0
+            ],
+            "yaw_degrees": 9.062416254310147
+          },
+          "_24_bowl": {
+            "translation_world": [
+              -0.01398261628656107,
+              0.0070985941396218,
+              0.0
+            ],
+            "yaw_degrees": -6.211015943540687
+          }
+        },
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": false
+      }
+    },
+    {
+      "file": "scene1_start006.json",
+      "sha256": "7b3afb235cce56d9a9df3e2aa2235a42ec932cdf23e1ab7414613747f8ee974e",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 1,
+        "index": 6,
+        "seed": 48,
+        "bank_seed": 20261201,
+        "bodies": {
+          "rubiks_cube": {
+            "translation_world": [
+              0.01297148957088124,
+              -0.021576528898712484,
+              0.0
+            ],
+            "yaw_degrees": -4.101408512540788
+          },
+          "_24_bowl": {
+            "translation_world": [
+              0.011700495868509752,
+              -0.014986284909612775,
+              0.0
+            ],
+            "yaw_degrees": -0.4358106581442396
+          }
+        },
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": false
+      }
+    },
+    {
+      "file": "scene1_start007.json",
+      "sha256": "29a8a66b6f387b1e94df0430469e339e9271e0967cb02ae0fd78bd9a7177bfcb",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 1,
+        "index": 7,
+        "seed": 49,
+        "bank_seed": 20261201,
+        "bodies": {
+          "rubiks_cube": {
+            "translation_world": [
+              -0.0023538836349040818,
+              -0.0026775298647012946,
+              0.0
+            ],
+            "yaw_degrees": -0.5426619723587311
+          },
+          "_24_bowl": {
+            "translation_world": [
+              0.01859739804247366,
+              -0.019869561862538795,
+              0.0
+            ],
+            "yaw_degrees": -8.457059493932142
+          }
+        },
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": false
+      }
+    },
+    {
+      "file": "scene1_start008.json",
+      "sha256": "954253969afa2db4ef2bfdb57aa29f700afee50bf2dd8dff7e5dae2ba7fc17b5",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 1,
+        "index": 8,
+        "seed": 50,
+        "bank_seed": 20261201,
+        "bodies": {
+          "rubiks_cube": {
+            "translation_world": [
+              0.015019901073540162,
+              0.004992935007176496,
+              0.0
+            ],
+            "yaw_degrees": 2.253384404911152
+          },
+          "_24_bowl": {
+            "translation_world": [
+              -0.015804680409519167,
+              0.017430470097782588,
+              0.0
+            ],
+            "yaw_degrees": 2.763584331131863
+          }
+        },
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": false
+      }
+    },
+    {
+      "file": "scene1_start009.json",
+      "sha256": "27f93cba6ed6168a1fae409351c356946bf1acf510382411fe951c55ef2a55e5",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 1,
+        "index": 9,
+        "seed": 51,
+        "bank_seed": 20261201,
+        "bodies": {
+          "rubiks_cube": {
+            "translation_world": [
+              -0.006739601588982208,
+              0.012221588778139718,
+              0.0
+            ],
+            "yaw_degrees": 9.826862921250072
+          },
+          "_24_bowl": {
+            "translation_world": [
+              -0.0017374288658835238,
+              -0.019455121629441356,
+              0.0
+            ],
+            "yaw_degrees": 8.03943286555472
+          }
+        },
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": false
+      }
+    },
+    {
+      "file": "scene3_start000.json",
+      "sha256": "7f173a5e6a1d916a1de54e4d6ec151ef116219b9b8d4cf7b954e89e42ba716da",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 3,
+        "index": 0,
+        "seed": 42,
+        "bank_seed": 20261201,
+        "bodies": {},
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": true
+      }
+    },
+    {
+      "file": "scene3_start001.json",
+      "sha256": "b138ddb890e7644d38f0e7e5904c780f61c161597d33ff766d32170a0ec11df6",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 3,
+        "index": 1,
+        "seed": 43,
+        "bank_seed": 20261201,
+        "bodies": {
+          "_11_banana": {
+            "translation_world": [
+              0.010394339892596579,
+              0.011383851274017188,
+              0.0
+            ],
+            "yaw_degrees": -9.732969787517236
+          },
+          "small_KLT_visual_collision": {
+            "translation_world": [
+              0.012459947304770177,
+              -0.007836950773103469,
+              0.0
+            ],
+            "yaw_degrees": 9.86997999051399
+          }
+        },
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": false
+      }
+    },
+    {
+      "file": "scene3_start002.json",
+      "sha256": "3ed550749141cb7ecca2f2c84639f3179983886037737f5b1aee5088ab461c7c",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 3,
+        "index": 2,
+        "seed": 44,
+        "bank_seed": 20261201,
+        "bodies": {
+          "_11_banana": {
+            "translation_world": [
+              -0.014212924663647633,
+              -0.00698540347542014,
+              0.0
+            ],
+            "yaw_degrees": 7.213036736080312
+          },
+          "small_KLT_visual_collision": {
+            "translation_world": [
+              -0.0131938440824974,
+              -0.013763543754128407,
+              0.0
+            ],
+            "yaw_degrees": 0.46378754077844064
+          }
+        },
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": false
+      }
+    },
+    {
+      "file": "scene3_start003.json",
+      "sha256": "65e3e2504b79619582329e7160eed00a25a2cf3453e219d8cbd1a978c67cc12a",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 3,
+        "index": 3,
+        "seed": 45,
+        "bank_seed": 20261201,
+        "bodies": {
+          "_11_banana": {
+            "translation_world": [
+              -0.004877110617543484,
+              -0.011436545481085693,
+              0.0
+            ],
+            "yaw_degrees": -7.277646023409012
+          },
+          "small_KLT_visual_collision": {
+            "translation_world": [
+              -0.012674726154497714,
+              0.002787761301949628,
+              0.0
+            ],
+            "yaw_degrees": -9.32333523936284
+          }
+        },
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": false
+      }
+    },
+    {
+      "file": "scene3_start004.json",
+      "sha256": "cf8b96207b4bd71948390e453dfc8e3aa493abe9c2a8ab76416a0edcfdbc6e80",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 3,
+        "index": 4,
+        "seed": 46,
+        "bank_seed": 20261201,
+        "bodies": {
+          "_11_banana": {
+            "translation_world": [
+              -0.011007085463941125,
+              -0.014178116799451305,
+              0.0
+            ],
+            "yaw_degrees": -1.7805904816802176
+          },
+          "small_KLT_visual_collision": {
+            "translation_world": [
+              -0.010897796621246063,
+              0.013911178584552087,
+              0.0
+            ],
+            "yaw_degrees": 2.8166375291198253
+          }
+        },
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": false
+      }
+    },
+    {
+      "file": "scene3_start005.json",
+      "sha256": "8148a18fde7bf5f723f1fe69930164b144fdd0646456c07ddcce7ee59f01446d",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 3,
+        "index": 5,
+        "seed": 47,
+        "bank_seed": 20261201,
+        "bodies": {
+          "_11_banana": {
+            "translation_world": [
+              0.00936772581123865,
+              -0.004122956379903238,
+              0.0
+            ],
+            "yaw_degrees": -4.7794871943204065
+          },
+          "small_KLT_visual_collision": {
+            "translation_world": [
+              0.009749706080587672,
+              0.01229096311892737,
+              0.0
+            ],
+            "yaw_degrees": -5.6701064092695
+          }
+        },
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": false
+      }
+    },
+    {
+      "file": "scene3_start006.json",
+      "sha256": "28e47f439d2014ac906afdd7fadaf5ecdba4462265630f898b40af22e2918d8c",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 3,
+        "index": 6,
+        "seed": 48,
+        "bank_seed": 20261201,
+        "bodies": {
+          "_11_banana": {
+            "translation_world": [
+              -0.00935689335172376,
+              0.0028303069032204857,
+              0.0
+            ],
+            "yaw_degrees": -9.753798629474543
+          },
+          "small_KLT_visual_collision": {
+            "translation_world": [
+              0.00597688992319137,
+              0.010944677966751557,
+              0.0
+            ],
+            "yaw_degrees": -5.03514214528929
+          }
+        },
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": false
+      }
+    },
+    {
+      "file": "scene3_start007.json",
+      "sha256": "a13e813abee05a04f78b70919a8e94035d1baaaf7c31f346925b3e9645546bd9",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 3,
+        "index": 7,
+        "seed": 49,
+        "bank_seed": 20261201,
+        "bodies": {
+          "_11_banana": {
+            "translation_world": [
+              -0.014518377197111723,
+              0.004992229682249102,
+              0.0
+            ],
+            "yaw_degrees": -6.534149564245004
+          },
+          "small_KLT_visual_collision": {
+            "translation_world": [
+              0.009927083041235164,
+              -0.005596301192419665,
+              0.0
+            ],
+            "yaw_degrees": 1.79577559300348
+          }
+        },
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": false
+      }
+    },
+    {
+      "file": "scene3_start008.json",
+      "sha256": "5fcb8fc132000282beabee56218bf98c371d68a2e52d889d0abdb2ca83a00705",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 3,
+        "index": 8,
+        "seed": 50,
+        "bank_seed": 20261201,
+        "bodies": {
+          "_11_banana": {
+            "translation_world": [
+              -0.0028482124126717138,
+              0.0007028243492686534,
+              0.0
+            ],
+            "yaw_degrees": -2.4113686924835642
+          },
+          "small_KLT_visual_collision": {
+            "translation_world": [
+              -0.006227017501382966,
+              0.013272620640324195,
+              0.0
+            ],
+            "yaw_degrees": -3.390069686872341
+          }
+        },
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": false
+      }
+    },
+    {
+      "file": "scene3_start009.json",
+      "sha256": "62b33dbaa7840c06e5e9c800d61b0e69730bea2452b27c1e658413530167f700",
+      "definition": {
+        "schema": "dreamzero_droid_initial_offsets_v1",
+        "scene": 3,
+        "index": 9,
+        "seed": 51,
+        "bank_seed": 20261201,
+        "bodies": {
+          "_11_banana": {
+            "translation_world": [
+              -0.010053976591381488,
+              0.0036067727093111457,
+              0.0
+            ],
+            "yaw_degrees": -6.333694694394318
+          },
+          "small_KLT_visual_collision": {
+            "translation_world": [
+              -0.012021296679493934,
+              -0.004141948100150715,
+              0.0
+            ],
+            "yaw_degrees": 0.6550362534421765
+          }
+        },
+        "policy_outcomes_used": false,
+        "reset_qualification_required": true,
+        "official_initial_distribution": false
+      }
+    }
+  ]
+}

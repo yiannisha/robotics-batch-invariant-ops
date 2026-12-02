@@ -1,0 +1,36 @@
+{
+  "purpose": "one_start_preliminary_qualification_not_success_rate",
+  "scene": 1,
+  "seed": 42,
+  "mode": "native",
+  "backend": "eager",
+  "renderer": "content_addressed_genuine_RGBA_first_visit_sensor_map",
+  "native_RTX_determinism_claimed": false,
+  "custom_success_metric": true,
+  "success_campaign_started": false,
+  "raw_policy_requests_independently_checked": 114,
+  "raw_request_result_metadata_files_checked": 342,
+  "all_initial_physics_target_inputs_and_noise_equal": true,
+  "first_chunk_native_joint_max_difference_radians": 0.015139341354370117,
+  "runs": [
+    {
+      "batch_size": 1,
+      "success": true,
+      "first_success_control_index": 310,
+      "controls": 450,
+      "episode_path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/full_cached_render001/prime_native_b1/episode.json",
+      "episode_sha256": "7ab066e9de59d72056b898060224d7c3aa967f68272dd7f3377a75f8390f6b66"
+    },
+    {
+      "batch_size": 2,
+      "success": true,
+      "first_success_control_index": 395,
+      "controls": 450,
+      "episode_path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/full_cached_render001/prime_native_b2/episode.json",
+      "episode_sha256": "a40b7f840fa6b05c16fa1638b5c5ae675fec4c05988d2be72f07c5c338410162"
+    }
+  ],
+  "at_receipt_creation_full_frozen_replay_was_pending": true,
+  "created_utc": "2026-12-01T22:37:00Z",
+  "check_full_qualification_receipt_for_final_status": "full_horizon_cached_render_qualification.json"
+}

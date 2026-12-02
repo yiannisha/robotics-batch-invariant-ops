@@ -1,0 +1,44 @@
+{
+  "status": "scene3_default_full_fixed_replay_and_jitter_prefix_exact",
+  "policy_inference": false,
+  "full_neural_scene3_replay_qualified": false,
+  "success_campaign_started": false,
+  "native_RTX_determinism_claimed": false,
+  "runs": [
+    {
+      "start": 0,
+      "controls": 450,
+      "cold_physics_and_cached_camera_inputs_exact": true,
+      "camera_inputs_verified_per_run": 57,
+      "frozen_manifest_sha256": "ce0b4f36749bfd440f8a920acb43ac1c33453939121e07e83b63771bbbbfbc31",
+      "initial_state": {
+        "articulation/robot/joint_position": "6c1289521d31a4e41eb1a6de0a49e59c4a7850d3c9c2c3f44b0f22a39519b074",
+        "articulation/robot/joint_velocity": "ce5e76ba26672209d2451d9de91395f08b4620dd0dd572a8d406ee9e89f6f015",
+        "articulation/robot/root_pose": "aaef9d2e16c204f749054ba247c7cbdcd0811cc448d2366bf29367c2473deca2",
+        "articulation/robot/root_velocity": "cfd029151a552881dc67fffa785432ab4fb006309ff7c3e7951130fc3c257dbb",
+        "rigid_object/_11_banana/root_pose": "0a5ce64caa171c75cfd32d13730f2ee8f186252b7aebab25e849949ac0c88ba1",
+        "rigid_object/_11_banana/root_velocity": "44cb66d2cf7bb4d1a47860bf489344b1084a293a04d5465565d7c1c46e08f696",
+        "rigid_object/small_KLT_visual_collision/root_pose": "f9a661e64405d9c284e05c0f243e57c342342b4f322dc9875ab9bbe0fe612e86",
+        "rigid_object/small_KLT_visual_collision/root_velocity": "bcc33537b0854172b0a7e89d4a9075f7bcba39c7a23282e6d11a618cbacda28b"
+      }
+    },
+    {
+      "start": 1,
+      "controls": 16,
+      "cold_physics_and_cached_camera_inputs_exact": true,
+      "camera_inputs_verified_per_run": 2,
+      "frozen_manifest_sha256": "a5fd04292042fe10e5d9e64d493372389cd8a216df8bad72db0d4c7f0ae90d45",
+      "initial_state": {
+        "articulation/robot/joint_position": "6c1289521d31a4e41eb1a6de0a49e59c4a7850d3c9c2c3f44b0f22a39519b074",
+        "articulation/robot/joint_velocity": "ce5e76ba26672209d2451d9de91395f08b4620dd0dd572a8d406ee9e89f6f015",
+        "articulation/robot/root_pose": "aaef9d2e16c204f749054ba247c7cbdcd0811cc448d2366bf29367c2473deca2",
+        "articulation/robot/root_velocity": "cfd029151a552881dc67fffa785432ab4fb006309ff7c3e7951130fc3c257dbb",
+        "rigid_object/_11_banana/root_pose": "4048911df9a8233e8870d700b2cb84e81613ee48eee4d6c98494642334773f67",
+        "rigid_object/_11_banana/root_velocity": "2bcca210b72597ab784d7518c2129304d79b837ba4bc363ad01cae58464ee58d",
+        "rigid_object/small_KLT_visual_collision/root_pose": "32d55ee3347b4aefda087f352b611ff6d6e04e24c1c1545781027912d8d1e08d",
+        "rigid_object/small_KLT_visual_collision/root_velocity": "d48b91277042c591f41b65d58437f21e4b1d27431f5fa672ec48c7997f0347b2"
+      }
+    }
+  ],
+  "raw_evidence": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/scene3_fixed_reset001"
+}

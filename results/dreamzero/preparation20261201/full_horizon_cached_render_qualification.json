@@ -1,0 +1,53 @@
+{
+  "status": "bounded_full_horizon_frozen_sensor_map_qualified",
+  "episodes": 8,
+  "controls_per_episode": 450,
+  "auditor_source_sha256": "75bc407fa56e8b3634ca1b1086280b9ec72e398f5b828195c513c6a924e43391",
+  "raw_policy_requests_checked": 456,
+  "frozen_manifest_sha256": "081c207c6994b01192b2b2db88eba4ab7484e19862763d1f36c123af1b331c5d",
+  "bank_entries": 170,
+  "all_same_condition_repeats_exact": true,
+  "all_invariant_cross_batch_trajectories_exact": true,
+  "native_RTX_determinism_claimed": false,
+  "official_success_metric": false,
+  "success_campaign_started": false,
+  "native_one_start_stability_qualification": {
+    "success_flip": false,
+    "executed_joint_max_abs_difference_radians": 0.8806475400924683,
+    "actions_exact": false,
+    "physical_trajectory_exact": false,
+    "first_success_control_index_by_batch_size": {
+      "1": 310,
+      "2": 395
+    }
+  },
+  "success_outcomes_qualification_only": {
+    "prime_invariant_b1_r0": true,
+    "prime_invariant_b2_r0": true,
+    "prime_native_b1": true,
+    "prime_native_b2": true,
+    "readonly_invariant_b1_r1": true,
+    "readonly_invariant_b2_r1": true,
+    "readonly_native_b1_r1": true,
+    "readonly_native_b2_r1": true
+  },
+  "scope": "scene1 seed42, eager, B1/B2 targetslot0, fixed companion,450 controls; finite cached-render configuration",
+  "raw_audit_path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/full_cached_render001/independent_audit.json",
+  "raw_audit_sha256": "83513f3863ff5c28e41f17ac9cc7d5a4a6c250e97defe846acccf7b0b63f7c22",
+  "raw_artifacts": 1368,
+  "remaining_scope": {
+    "scene2": "unqualified positive physical fixture; excluded",
+    "scene3": "positive/negative scorer fixtures,450-control cold fixed-command replay and one jitter prefix qualified; full neural scene3 replay not yet measured",
+    "custom_jittered_starts": "one jitter prefix per scorer-qualified scene verified cold; full varied-start neural episodes not yet measured",
+    "native_renderer": "14 exact-pixel probes failed; no native RTX determinism claim",
+    "campaign": "not launched; no success-rate estimates"
+  },
+  "retained_raw_audit": "full_horizon_raw_audit.json",
+  "retained_source_pins": "qualified_source_pins.json",
+  "retained_frozen_manifest": "frozen_observation_manifest.json",
+  "retained_observation_configuration": "frozen_observation_configuration.json",
+  "additional_preparation_receipts": [
+    "scene3_reset_qualification.json",
+    "failure_cleanup_qualification.json"
+  ]
+}

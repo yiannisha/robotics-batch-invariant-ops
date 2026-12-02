@@ -1,0 +1,39 @@
+{
+  "status": "default_and_predeclared_jitter_cold_frozen_observations_exact",
+  "runs": [
+    {
+      "start": 0,
+      "bank": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/oracle_keys003/bank",
+      "frozen_manifest_sha256": "dfe457c33231b273b421017b26f95df7f20b32d05f73701b445db3df02302ce3",
+      "cold_readonly_exact": true,
+      "initial_state": {
+        "articulation/robot/joint_position": "6c1289521d31a4e41eb1a6de0a49e59c4a7850d3c9c2c3f44b0f22a39519b074",
+        "articulation/robot/joint_velocity": "ce5e76ba26672209d2451d9de91395f08b4620dd0dd572a8d406ee9e89f6f015",
+        "articulation/robot/root_pose": "aaef9d2e16c204f749054ba247c7cbdcd0811cc448d2366bf29367c2473deca2",
+        "articulation/robot/root_velocity": "cfd029151a552881dc67fffa785432ab4fb006309ff7c3e7951130fc3c257dbb",
+        "rigid_object/_24_bowl/root_pose": "3a83d4e6c1a0126aa167302793270afe85f12c093c60da7c3a656758eb4eac4f",
+        "rigid_object/_24_bowl/root_velocity": "7dd26f00b089f41c2d3db4a7e5b9c9afdb302edd3641c5c0044caff028c531aa",
+        "rigid_object/rubiks_cube/root_pose": "0692a740246e75df17be289a6a1a4539c3e1a15921f7f74d0587fe96eca0dcff",
+        "rigid_object/rubiks_cube/root_velocity": "ae762f8d169466413606ccfce9e44f46ed9f0cd1c719be5de46a3603585e16ad"
+      }
+    },
+    {
+      "start": 1,
+      "bank": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/oracle_keys004/bank",
+      "frozen_manifest_sha256": "c78ae3a0bb019297ddc8f0afc68396086839aa4ec0c252a6d9697fa5b87c0d8a",
+      "cold_readonly_exact": true,
+      "initial_state": {
+        "articulation/robot/joint_position": "6c1289521d31a4e41eb1a6de0a49e59c4a7850d3c9c2c3f44b0f22a39519b074",
+        "articulation/robot/joint_velocity": "ce5e76ba26672209d2451d9de91395f08b4620dd0dd572a8d406ee9e89f6f015",
+        "articulation/robot/root_pose": "aaef9d2e16c204f749054ba247c7cbdcd0811cc448d2366bf29367c2473deca2",
+        "articulation/robot/root_velocity": "cfd029151a552881dc67fffa785432ab4fb006309ff7c3e7951130fc3c257dbb",
+        "rigid_object/_24_bowl/root_pose": "ca4013326faa205f39c8b9571e85e2eeebceb19386184991bc3488b6809b497a",
+        "rigid_object/_24_bowl/root_velocity": "4ccf6eaf40502b26fb931bb5ad3a4b961251cd9b017ab3656e2d9ac793458926",
+        "rigid_object/rubiks_cube/root_pose": "e5cca3f77cf8e008bbe0b3248de4e8fad237973cd30c52734fa59a85314fa55f",
+        "rigid_object/rubiks_cube/root_velocity": "6e11dcb6c47f75b28069f3996d84a8380cca70bf252e4e663103b705925aff34"
+      }
+    }
+  ],
+  "policy_inference": false,
+  "source_and_runtime_scope": "Current source-pinned native DLSS cached-render configuration; two predeclared scene1 starts; initial and moved companion observations only, not full neural horizon"
+}

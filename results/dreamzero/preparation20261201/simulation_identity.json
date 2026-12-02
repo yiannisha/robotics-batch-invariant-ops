@@ -1,0 +1,63 @@
+{
+  "simulation_source_commit": "3a6b0e8177f696947f49c082728f10ef5133ede1",
+  "dataset_repository": "owhan/DROID-sim-environments",
+  "dataset_revision": "5b815672a9a2e3ae596ae845188ae4be5c5d2f34",
+  "simulator_gpu_uuid": "GPU-b03defa1-ef8a-de89-5d3b-d05b46a5cb0b",
+  "driver": "580.173.02",
+  "renderer_configuration": "explicit_native_RaytracedLighting_DLSS_cached_finite_observation_map",
+  "retained_files": [
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/sources/sim-evals/assets/.gitattributes",
+      "sha256": "796126522bb5debf9f4123abcb233797f49b37f9907779cc757e506e2fcbf88e"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/sources/sim-evals/assets/README.md",
+      "sha256": "d8d7a46d41a1a37fe4f0a5f637bf55c649310185329127d8a2204632e480be17"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/sources/sim-evals/assets/backgrounds/billiard_hall_4k.hdr",
+      "sha256": "8483536f377fe8aaca682775532e8fe6edef1dbe3e8b8204a4747c81b0d331d6"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/sources/sim-evals/assets/backgrounds/brown_photostudio_01_4k.hdr",
+      "sha256": "998c80351de3629f0a2cca4a1be6027dcf6ea840d95fa9eea16146d6e7cc77f9"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/sources/sim-evals/assets/backgrounds/empty_warehouse_01_4k.hdr",
+      "sha256": "8b5f158ecfde7239bec31ff3855b55e390b3fd81f9172bde8c04ba535ae31d3d"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/sources/sim-evals/assets/franka_robotiq_2f_85_flattened.usd",
+      "sha256": "c8d72259834e2e5290754f8580b37efbc0dec079ac6a98b27b167efe6461eb2c"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/sources/sim-evals/assets/scene1.usd",
+      "sha256": "c32fbaff21171b63fc07c43b050e795a1b784620f2755e628eb93454d6053542"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/sources/sim-evals/assets/scene2.usd",
+      "sha256": "92d66045db65219a16abd3ca652d9b2fbb9d0fab94b09a10d87aebbb504f8ac9"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/sources/sim-evals/assets/scene3.usd",
+      "sha256": "e1e48af8deb070435d6cec6635908743830689af839a5ea0fa2d99ae578d3330"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/sources/sim-evals/assets/table.usd",
+      "sha256": "7191c8d257aa7389a894033264f69cccf02331eeb2608499c25fd241323f5bde"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/sources/sim-evals/src/sim_evals/environments/droid_environment.py",
+      "sha256": "f3b3c7fcdd8eaeb831d80ca80f99d6c3a316131e40ce204ee7a0d8208e8cf3a4"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/sources/sim-evals/src/sim_evals/environments/nvidia_droid.py",
+      "sha256": "15fde54d47823cf6c5741c903c22d1fc338008e9263bb18a37ace5b2a85ba3f9"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/logs/simulation_environment.txt",
+      "sha256": "154f18928b8f994e0272605643f800c2d4bb7d484f8d0f15b9af8b6da922635c"
+    }
+  ],
+  "external_visual_assets_scope": "Composed World geometry/material definitions bound per process; actual native RGBA samples retained and bound in frozen bank. No native RTX deterministic replay claim."
+}

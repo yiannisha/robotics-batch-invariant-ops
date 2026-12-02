@@ -1,0 +1,262 @@
+{
+  "official_success_metric": false,
+  "success_campaign_started": false,
+  "metric": "custom_droid_released_mesh_placement_v1_candidate",
+  "scenes": {
+    "1": {
+      "all_actual_fixtures_pass": true,
+      "raw_report": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/success_scene1_002/fixtures.json",
+      "raw_report_sha256": "58b8de64bbeb649d452159560e69a1dd7251cf2b78de26488ddf330818aa336e",
+      "cases": [
+        {
+          "name": "placed_released",
+          "expected_success": true,
+          "actual_success": true,
+          "pass": true,
+          "final_metric": {
+            "checks": {
+              "footprint_inside_opening": true,
+              "center_below_rim": true,
+              "above_cavity_floor": true,
+              "container_upright": true,
+              "target_settled": true,
+              "container_settled": true,
+              "gripper_open": true
+            },
+            "eligible": true,
+            "consecutive": 119,
+            "success": true,
+            "footprint_extent": 0.04123485912652995,
+            "center_z": 0.003908217849000587,
+            "lowest_mesh_z": -0.0255477704953826,
+            "upright_cosine": 0.9999999999983918
+          }
+        },
+        {
+          "name": "outside_released",
+          "expected_success": false,
+          "actual_success": false,
+          "pass": true,
+          "final_metric": {
+            "checks": {
+              "footprint_inside_opening": false,
+              "center_below_rim": true,
+              "above_cavity_floor": false,
+              "container_upright": true,
+              "target_settled": true,
+              "container_settled": true,
+              "gripper_open": true
+            },
+            "eligible": false,
+            "consecutive": 0,
+            "success": false,
+            "footprint_extent": 0.3300086322689249,
+            "center_z": 0.00011855870303699272,
+            "lowest_mesh_z": -0.028792581537284225,
+            "upright_cosine": 0.9999999999937969
+          }
+        },
+        {
+          "name": "inside_closed_gripper",
+          "expected_success": false,
+          "actual_success": false,
+          "pass": true,
+          "final_metric": {
+            "checks": {
+              "footprint_inside_opening": true,
+              "center_below_rim": true,
+              "above_cavity_floor": true,
+              "container_upright": true,
+              "target_settled": true,
+              "container_settled": true,
+              "gripper_open": false
+            },
+            "eligible": false,
+            "consecutive": 0,
+            "success": false,
+            "footprint_extent": 0.041233310277297756,
+            "center_z": 0.0039082161403666375,
+            "lowest_mesh_z": -0.025547249842480753,
+            "upright_cosine": 0.9999999999965061
+          }
+        }
+      ]
+    },
+    "2": {
+      "all_actual_fixtures_pass": false,
+      "raw_report": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/success_scene2_002/fixtures.json",
+      "raw_report_sha256": "e777db707a8c0d1c984730d33bd3c21d8fa3aac873ab7c6d2e14afbb1245c49d",
+      "cases": [
+        {
+          "name": "placed_released",
+          "expected_success": true,
+          "actual_success": false,
+          "pass": false,
+          "final_metric": {
+            "checks": {
+              "footprint_inside_opening": false,
+              "center_below_rim": true,
+              "above_cavity_floor": false,
+              "container_upright": false,
+              "target_settled": false,
+              "container_settled": true,
+              "gripper_open": true
+            },
+            "eligible": false,
+            "consecutive": 0,
+            "success": false,
+            "footprint_extent": 277.3579217211683,
+            "center_z": -30.02818746246804,
+            "lowest_mesh_z": -30.072126446480624,
+            "upright_cosine": 0.08097031661368836
+          }
+        },
+        {
+          "name": "outside_released",
+          "expected_success": false,
+          "actual_success": false,
+          "pass": true,
+          "final_metric": {
+            "checks": {
+              "footprint_inside_opening": false,
+              "center_below_rim": true,
+              "above_cavity_floor": false,
+              "container_upright": true,
+              "target_settled": true,
+              "container_settled": true,
+              "gripper_open": true
+            },
+            "eligible": false,
+            "consecutive": 0,
+            "success": false,
+            "footprint_extent": 0.32017038830024214,
+            "center_z": -0.006825013586999206,
+            "lowest_mesh_z": -0.04266809896605157,
+            "upright_cosine": 0.9999999999935816
+          }
+        },
+        {
+          "name": "inside_closed_gripper",
+          "expected_success": false,
+          "actual_success": false,
+          "pass": true,
+          "final_metric": {
+            "checks": {
+              "footprint_inside_opening": false,
+              "center_below_rim": true,
+              "above_cavity_floor": false,
+              "container_upright": false,
+              "target_settled": false,
+              "container_settled": true,
+              "gripper_open": false
+            },
+            "eligible": false,
+            "consecutive": 0,
+            "success": false,
+            "footprint_extent": 288.8746058331884,
+            "center_z": -33.63842456362558,
+            "lowest_mesh_z": -33.68358384022198,
+            "upright_cosine": 0.08178156455321867
+          }
+        }
+      ]
+    },
+    "3": {
+      "all_actual_fixtures_pass": true,
+      "raw_report": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/success_scene3_001/fixtures.json",
+      "raw_report_sha256": "4ce7bb80066fd03e01eca224b2bf3bf33a3ef2c4239c8ae5904a385dbd92c8c3",
+      "cases": [
+        {
+          "name": "placed_released",
+          "expected_success": true,
+          "actual_success": true,
+          "pass": true,
+          "final_metric": {
+            "checks": {
+              "footprint_inside_opening": true,
+              "center_below_rim": true,
+              "above_cavity_floor": true,
+              "container_upright": true,
+              "target_settled": true,
+              "container_settled": true,
+              "gripper_open": true
+            },
+            "eligible": true,
+            "consecutive": 117,
+            "success": true,
+            "footprint_extent": [
+              0.09897873392126588,
+              0.03903027314124812
+            ],
+            "center_z": -0.04781681689647788,
+            "lowest_mesh_z": -0.06688451411976297,
+            "upright_cosine": 0.9999999999946895
+          }
+        },
+        {
+          "name": "outside_released",
+          "expected_success": false,
+          "actual_success": false,
+          "pass": true,
+          "final_metric": {
+            "checks": {
+              "footprint_inside_opening": false,
+              "center_below_rim": true,
+              "above_cavity_floor": false,
+              "container_upright": true,
+              "target_settled": true,
+              "container_settled": true,
+              "gripper_open": true
+            },
+            "eligible": false,
+            "consecutive": 0,
+            "success": false,
+            "footprint_extent": [
+              0.09899363964366918,
+              0.335027208673295
+            ],
+            "center_z": -0.05354547113672851,
+            "lowest_mesh_z": -0.07261324273378347,
+            "upright_cosine": 0.9999999999970152
+          }
+        },
+        {
+          "name": "inside_closed_gripper",
+          "expected_success": false,
+          "actual_success": false,
+          "pass": true,
+          "final_metric": {
+            "checks": {
+              "footprint_inside_opening": true,
+              "center_below_rim": true,
+              "above_cavity_floor": true,
+              "container_upright": true,
+              "target_settled": true,
+              "container_settled": true,
+              "gripper_open": false
+            },
+            "eligible": false,
+            "consecutive": 0,
+            "success": false,
+            "footprint_extent": [
+              0.09897010724425497,
+              0.039017520477741714
+            ],
+            "center_z": -0.04781715374610947,
+            "lowest_mesh_z": -0.06688469327122505,
+            "upright_cosine": 0.9999999999984039
+          }
+        }
+      ]
+    }
+  },
+  "synthetic_tests": {
+    "passed": 21,
+    "command": "envs/sim/bin/python -m pytest -q test_dreamzero_droid_success.py"
+  },
+  "eligible_scenes_from_evaluator_fixtures_only": [
+    1,
+    3
+  ],
+  "excluded_scene2_reason": "No stable positive physical placement fixture yet; not excluded using neural policy outcomes."
+}

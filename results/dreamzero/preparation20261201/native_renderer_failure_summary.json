@@ -1,0 +1,518 @@
+{
+  "native_RTX_determinism_qualified": false,
+  "probe_count": 14,
+  "probes": [
+    {
+      "probe": "renderer_probe001",
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/renderer_probe001/probe.json",
+      "sha256": "9c578b3e71224a1437e4d1526f1a37b1d19db85f321ac8922a3459b6dabe3975",
+      "recorded_physics_equal": true,
+      "modes": [
+        {
+          "mode": "baseline",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "no_tonemap_dither",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "constant_sampling",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        }
+      ]
+    },
+    {
+      "probe": "renderer_probe002",
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/renderer_probe002/probe.json",
+      "sha256": "4a3e8758274110ac5ce29184af7f9fae5e982369404e5e13c7268a924ed9618c",
+      "recorded_physics_equal": true,
+      "modes": [
+        {
+          "mode": "baseline",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "no_tonemap_dither",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "constant_sampling",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "pixel_center",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        }
+      ]
+    },
+    {
+      "probe": "renderer_probe003",
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/renderer_probe003/probe.json",
+      "sha256": "a21226270ddd75dc91cdecd6de8f159ee4d0ce965a1cc0793a286464d8dd2be1",
+      "recorded_physics_equal": true,
+      "modes": [
+        {
+          "mode": "baseline",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "no_tonemap_dither",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "constant_sampling",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "analytic_direct",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "pixel_center",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        }
+      ]
+    },
+    {
+      "probe": "renderer_probe004",
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/renderer_probe004/probe.json",
+      "sha256": "066f96512b9a5f0b7f33fb88d9bb106732ae76609e1c6902e519cca8bddf8bcf",
+      "recorded_physics_equal": true,
+      "modes": [
+        {
+          "mode": "baseline",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "no_tonemap_dither",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "constant_sampling",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "analytic_direct",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "pixel_center",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "official_visual_test_settings",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        }
+      ]
+    },
+    {
+      "probe": "renderer_probe005",
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/renderer_probe005/probe.json",
+      "sha256": "fe57275b9904bcb8591e0bfcbf4e6629bab92146b471f16c5b55e5424e250ddd",
+      "recorded_physics_equal": true,
+      "modes": [
+        {
+          "mode": "baseline",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "no_tonemap_dither",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "constant_sampling",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "analytic_direct",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "pixel_center",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "official_visual_test_settings",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "no_auto_exposure",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        }
+      ]
+    },
+    {
+      "probe": "renderer_probe006",
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/renderer_probe006/probe.json",
+      "sha256": "b3b914321e8c6540be6411611bc38b83c1b4dc71dd909deac1aba8d3fbefc180",
+      "recorded_physics_equal": true,
+      "modes": [
+        {
+          "mode": "baseline",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "no_tonemap_dither",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "constant_sampling",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "analytic_direct",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "pixel_center",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "official_visual_test_settings",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "no_auto_exposure",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "point_light_scene",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        }
+      ]
+    },
+    {
+      "probe": "renderer_probe007",
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/renderer_probe007/probe.json",
+      "sha256": "3f3cb5867800a253d1eb605d7e13f61a8f0f22d7abf15062252c327376d22798",
+      "recorded_physics_equal": true,
+      "modes": [
+        {
+          "mode": "baseline",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "schema_explicit",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        }
+      ]
+    },
+    {
+      "probe": "renderer_probe008",
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/renderer_probe008/probe.json",
+      "sha256": "55d86c3c7568e30d27334b0896c0b8d793153fe0d24b214317ebed4992e083a4",
+      "recorded_physics_equal": true,
+      "modes": [
+        {
+          "mode": "baseline",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "schema_explicit",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        }
+      ]
+    },
+    {
+      "probe": "renderer_probe009",
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/renderer_probe009/probe.json",
+      "sha256": "a39aecf9edd23039b460ce625f59734dd59d4c494185d1e9881a3fb9b5b922c8",
+      "recorded_physics_equal": true,
+      "modes": [
+        {
+          "mode": "baseline",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "reset_accumulation",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        }
+      ]
+    },
+    {
+      "probe": "renderer_probe010",
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/renderer_probe010/probe.json",
+      "sha256": "b95f7a629e0411274ab33ccffb08ab6e288041d787cd15a27f6d2d6fbd9431fc",
+      "recorded_physics_equal": true,
+      "modes": [
+        {
+          "mode": "baseline",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "no_light_denoiser",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        }
+      ]
+    },
+    {
+      "probe": "renderer_probe011",
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/renderer_probe011/probe.json",
+      "sha256": "025834d5e264ab2deba00cc1bc9f541eb8d00a8446c6d72099e0502b09f4d3f6",
+      "recorded_physics_equal": true,
+      "modes": [
+        {
+          "mode": "baseline",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "no_light_denoiser",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "fixed_capture_frame",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        }
+      ]
+    },
+    {
+      "probe": "renderer_probe012",
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/renderer_probe012/probe.json",
+      "sha256": "97919622eb47c3ed074a315256bc404629e432fc4ccea23a4ff2ee19cc3de6c2",
+      "recorded_physics_equal": true,
+      "modes": [
+        {
+          "mode": "baseline",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "pathtracing_capture",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        }
+      ]
+    },
+    {
+      "probe": "renderer_probe013",
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/renderer_probe013/probe.json",
+      "sha256": "f6508f5c4a1d5f555094d3f421c5fea26d66023f2f094ae28eff8c71acc94b9b",
+      "recorded_physics_equal": true,
+      "modes": [
+        {
+          "mode": "baseline",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "pathtracing_reset",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        }
+      ]
+    },
+    {
+      "probe": "renderer_probe014",
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/qualification/renderer_probe014/probe.json",
+      "sha256": "e4c709b051b0dab6e9f7444af81b9572493c0e5c475df2e6c64bada39edf0a1a",
+      "recorded_physics_equal": true,
+      "modes": [
+        {
+          "mode": "baseline",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        },
+        {
+          "mode": "pathtracing_reset",
+          "last_two_camera_images_exact": {
+            "external_cam": false,
+            "external_cam_2": false,
+            "wrist_cam": false
+          }
+        }
+      ]
+    }
+  ]
+}
