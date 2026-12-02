@@ -1,0 +1,35 @@
+{
+  "status": "minimal_two_chunk_numerical_qualification_only",
+  "success_campaign_started": false,
+  "full_horizon_closed_loop_qualified": false,
+  "modes": {
+    "native": {
+      "requests": 12,
+      "all_required_checks_pass": true,
+      "verified_artifacts": 36,
+      "report_sha256": "3aa7954d9f3ed2d814f1d6f84f4bada812085b84ab983dc2fefb8a6c61b522b5"
+    },
+    "invariant": {
+      "requests": 12,
+      "all_required_checks_pass": true,
+      "verified_artifacts": 36,
+      "report_sha256": "997ca4355bd16ae60500a95b9fadfb7e6468ea9f67e2544a772f4e982fdb56ea"
+    }
+  },
+  "operator_sources": {
+    "batch_invariant_ops/__init__.py": "457c6f3f7eb2733f1144a0aec8886649a8442b5703d39571a7815cd095ddb001",
+    "batch_invariant_ops/moe.py": "065865169d1ea65257ccfeebd40b6c63db40fee254ff11d299c87130796cbb77",
+    "batch_invariant_ops/batch_invariant_ops.py": "28a2f0333b97b323f772ecb5509be24cbf7a3906a9b6d6518e9830e910b323de"
+  },
+  "historical_vs_recovered_normalized_inputs_equal": true,
+  "historical_compiled_vs_recovered_eager_singleton": {
+    "action.joint_position": {
+      "exact": false,
+      "max_abs": 0.05879354476928711
+    },
+    "action.gripper_position": {
+      "exact": false,
+      "max_abs": 0.0078125
+    }
+  }
+}

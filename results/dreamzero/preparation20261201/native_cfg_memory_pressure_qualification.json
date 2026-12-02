@@ -1,0 +1,213 @@
+{
+  "status": "native_full_AR_cache_capacity_and_reset_qualified",
+  "requests": [
+    {
+      "index": 8,
+      "fixture": 0,
+      "reset": true,
+      "gpu_memory_by_rank": [
+        {
+          "rank": 0,
+          "gpu_uuid": "a85eae54-d6ea-0c38-fc85-92990146d0b7",
+          "allocated_bytes": 47543865344,
+          "reserved_bytes": 76615254016,
+          "peak_allocated_bytes": 50210991616,
+          "peak_reserved_bytes": 76615254016
+        },
+        {
+          "rank": 1,
+          "gpu_uuid": "b03defa1-ef8a-de89-5d3b-d05b46a5cb0b",
+          "allocated_bytes": 47543865344,
+          "reserved_bytes": 76615254016,
+          "peak_allocated_bytes": 50210991616,
+          "peak_reserved_bytes": 76615254016
+        }
+      ],
+      "seconds": 2.489396095974371,
+      "expected_previous_result": 0,
+      "previous_result_exact": true
+    },
+    {
+      "index": 9,
+      "fixture": 2,
+      "reset": true,
+      "gpu_memory_by_rank": [
+        {
+          "rank": 0,
+          "gpu_uuid": "a85eae54-d6ea-0c38-fc85-92990146d0b7",
+          "allocated_bytes": 49105868288,
+          "reserved_bytes": 76615254016,
+          "peak_allocated_bytes": 54444346368,
+          "peak_reserved_bytes": 76615254016
+        },
+        {
+          "rank": 1,
+          "gpu_uuid": "b03defa1-ef8a-de89-5d3b-d05b46a5cb0b",
+          "allocated_bytes": 49105868288,
+          "reserved_bytes": 76615254016,
+          "peak_allocated_bytes": 54444346368,
+          "peak_reserved_bytes": 76615254016
+        }
+      ],
+      "seconds": 4.704229132970795,
+      "expected_previous_result": 2,
+      "previous_result_exact": true
+    },
+    {
+      "index": 10,
+      "fixture": 3,
+      "reset": false,
+      "gpu_memory_by_rank": [
+        {
+          "rank": 0,
+          "gpu_uuid": "a85eae54-d6ea-0c38-fc85-92990146d0b7",
+          "allocated_bytes": 51993159168,
+          "reserved_bytes": 76615254016,
+          "peak_allocated_bytes": 60321078272,
+          "peak_reserved_bytes": 76615254016
+        },
+        {
+          "rank": 1,
+          "gpu_uuid": "b03defa1-ef8a-de89-5d3b-d05b46a5cb0b",
+          "allocated_bytes": 51993159168,
+          "reserved_bytes": 76615254016,
+          "peak_allocated_bytes": 60321078272,
+          "peak_reserved_bytes": 76615254016
+        }
+      ],
+      "seconds": 4.29129925405141,
+      "expected_previous_result": 3,
+      "previous_result_exact": true
+    },
+    {
+      "index": 11,
+      "fixture": 3,
+      "reset": false,
+      "gpu_memory_by_rank": [
+        {
+          "rank": 0,
+          "gpu_uuid": "a85eae54-d6ea-0c38-fc85-92990146d0b7",
+          "allocated_bytes": 54872811008,
+          "reserved_bytes": 76615254016,
+          "peak_allocated_bytes": 66149682176,
+          "peak_reserved_bytes": 76615254016
+        },
+        {
+          "rank": 1,
+          "gpu_uuid": "b03defa1-ef8a-de89-5d3b-d05b46a5cb0b",
+          "allocated_bytes": 54872811008,
+          "reserved_bytes": 76615254016,
+          "peak_allocated_bytes": 66149682176,
+          "peak_reserved_bytes": 76615254016
+        }
+      ],
+      "seconds": 4.5441021180013195,
+      "expected_previous_result": null
+    },
+    {
+      "index": 12,
+      "fixture": 3,
+      "reset": false,
+      "gpu_memory_by_rank": [
+        {
+          "rank": 0,
+          "gpu_uuid": "a85eae54-d6ea-0c38-fc85-92990146d0b7",
+          "allocated_bytes": 57756395008,
+          "reserved_bytes": 79865839616,
+          "peak_allocated_bytes": 72011865088,
+          "peak_reserved_bytes": 79865839616
+        },
+        {
+          "rank": 1,
+          "gpu_uuid": "b03defa1-ef8a-de89-5d3b-d05b46a5cb0b",
+          "allocated_bytes": 57756395008,
+          "reserved_bytes": 79865839616,
+          "peak_allocated_bytes": 72011865088,
+          "peak_reserved_bytes": 79865839616
+        }
+      ],
+      "seconds": 4.828293822007254,
+      "expected_previous_result": null
+    },
+    {
+      "index": 13,
+      "fixture": 3,
+      "reset": false,
+      "gpu_memory_by_rank": [
+        {
+          "rank": 0,
+          "gpu_uuid": "a85eae54-d6ea-0c38-fc85-92990146d0b7",
+          "allocated_bytes": 49106523648,
+          "reserved_bytes": 79865839616,
+          "peak_allocated_bytes": 61304916992,
+          "peak_reserved_bytes": 79865839616
+        },
+        {
+          "rank": 1,
+          "gpu_uuid": "b03defa1-ef8a-de89-5d3b-d05b46a5cb0b",
+          "allocated_bytes": 49106523648,
+          "reserved_bytes": 79865839616,
+          "peak_allocated_bytes": 61304916992,
+          "peak_reserved_bytes": 79865839616
+        }
+      ],
+      "seconds": 4.720780452014878,
+      "expected_previous_result": null
+    },
+    {
+      "index": 14,
+      "fixture": 0,
+      "reset": true,
+      "gpu_memory_by_rank": [
+        {
+          "rank": 0,
+          "gpu_uuid": "a85eae54-d6ea-0c38-fc85-92990146d0b7",
+          "allocated_bytes": 47543865344,
+          "reserved_bytes": 79865839616,
+          "peak_allocated_bytes": 50210991616,
+          "peak_reserved_bytes": 79865839616
+        },
+        {
+          "rank": 1,
+          "gpu_uuid": "b03defa1-ef8a-de89-5d3b-d05b46a5cb0b",
+          "allocated_bytes": 47543865344,
+          "reserved_bytes": 79865839616,
+          "peak_allocated_bytes": 50210991616,
+          "peak_reserved_bytes": 79865839616
+        }
+      ],
+      "seconds": 2.472180498065427,
+      "expected_previous_result": 0,
+      "previous_result_exact": true
+    },
+    {
+      "index": 15,
+      "fixture": 2,
+      "reset": true,
+      "gpu_memory_by_rank": [
+        {
+          "rank": 0,
+          "gpu_uuid": "a85eae54-d6ea-0c38-fc85-92990146d0b7",
+          "allocated_bytes": 49105868288,
+          "reserved_bytes": 79865839616,
+          "peak_allocated_bytes": 54444346368,
+          "peak_reserved_bytes": 79865839616
+        },
+        {
+          "rank": 1,
+          "gpu_uuid": "b03defa1-ef8a-de89-5d3b-d05b46a5cb0b",
+          "allocated_bytes": 49105868288,
+          "reserved_bytes": 79865839616,
+          "peak_allocated_bytes": 54444346368,
+          "peak_reserved_bytes": 79865839616
+        }
+      ],
+      "seconds": 4.711469297995791,
+      "expected_previous_result": 2,
+      "previous_result_exact": true
+    }
+  ],
+  "next_request_index": 16,
+  "success_campaign_started": false,
+  "gpu7_extra_reservation_gib": 10
+}

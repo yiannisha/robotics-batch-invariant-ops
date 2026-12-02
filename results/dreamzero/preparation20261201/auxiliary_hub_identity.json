@@ -1,0 +1,77 @@
+{
+  "scope": "resolved local Hugging Face snapshot/cache identities, not an independent content rehash; trained DreamZero shards have their separate SHA-verified receipt",
+  "snapshots": [
+    {
+      "model": "Wan-AI/Wan2.1-I2V-14B-480P",
+      "resolved_revision": "6b73f84e66371cdfe870c72acd6826e1d61cf279",
+      "files": [
+        {
+          "path": "Wan2.1_VAE.pth",
+          "bytes": 507609880,
+          "cache_blob_identity": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981",
+          "cache_blob_identity_independently_rehashed": false
+        },
+        {
+          "path": "diffusion_pytorch_model-00001-of-00007.safetensors",
+          "bytes": 9847223624,
+          "cache_blob_identity": "09c0170242cfe9598208724585196ca18f294928fe25971149e1d7b37b3b51d6",
+          "cache_blob_identity_independently_rehashed": false
+        },
+        {
+          "path": "diffusion_pytorch_model-00002-of-00007.safetensors",
+          "bytes": 9797021016,
+          "cache_blob_identity": "9e9dd8069241f0cbfe8f269e784e915ddaa7f177272b9850ae88c494d418c181",
+          "cache_blob_identity_independently_rehashed": false
+        },
+        {
+          "path": "diffusion_pytorch_model-00003-of-00007.safetensors",
+          "bytes": 9797041744,
+          "cache_blob_identity": "22af36eb620c381d57a2dd5d5e3a001bf90ba0ca32f2d5013d6ca45225b11d5f",
+          "cache_blob_identity_independently_rehashed": false
+        },
+        {
+          "path": "diffusion_pytorch_model-00004-of-00007.safetensors",
+          "bytes": 9692142864,
+          "cache_blob_identity": "5c2be0421b8df4a8e7dd31cdbb6489567438ae14b812b57518e43c6f4e49a755",
+          "cache_blob_identity_independently_rehashed": false
+        },
+        {
+          "path": "diffusion_pytorch_model-00005-of-00007.safetensors",
+          "bytes": 9692142864,
+          "cache_blob_identity": "0ba7f3ab69f414f23e5566e607b9385a8f67907302cbaaf86507b3a826a20dda",
+          "cache_blob_identity_independently_rehashed": false
+        },
+        {
+          "path": "diffusion_pytorch_model-00006-of-00007.safetensors",
+          "bytes": 9692142864,
+          "cache_blob_identity": "d7287e9233cbf67a75fce8ef8be24232ec93d6336f148972465db00008d69e28",
+          "cache_blob_identity_independently_rehashed": false
+        },
+        {
+          "path": "diffusion_pytorch_model-00007-of-00007.safetensors",
+          "bytes": 7061933536,
+          "cache_blob_identity": "d1bc30f07b162c34b90e4ee4a349f81b6e1a3a342187ea9ea153c9e4dbb07676",
+          "cache_blob_identity_independently_rehashed": false
+        },
+        {
+          "path": "diffusion_pytorch_model.safetensors.index.json",
+          "bytes": 116451,
+          "cache_blob_identity": "b118113ce1fc6a3eb68ddebcb249a5be8da35e60",
+          "cache_blob_identity_independently_rehashed": false
+        },
+        {
+          "path": "models_clip_open-clip-xlm-roberta-large-vit-huge-14.pth",
+          "bytes": 4772359047,
+          "cache_blob_identity": "628c9998b613391f193eb67ff68da9667d75f492911e4eb3decf23460a158c38",
+          "cache_blob_identity_independently_rehashed": false
+        },
+        {
+          "path": "models_t5_umt5-xxl-enc-bf16.pth",
+          "bytes": 11361920418,
+          "cache_blob_identity": "7cace0da2b446bbbbc57d031ab6cf163a3d59b366da94e5afe36745b746fd81d",
+          "cache_blob_identity_independently_rehashed": false
+        }
+      ]
+    }
+  ]
+}

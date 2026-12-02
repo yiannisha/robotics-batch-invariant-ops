@@ -1,0 +1,367 @@
+{
+  "mode": "native",
+  "compile": "eager",
+  "requests": 12,
+  "worker_runtime": {
+    "pid": 637779,
+    "torch": "2.8.0+cu129",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "cache": false,
+    "noise_seed": 1140,
+    "mode": "native",
+    "compile": "eager",
+    "rank_count": 1,
+    "invariant_qualification_passed": false
+  },
+  "all_required_checks_pass": true,
+  "comparisons": [
+    {
+      "left": "singleton/chunk0",
+      "right": "singleton_repeat/chunk0",
+      "required_exact": true,
+      "inputs_exact": true,
+      "noise_exact": true,
+      "outputs": {
+        "action.joint_position": {
+          "exact": true,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "action.gripper_position": {
+          "exact": true,
+          "max_abs": 0.0,
+          "rms": 0.0
+        }
+      },
+      "pass": true
+    },
+    {
+      "left": "batch2/chunk0",
+      "right": "batch2_repeat/chunk0",
+      "required_exact": true,
+      "inputs_exact": true,
+      "noise_exact": true,
+      "outputs": {
+        "action.joint_position": {
+          "exact": true,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "action.gripper_position": {
+          "exact": true,
+          "max_abs": 0.0,
+          "rms": 0.0
+        }
+      },
+      "pass": true
+    },
+    {
+      "left": "batch2_slot1/chunk0",
+      "right": "batch2_slot1_repeat/chunk0",
+      "required_exact": true,
+      "inputs_exact": true,
+      "noise_exact": true,
+      "outputs": {
+        "action.joint_position": {
+          "exact": true,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "action.gripper_position": {
+          "exact": true,
+          "max_abs": 0.0,
+          "rms": 0.0
+        }
+      },
+      "pass": true
+    },
+    {
+      "left": "singleton/chunk0",
+      "right": "batch2/chunk0",
+      "required_exact": false,
+      "inputs_exact": true,
+      "noise_exact": true,
+      "outputs": {
+        "action.joint_position": {
+          "exact": false,
+          "max_abs": 0.03703993558883667,
+          "rms": 0.01125485938869983
+        },
+        "action.gripper_position": {
+          "exact": false,
+          "max_abs": 0.005859375,
+          "rms": 0.0025214735326871203
+        }
+      },
+      "pass": true
+    },
+    {
+      "left": "singleton/chunk0",
+      "right": "batch2_slot1/chunk0",
+      "required_exact": false,
+      "inputs_exact": true,
+      "noise_exact": true,
+      "outputs": {
+        "action.joint_position": {
+          "exact": false,
+          "max_abs": 0.03703993558883667,
+          "rms": 0.01125485938869983
+        },
+        "action.gripper_position": {
+          "exact": false,
+          "max_abs": 0.005859375,
+          "rms": 0.0025214735326871203
+        }
+      },
+      "pass": true
+    },
+    {
+      "left": "singleton/chunk1",
+      "right": "singleton_repeat/chunk1",
+      "required_exact": true,
+      "inputs_exact": true,
+      "noise_exact": true,
+      "outputs": {
+        "action.joint_position": {
+          "exact": true,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "action.gripper_position": {
+          "exact": true,
+          "max_abs": 0.0,
+          "rms": 0.0
+        }
+      },
+      "pass": true
+    },
+    {
+      "left": "batch2/chunk1",
+      "right": "batch2_repeat/chunk1",
+      "required_exact": true,
+      "inputs_exact": true,
+      "noise_exact": true,
+      "outputs": {
+        "action.joint_position": {
+          "exact": true,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "action.gripper_position": {
+          "exact": true,
+          "max_abs": 0.0,
+          "rms": 0.0
+        }
+      },
+      "pass": true
+    },
+    {
+      "left": "batch2_slot1/chunk1",
+      "right": "batch2_slot1_repeat/chunk1",
+      "required_exact": true,
+      "inputs_exact": true,
+      "noise_exact": true,
+      "outputs": {
+        "action.joint_position": {
+          "exact": true,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "action.gripper_position": {
+          "exact": true,
+          "max_abs": 0.0,
+          "rms": 0.0
+        }
+      },
+      "pass": true
+    },
+    {
+      "left": "singleton/chunk1",
+      "right": "batch2/chunk1",
+      "required_exact": false,
+      "inputs_exact": true,
+      "noise_exact": true,
+      "outputs": {
+        "action.joint_position": {
+          "exact": false,
+          "max_abs": 0.021165668964385986,
+          "rms": 0.0063669237047871575
+        },
+        "action.gripper_position": {
+          "exact": false,
+          "max_abs": 0.001953125,
+          "rms": 0.0008914755167727313
+        }
+      },
+      "pass": true
+    },
+    {
+      "left": "singleton/chunk1",
+      "right": "batch2_slot1/chunk1",
+      "required_exact": false,
+      "inputs_exact": true,
+      "noise_exact": true,
+      "outputs": {
+        "action.joint_position": {
+          "exact": false,
+          "max_abs": 0.021165668964385986,
+          "rms": 0.0063669237047871575
+        },
+        "action.gripper_position": {
+          "exact": false,
+          "max_abs": 0.001953125,
+          "rms": 0.0008914755167727313
+        }
+      },
+      "pass": true
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000000.request.npz",
+      "sha256": "2d09811f3f67a0b9b13e72ddb662915b4e4ecd3696cd48ab5f8d8f3046f793b3"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000000.result.npz",
+      "sha256": "d1321ac4b0802a91f657ef004bdb433f78e7802e57fea5bc070064b38dc623d3"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000000.json",
+      "sha256": "379ed8a5f8d13ede6c4dfa531b4ce444175ad9dcf02c7c3004365002038f7e3a"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000001.request.npz",
+      "sha256": "093a09ec35300b475a59c5df00fbcc0fc2fa2a8e95ae54e0e8e4aadc596135c6"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000001.result.npz",
+      "sha256": "b675a8f040290f63c85d07f1b203a8fbc8ce06c66d4ca264398581ccade34ff9"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000001.json",
+      "sha256": "25c1b39653f635b791288e42661265765f2aba1b43f5972189a9ffe5ee945bf0"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000002.request.npz",
+      "sha256": "f77b63e4e85796d6f5ad9a4fc6ef1761f58e9851505d5fe75c1ff45d8d2901c6"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000002.result.npz",
+      "sha256": "42920199a3ec320d273181467a9296698184d3b9fc553c40c1949402777018cb"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000002.json",
+      "sha256": "637a630c0f81bca89133cb5faec5ddbdc6cc50925af3ad53fadaaabe10442857"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000003.request.npz",
+      "sha256": "d2ccbb84daefe254e299c20f35e4190b2070ffcc305f045d53d60d31c8fed2ca"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000003.result.npz",
+      "sha256": "8c20171612fe787fff0aed5d60f399c47d33eb88413dedc16e91236c7ee0dc11"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000003.json",
+      "sha256": "0c9250e0dc2c294d7e8b386a42ebc19c349eedfde3784e8a3d29bb31e2ee2c0e"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000004.request.npz",
+      "sha256": "2d09811f3f67a0b9b13e72ddb662915b4e4ecd3696cd48ab5f8d8f3046f793b3"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000004.result.npz",
+      "sha256": "d1321ac4b0802a91f657ef004bdb433f78e7802e57fea5bc070064b38dc623d3"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000004.json",
+      "sha256": "55fae57c92c87a2094be4b5193e4a441e64e336ae99fccb38c6d825b42486dd4"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000005.request.npz",
+      "sha256": "093a09ec35300b475a59c5df00fbcc0fc2fa2a8e95ae54e0e8e4aadc596135c6"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000005.result.npz",
+      "sha256": "b675a8f040290f63c85d07f1b203a8fbc8ce06c66d4ca264398581ccade34ff9"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000005.json",
+      "sha256": "398c52cb5d0eb351c0818193fe5d5d69979248aec80997a1ce64f9c07a1e6326"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000006.request.npz",
+      "sha256": "f77b63e4e85796d6f5ad9a4fc6ef1761f58e9851505d5fe75c1ff45d8d2901c6"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000006.result.npz",
+      "sha256": "42920199a3ec320d273181467a9296698184d3b9fc553c40c1949402777018cb"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000006.json",
+      "sha256": "21e2e715c407134b52d3ae7f971e8d5c4dd4e7949a24897d712788378bb27b30"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000007.request.npz",
+      "sha256": "d2ccbb84daefe254e299c20f35e4190b2070ffcc305f045d53d60d31c8fed2ca"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000007.result.npz",
+      "sha256": "8c20171612fe787fff0aed5d60f399c47d33eb88413dedc16e91236c7ee0dc11"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000007.json",
+      "sha256": "66dc04dcfeada44888465d2632d35b1f25db3204161dd536a47e885689376cda"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000008.request.npz",
+      "sha256": "b05ee085819a8abd4f73a148d9ae9825dbc9e57b582334e7d2f74b8c38883f42"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000008.result.npz",
+      "sha256": "f0928b2962e7388c937bd016c371b9c61737a45adca0d55aab817be077fbce09"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000008.json",
+      "sha256": "c51fe00d277f4d3276d869d25a05bf9816039f9c76022f23e19cd6a57c648697"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000009.request.npz",
+      "sha256": "62a275859b7579e2c6f514f74067a16ae9a686ab3307336a51b2d9b436e1fba7"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000009.result.npz",
+      "sha256": "9d5f41383fd60d2fbd8bf82b967b16615fc4d40f61ebb32394e76a535947dd2f"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000009.json",
+      "sha256": "2dc981c04da35bf2d6ef611d44f6d714fc89c488a15a27ecd23485265e81ed9e"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000010.request.npz",
+      "sha256": "b05ee085819a8abd4f73a148d9ae9825dbc9e57b582334e7d2f74b8c38883f42"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000010.result.npz",
+      "sha256": "f0928b2962e7388c937bd016c371b9c61737a45adca0d55aab817be077fbce09"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000010.json",
+      "sha256": "9fda761bc7e155865c1519fe022d38ff507e63613dabf7cf826667afbd061554"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000011.request.npz",
+      "sha256": "62a275859b7579e2c6f514f74067a16ae9a686ab3307336a51b2d9b436e1fba7"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000011.result.npz",
+      "sha256": "9d5f41383fd60d2fbd8bf82b967b16615fc4d40f61ebb32394e76a535947dd2f"
+    },
+    {
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/numerical/native_single_cfg001/queue/000011.json",
+      "sha256": "68d530aee9f14ad51281539f8ff3871378043cd9789590e7cc7de05bf75471c8"
+    }
+  ],
+  "success_evaluation": false,
+  "full_horizon_qualification": false
+}

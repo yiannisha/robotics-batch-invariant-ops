@@ -1,0 +1,21 @@
+{
+  "retained_environment_freezes": [
+    {
+      "name": "inference_environment.txt",
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/logs/inference_environment.txt",
+      "sha256": "6e31cc2d6681b5470515a3f881c1b98ae114e5727cec007d731c3fc8d81898b0",
+      "bytes": 5237
+    },
+    {
+      "name": "simulation_environment.txt",
+      "path": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/logs/simulation_environment.txt",
+      "sha256": "154f18928b8f994e0272605643f800c2d4bb7d484f8d0f15b9af8b6da922635c",
+      "bytes": 4527
+    }
+  ],
+  "source_repository_commit": "ab790c198fbce33503358efbbd4187ce9a89adf3",
+  "simulation_repository_commit": "3a6b0e8177f696947f49c082728f10ef5133ede1",
+  "checkpoint_revision": "96ad344138c66e82536422432ad742f015784942",
+  "sim_asset_revision": "5b815672a9a2e3ae596ae845188ae4be5c5d2f34",
+  "tokenizer_revision": "66cb9e7e85526fe440a945569e42c72fb6cbc0ad"
+}
