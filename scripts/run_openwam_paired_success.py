@@ -92,6 +92,33 @@ def compare(episodes):
     return dict(same_condition_full_episode_repeats_exact=True,invariant_actions_and_trajectories_exact=True,
                 native_first_action_divergence=first)
 
+def retained_prefix(directories, tasks, starts, seed_start, batch_size):
+    """Validate completed prefixes in immutable earlier segments."""
+    records = {task: {} for task in tasks}
+    for directory in directories:
+        protocol = json.loads((directory / 'protocol.json').read_text())
+        require(protocol['starts_per_task'] == starts and protocol['seed_start'] == seed_start
+                and protocol['batch_size'] == batch_size and protocol['tasks'] == tasks,
+                f'Incompatible continuation protocol: {directory}')
+        for path in directory.glob('blocks/*/start-*/block_summary.json'):
+            row = json.loads(path.read_text())
+            task, initial = row['task'], row['initialization']
+            require(task in records and 0 <= initial < starts and initial not in records[task],
+                    f'Invalid or duplicate start: {path}')
+            require(path.parent.parent.name == task and path.parent.name == f'start-{initial:03d}',
+                    f'Start path mismatch: {path}')
+            require(row['same_condition_full_episode_repeats_exact']
+                    and row['invariant_actions_and_trajectories_exact']
+                    and len(list(path.parent.glob('*.json.gz'))) == 8,
+                    f'Incomplete retained start: {path}')
+            records[task][initial] = (row, path)
+    for task, rows in records.items():
+        require(sorted(rows) == list(range(len(rows))), f'Noncontiguous prefix: {task}')
+        seeds = [rows[i][0]['seed'] for i in range(len(rows))]
+        require(all(0 < b-a <= 100 for a, b in zip([seed_start-1, *seeds], seeds)),
+                f'Seed sequence differs for {task}')
+    return records
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for name in ('source','checkpoint','robotwin-source','robotwin-python','qualification-union','output'):
@@ -102,6 +129,9 @@ def main():
     p.add_argument('--seed-start',type=int,default=400000)
     p.add_argument('--batch-size',type=int,default=2)
     p.add_argument('--minimum-free-tb',type=float,default=1.5)
+    p.add_argument('--continue-from', type=Path, action='append', default=[])
+    p.add_argument('--max-new-starts', type=int)
+    p.add_argument('--frozen-plan-bank-proof', type=Path)
     a=p.parse_args()
     require(a.starts>0 and a.batch_size>1,'Invalid cohort/batch')
     require(not a.output.exists(),'New output directory required; retain partial attempts')
@@ -111,6 +141,18 @@ def main():
     adapter.native_deps=Path(sys.prefix)/'lib/python3.12/site-packages';adapter.python_deps=adapter.native_deps
     q=json.loads(a.qualification_union.read_text());tasks=q['prescribed_tasks'] if a.tasks==['all'] else a.tasks
     require(set(tasks)<=set(q['qualified_tasks']),'Task lacks canonical reset coverage')
+    carried = retained_prefix(a.continue_from, tasks, a.starts, a.seed_start, a.batch_size)
+    retained_count = sum(len(rows) for rows in carried.values())
+    plan_task = None
+    if a.frozen_plan_bank_proof:
+        proof = json.loads(a.frozen_plan_bank_proof.read_text())
+        require(proof['status']=='complete_fixed_eef_action_replays_exact' and proof['repeats']==3
+                and proof['frozen_plan_bank'] and proof['canonical_physics_controller_task_cpu_cuda_rng_and_images_exact']
+                and proof['frozen_plan_repeat_lookups']==4*proof['controls_per_repeat'],
+                'Frozen-controller qualification proof is incomplete')
+        plan_task = proof['task']
+        require(plan_task in tasks, 'Frozen controller proof names another task')
+        from scripts.openwam_eef_plan_bank import instrument_worker
     workers={};source_hashes={}
     for task in tasks:
         original,_=qualified_worker(q['qualified_tasks'][task]);folder=a.output/'frozen_workers'/task;folder.mkdir(parents=True)
@@ -138,6 +180,13 @@ def main():
             "                        planner.motion_gen_batch.reset(reset_seed=True)\n"
             "                    env.take_action(action,action_type='ee')")
         worker.write_text(source);workers[task]=worker
+        if task == plan_task:
+            instrument_worker(worker)
+            require(sha(worker)==proof['worker_sha256'], 'Qualified controller worker differs from campaign worker')
+            qualified_bank = a.frozen_plan_bank_proof.parent/'source/openwam_eef_plan_bank.py'
+            require(sha(folder/'openwam_eef_plan_bank.py')
+                    ==proof.get('plan_bank_source_sha256',sha(qualified_bank)),
+                    'Qualified plan bank source differs from campaign source')
         for path in folder.glob('*.py'):source_hashes[str(path)]=sha(path)
     for path in (Path(__file__),Path(sys.modules[OpenWAMAlphaRobotwinAdapter.__module__].__file__)):
         source_hashes[str(path.resolve())]=sha(path)
@@ -150,6 +199,12 @@ def main():
         controller_contract='curobo_Torch_LBFGS_seed_and_graph_buffer_reset_per_EEF_command_TF32_off_deterministic_algorithms',
         cublas_workspace_config=os.environ.get('CUBLAS_WORKSPACE_CONFIG'),
         official_source_path=str(a.source),robotwin_source_path=str(a.robotwin_source),
+        retained_prefix_blocks={str(path.resolve()):sha(path) for rows in carried.values()
+                                for _,path in rows.values()},
+        prior_protocols={str((directory/'protocol.json').resolve()):sha(directory/'protocol.json')
+                         for directory in a.continue_from},
+        frozen_plan_bank_task=plan_task,
+        frozen_plan_bank_qualification_sha256=sha(a.frozen_plan_bank_proof) if plan_task else None,
         policy_outcome_start_filtering=False,source_sha256=source_hashes,qualification_union_sha256=sha(a.qualification_union),
         checkpoint_sha256={str(x):sha(x) for x in a.checkpoint.rglob('*') if x.is_file() and '.cache' not in x.parts},
         inference_gpu=os.environ.get('CUDA_VISIBLE_DEVICES'),sim_gpu=a.sim_gpu)
@@ -164,23 +219,34 @@ def main():
         stored=retain(a.output,'frames',raw);path.unlink()
         return {k:v for k,v in frame.items() if k!='path'}|{'raw_frame':stored},raw['observation']
     for task in tasks:
-        previous=a.seed_start-1
-        for initial in range(a.starts):
+        rows = carried[task]
+        previous = rows[len(rows)-1][0]['seed'] if rows else a.seed_start-1
+        for initial in range(len(rows),a.starts):
             require(shutil.disk_usage(a.output).free>=a.minimum_free_tb*1e12,'Evidence reserve reached')
             for path,expected in source_hashes.items():require(sha(Path(path))==expected,'Execution source changed')
             folder=a.output/'blocks'/task/f'start-{initial:03d}'
+            previous_selections = [d/'blocks'/task/folder.name/'selection.json' for d in a.continue_from]
+            prior_selection = next((p for p in reversed(previous_selections) if p.is_file()), None)
             old_gpu=os.environ['CUDA_VISIBLE_DEVICES'];os.environ['CUDA_VISIBLE_DEVICES']=a.sim_gpu
             try:sim=Worker(a.robotwin_python,workers[task],a.robotwin_source,folder/'worker')
             finally:os.environ['CUDA_VISIBLE_DEVICES']=old_gpu
             try:
                 selection=None
-                for seed in range(previous+1,previous+101):
+                retained_selection = json.loads(prior_selection.read_text()) if prior_selection else None
+                candidates = [retained_selection['request']['seed']] if retained_selection else range(previous+1,previous+101)
+                for seed in candidates:
                     request=dict(op='expert',task=task,seed=seed,test_num=100,instruction_type='unseen')
+                    if retained_selection:
+                        require(previous<seed<=previous+100 and request==retained_selection['request'],
+                                'Retained partial start uses a different seed or protocol')
                     response=sim.rpc(request,allow_unstable=True)
                     with (folder/'expert_seeds.jsonl').open('a') as f:f.write(json.dumps(dict(request=request,response=response))+'\n')
                     if response['ok'] and response['result']['eligible']:selection=response['result'];break
                 require(selection is not None,'No expert-eligible seed in prescribed window');previous=seed
                 canonical,initial_obs=read_frame(selection['canonical']);selection['canonical']=canonical
+                if retained_selection:
+                    require(selection==retained_selection['selection'],
+                            'Restored partial start differs from its retained initial state/instruction')
                 write_json(folder/'selection.json',dict(request=request,selection=selection))
                 reset=dict(request,op='reset',episode_info=selection['episode_info'],instruction=selection['instruction'])
                 # Fixed real reset image/state, with separate indexed noise, is
@@ -188,6 +254,8 @@ def main():
                 companion=adapter.prepare(model,initial_obs,selection['instruction'],918273)
                 companion_path=retain_request(a.output,companion);episodes={}
                 for condition in (*CONDITIONS,*(x+'_repeat' for x in CONDITIONS)):
+                    if task==plan_task and condition==CONDITIONS[0]+'_repeat':
+                        bank_at_freeze=sim.rpc(dict(op='freeze_openwam_plans'))['result']
                     frame,obs=read_frame(sim.rpc(reset)['result']);require(frame==canonical,'Canonical reset differs')
                     trajectory,calls,steps=[frame],[],[]
                     invariant,batched=condition.startswith('invariant'),'batched' in condition
@@ -227,15 +295,30 @@ def main():
                     episodes[condition]=episode
                     print(f'EPISODE {task}/{initial}/{condition}: controls={len(steps)} success={episode["success"]}',flush=True)
                 checks=compare(episodes)
+                if task==plan_task:
+                    bank_final=sim.rpc(dict(op='openwam_plan_status'))['result']
+                    repeat_lookups=2*sum(len(episodes[name+'_repeat']['steps']) for name in CONDITIONS)
+                    require(bank_final['frozen'] and bank_final['misses']==bank_at_freeze['misses']
+                            and bank_final['hits']-bank_at_freeze['hits']==repeat_lookups,
+                            'Frozen plan bank did not supply all repeat controls')
+                    checks.update(frozen_plan_bank=dict(before_repeats=bank_at_freeze,after_repeats=bank_final,
+                        manifest_sha256=sha(folder/'worker/eef_plans/manifest.json'),repeat_lookups=repeat_lookups))
                 summary=dict(task=task,initialization=initial,seed=seed,**checks,
                     success={name:e['success'] for name,e in episodes.items()},independent_audit_pending=True)
                 write_json(folder/'block_summary.json',summary);completed.append(summary)
                 write_json(a.output/'progress.json',dict(completed_starts=len(completed),prescribed_starts=len(tasks)*a.starts,
+                    retained_prior_starts=retained_count,
+                    total_completed_starts=retained_count+len(completed),
                     success_counts={c:sum(x['success'][c] for x in completed) for c in CONDITIONS},
                     native_success_flips=sum(x['success']['native_singleton']!=x['success']['native_batched'] for x in completed),
                     invariant_success_flips=sum(x['success']['invariant_singleton']!=x['success']['invariant_batched'] for x in completed)))
                 print(f'BLOCK {task}/{initial}: {checks}',flush=True)
             finally:sim.close()
-    write_json(a.output/'terminal.json',dict(status='paired_rollouts_complete_independent_audit_pending',completed_starts=len(completed)))
+            if a.max_new_starts is not None and len(completed) >= a.max_new_starts:
+                write_json(a.output/'terminal.json',dict(status='requested_new_start_limit_reached',
+                           completed_starts=len(completed),retained_prior_starts=retained_count))
+                return
+    write_json(a.output/'terminal.json',dict(status='paired_rollouts_complete_independent_audit_pending',
+               completed_starts=len(completed),retained_prior_starts=retained_count))
 
 if __name__=='__main__':main()
