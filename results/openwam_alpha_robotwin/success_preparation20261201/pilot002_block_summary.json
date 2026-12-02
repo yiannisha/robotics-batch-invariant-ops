@@ -1,0 +1,19 @@
+{
+  "task": "adjust_bottle",
+  "initialization": 0,
+  "seed": 400000,
+  "same_condition_full_episode_repeats_exact": true,
+  "invariant_actions_and_trajectories_exact": true,
+  "native_first_action_divergence": 0,
+  "success": {
+    "native_singleton": true,
+    "native_batched": true,
+    "invariant_singleton": true,
+    "invariant_batched": true,
+    "native_singleton_repeat": true,
+    "native_batched_repeat": true,
+    "invariant_singleton_repeat": true,
+    "invariant_batched_repeat": true
+  },
+  "independent_audit_pending": true
+}

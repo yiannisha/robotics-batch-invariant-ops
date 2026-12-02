@@ -1,0 +1,41 @@
+{
+  "utc": "2026-12-01T21:11:01.960528+00:00",
+  "status": "rejected_simulator_same_condition_repeat_failure",
+  "reason": "Identical initial states and first EEF chunks produce different physical states after first controller command",
+  "conditions": [
+    {
+      "condition": "native_singleton",
+      "success": true,
+      "repeat_success": true,
+      "initial_state_exact": true,
+      "first_chunk_exact": true,
+      "first_physical_divergence": 1
+    },
+    {
+      "condition": "native_batched",
+      "success": true,
+      "repeat_success": true,
+      "initial_state_exact": true,
+      "first_chunk_exact": true,
+      "first_physical_divergence": 1
+    },
+    {
+      "condition": "invariant_singleton",
+      "success": true,
+      "repeat_success": true,
+      "initial_state_exact": true,
+      "first_chunk_exact": true,
+      "first_physical_divergence": 1
+    },
+    {
+      "condition": "invariant_batched",
+      "success": true,
+      "repeat_success": true,
+      "initial_state_exact": true,
+      "first_chunk_exact": true,
+      "first_physical_divergence": 1
+    }
+  ],
+  "accepted_success_rate_evidence": false,
+  "evidence_deleted": false
+}

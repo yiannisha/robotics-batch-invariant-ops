@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "model": "OpenWAM-Alpha-Sim-RoboTwin-Full",
+  "checkpoint_revision": "04b96af53eeeb111c64631f822efcbb82f4b186e",
+  "source_commit": "c51935fb24c0d4a206ebb41f02841372c6cf2f7e",
+  "tasks": [
+    "adjust_bottle"
+  ],
+  "starts_per_task": 1,
+  "seed_start": 400000,
+  "batch_size": 2,
+  "target_position": "policy_call modulo batch_size",
+  "conditions": [
+    "native_singleton",
+    "native_batched",
+    "invariant_singleton",
+    "invariant_batched"
+  ],
+  "same_condition_repeats": true,
+  "compile_enabled": false,
+  "dit_cache_enabled": false,
+  "denoise_steps": 10,
+  "action_horizon": 32,
+  "simulator_config": "demo_clean",
+  "controller_contract": "curobo_Torch_LBFGS_seed_and_graph_buffer_reset_per_EEF_command_TF32_off_deterministic_algorithms",
+  "cublas_workspace_config": ":4096:8",
+  "official_source_path": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/sources/OpenWAM",
+  "robotwin_source_path": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/robotwin",
+  "policy_outcome_start_filtering": false,
+  "source_sha256": {
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/pilot002/frozen_workers/adjust_bottle/qualify_robotwin_benchmark_replay.py": "df6412ff62752b88a2b4e6b14f5fa2b86dc549027d1353172515c714a5521cc4",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/pilot002/frozen_workers/adjust_bottle/robotwin_exact_worker.py": "3d9c665d70abd7a024bee6caf5efb205c4eb274f94e8193e4e84a27bbcff220f",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/pilot002/frozen_workers/adjust_bottle/robotwin_task_state.py": "2b75129a6cd9ae73bdf168dec4565119dd425214316381ecd9724a2761ec3485",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/pilot002/frozen_workers/adjust_bottle/probe_robotwin_exact_initialization.py": "b34c214f69eb26282de3d5ae9086196b4e832c4a1e5f50b9d28aa5ad14586412",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/pilot002/frozen_workers/adjust_bottle/qualify_simpler_fixed_action_replay.py": "3a9268b363dc48c31e903e57c4bb6f4f40c6a32a7c2a3932aa89ccb80e8c3bc4",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/pilot002/frozen_workers/adjust_bottle/audit_robotwin_benchmark_replay.py": "6db49e8104b3a98047279b2ea6e2533167961840f99792692d0962ad52e07e7c",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/pilot002/frozen_workers/adjust_bottle/lingbot_rigid_qualification.py": "747cfd79d0a0ad720034d80a9a9b133637445c4df332111882541ac1c8350a96",
+    "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/scripts/run_openwam_paired_success.py": "9b5045bb8eba7bd0e9f924593b1ad0b402ee08c1b6152681edeb35fd6112e003",
+    "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/scripts/model_invariance/adapters/openwam_alpha_robotwin.py": "94bd9695e9defdeac37217d8cedce6cc0c7485f5cfdaa7544464ba5c5d38bff4",
+    "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/batch_invariant_ops/__init__.py": "457c6f3f7eb2733f1144a0aec8886649a8442b5703d39571a7815cd095ddb001",
+    "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/batch_invariant_ops/moe.py": "065865169d1ea65257ccfeebd40b6c63db40fee254ff11d299c87130796cbb77",
+    "/home/hadjiyiannis_3_gmail_com/batch-invariance-research/robotics-batch-invariant-ops/batch_invariant_ops/batch_invariant_ops.py": "28a2f0333b97b323f772ecb5509be24cbf7a3906a9b6d6518e9830e910b323de"
+  },
+  "qualification_union_sha256": "646c7ab388a6aad37e14b02d78a783a71900c349da99a9221de250bc8bf7b3f0",
+  "checkpoint_sha256": {
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/checkpoint/README.md": "ff3346c9e2f4a3c0d13a565dd364a00653aa0f97ca221ebaba0cd5339904da6c",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/checkpoint/config.yaml": "d69c342a2d7e67dbb44058b20bfd0b0e986e8885b9462f7c7e85f8658fb822b0",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/checkpoint/normalization_stats.npy": "3eb52f759ebd004feda2772925d587054f9c2f05e1b979c3ff8c94fdd40e5db5",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/checkpoint/checkpoint_step_118655.safetensors": "d07ff6f8cfb627ebf47313e65af38773fabcb3861d52fdc7c3bc5e7bee33f6fe",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/checkpoint/.gitattributes": "6c9b746263df936b5ec492d926ff8660b8dfa24b56c2a337ce16d22e42f81c22",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/checkpoint/tokenizer/google/umt5-xxl/tokenizer_config.json": "ed9a3a8b0faa71a70a32847e0435fe036e6e112d4df4edb7bb48a921e344dc05",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/checkpoint/tokenizer/google/umt5-xxl/special_tokens_map.json": "7b8a9f5040adb67b5805abdfd42c1f8d0f3d0e711f10726580eb3789cd0ad61d",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/checkpoint/tokenizer/google/umt5-xxl/tokenizer.json": "6e197b4d3dbd71da14b4eb255f4fa91c9c1f2068b20a2de2472967ca3d22602b",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/checkpoint/tokenizer/google/umt5-xxl/spiece.model": "e3909a67b780650b35cf529ac782ad2b6b26e6d1f849d3fbb6a872905f452458"
+  },
+  "inference_gpu": "GPU-17594d78-b021-bba8-5fcd-7e09d2bdf8f9",
+  "sim_gpu": "GPU-167c1d85-563b-a684-fcac-779c17913fb2"
+}

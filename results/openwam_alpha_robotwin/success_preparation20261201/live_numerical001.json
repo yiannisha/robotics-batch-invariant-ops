@@ -1,0 +1,79 @@
+{
+  "status": "current_runtime_live_input_numerical_qualification_passed",
+  "request_sha256": "770f8e26336f932e52d60831fbc8c4bf060f025144e09a5c3aeea3ad1cdd87c2",
+  "official_equivalence_sha256": "0131eb5194536037ff9ce75e4d5b0747c7356db0a114b03692105ece231bc77a",
+  "checks": [
+    {
+      "invariant": false,
+      "arrangement": "singleton_repeat",
+      "exact": {
+        "actions": true,
+        "video_latent": true
+      },
+      "max_abs": {
+        "actions": 0.0,
+        "video_latent": 0.0
+      }
+    },
+    {
+      "invariant": false,
+      "arrangement": "batch2_slot0",
+      "exact": {
+        "actions": false,
+        "video_latent": false
+      },
+      "max_abs": {
+        "actions": 0.0078125,
+        "video_latent": 0.07421875
+      }
+    },
+    {
+      "invariant": false,
+      "arrangement": "batch2_slot1",
+      "exact": {
+        "actions": false,
+        "video_latent": false
+      },
+      "max_abs": {
+        "actions": 0.0078125,
+        "video_latent": 0.07421875
+      }
+    },
+    {
+      "invariant": true,
+      "arrangement": "singleton_repeat",
+      "exact": {
+        "actions": true,
+        "video_latent": true
+      },
+      "max_abs": {
+        "actions": 0.0,
+        "video_latent": 0.0
+      }
+    },
+    {
+      "invariant": true,
+      "arrangement": "batch2_slot0",
+      "exact": {
+        "actions": true,
+        "video_latent": true
+      },
+      "max_abs": {
+        "actions": 0.0,
+        "video_latent": 0.0
+      }
+    },
+    {
+      "invariant": true,
+      "arrangement": "batch2_slot1",
+      "exact": {
+        "actions": true,
+        "video_latent": true
+      },
+      "max_abs": {
+        "actions": 0.0,
+        "video_latent": 0.0
+      }
+    }
+  ]
+}

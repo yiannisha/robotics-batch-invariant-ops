@@ -1,0 +1,213 @@
+{
+  "status": "audited_paired_success_statistics",
+  "full_cohort_complete": true,
+  "audit_sha256": "b6aba91639678526476c2d59b0fa3d2c088ac5239e97fc73c0b091d5b36fc540",
+  "protocol_sha256": "99b1ac5786552ab2f403e7709629282281ec8f26da0264ffbae018c54db46aa4",
+  "contrasts": [
+    {
+      "left": "native_singleton",
+      "right": "native_batched",
+      "starts": 1,
+      "left_successes": 1,
+      "right_successes": 1,
+      "left_rate": 1.0,
+      "right_rate": 1.0,
+      "right_minus_left": 0.0,
+      "paired_task_stratified_bootstrap_95_interval": [
+        0.0,
+        0.0
+      ],
+      "left_only": 0,
+      "right_only": 0,
+      "success_flips": 0,
+      "flip_rate": 0.0,
+      "flip_rate_clopper_pearson_95_interval": [
+        0.0,
+        0.975
+      ],
+      "exact_mcnemar_pvalue": 1.0,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261201
+    },
+    {
+      "left": "invariant_singleton",
+      "right": "invariant_batched",
+      "starts": 1,
+      "left_successes": 1,
+      "right_successes": 1,
+      "left_rate": 1.0,
+      "right_rate": 1.0,
+      "right_minus_left": 0.0,
+      "paired_task_stratified_bootstrap_95_interval": [
+        0.0,
+        0.0
+      ],
+      "left_only": 0,
+      "right_only": 0,
+      "success_flips": 0,
+      "flip_rate": 0.0,
+      "flip_rate_clopper_pearson_95_interval": [
+        0.0,
+        0.975
+      ],
+      "exact_mcnemar_pvalue": 1.0,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261201
+    },
+    {
+      "left": "native_singleton",
+      "right": "invariant_singleton",
+      "starts": 1,
+      "left_successes": 1,
+      "right_successes": 1,
+      "left_rate": 1.0,
+      "right_rate": 1.0,
+      "right_minus_left": 0.0,
+      "paired_task_stratified_bootstrap_95_interval": [
+        0.0,
+        0.0
+      ],
+      "left_only": 0,
+      "right_only": 0,
+      "success_flips": 0,
+      "flip_rate": 0.0,
+      "flip_rate_clopper_pearson_95_interval": [
+        0.0,
+        0.975
+      ],
+      "exact_mcnemar_pvalue": 1.0,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261201
+    },
+    {
+      "left": "native_batched",
+      "right": "invariant_batched",
+      "starts": 1,
+      "left_successes": 1,
+      "right_successes": 1,
+      "left_rate": 1.0,
+      "right_rate": 1.0,
+      "right_minus_left": 0.0,
+      "paired_task_stratified_bootstrap_95_interval": [
+        0.0,
+        0.0
+      ],
+      "left_only": 0,
+      "right_only": 0,
+      "success_flips": 0,
+      "flip_rate": 0.0,
+      "flip_rate_clopper_pearson_95_interval": [
+        0.0,
+        0.975
+      ],
+      "exact_mcnemar_pvalue": 1.0,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261201
+    }
+  ],
+  "per_task": {
+    "adjust_bottle": [
+      {
+        "left": "native_singleton",
+        "right": "native_batched",
+        "starts": 1,
+        "left_successes": 1,
+        "right_successes": 1,
+        "left_rate": 1.0,
+        "right_rate": 1.0,
+        "right_minus_left": 0.0,
+        "paired_task_stratified_bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "left_only": 0,
+        "right_only": 0,
+        "success_flips": 0,
+        "flip_rate": 0.0,
+        "flip_rate_clopper_pearson_95_interval": [
+          0.0,
+          0.975
+        ],
+        "exact_mcnemar_pvalue": 1.0,
+        "bootstrap_replicates": 10000,
+        "bootstrap_seed": 20261201
+      },
+      {
+        "left": "invariant_singleton",
+        "right": "invariant_batched",
+        "starts": 1,
+        "left_successes": 1,
+        "right_successes": 1,
+        "left_rate": 1.0,
+        "right_rate": 1.0,
+        "right_minus_left": 0.0,
+        "paired_task_stratified_bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "left_only": 0,
+        "right_only": 0,
+        "success_flips": 0,
+        "flip_rate": 0.0,
+        "flip_rate_clopper_pearson_95_interval": [
+          0.0,
+          0.975
+        ],
+        "exact_mcnemar_pvalue": 1.0,
+        "bootstrap_replicates": 10000,
+        "bootstrap_seed": 20261201
+      },
+      {
+        "left": "native_singleton",
+        "right": "invariant_singleton",
+        "starts": 1,
+        "left_successes": 1,
+        "right_successes": 1,
+        "left_rate": 1.0,
+        "right_rate": 1.0,
+        "right_minus_left": 0.0,
+        "paired_task_stratified_bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "left_only": 0,
+        "right_only": 0,
+        "success_flips": 0,
+        "flip_rate": 0.0,
+        "flip_rate_clopper_pearson_95_interval": [
+          0.0,
+          0.975
+        ],
+        "exact_mcnemar_pvalue": 1.0,
+        "bootstrap_replicates": 10000,
+        "bootstrap_seed": 20261201
+      },
+      {
+        "left": "native_batched",
+        "right": "invariant_batched",
+        "starts": 1,
+        "left_successes": 1,
+        "right_successes": 1,
+        "left_rate": 1.0,
+        "right_rate": 1.0,
+        "right_minus_left": 0.0,
+        "paired_task_stratified_bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "left_only": 0,
+        "right_only": 0,
+        "success_flips": 0,
+        "flip_rate": 0.0,
+        "flip_rate_clopper_pearson_95_interval": [
+          0.0,
+          0.975
+        ],
+        "exact_mcnemar_pvalue": 1.0,
+        "bootstrap_replicates": 10000,
+        "bootstrap_seed": 20261201
+      }
+    ]
+  },
+  "interpretation": "Batching contrasts are primary; native-versus-invariant contrasts also include singleton fidelity changes. Bootstrap intervals may degenerate in small or zero-discordance cohorts; report flip-rate exact intervals and counts."
+}

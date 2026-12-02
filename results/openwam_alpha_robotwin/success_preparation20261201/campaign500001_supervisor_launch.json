@@ -1,0 +1,31 @@
+{
+  "pid": 924228,
+  "start_ticks": "93723994",
+  "utc": "2026-12-01T21:36:56.207164+00:00",
+  "command": [
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/venv/bin/python",
+    "-u",
+    "-m",
+    "scripts.launch_openwam_success_campaign",
+    "--root",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201",
+    "--robotwin-source",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/sources/robotwin",
+    "--robotwin-python",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/envs/robotwin/bin/python",
+    "--qualification-union",
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/qualification/rigid_qualified_union033.json",
+    "--output",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001",
+    "--inference-gpu",
+    "GPU-17594d78-b021-bba8-5fcd-7e09d2bdf8f9",
+    "--sim-gpu",
+    "GPU-167c1d85-563b-a684-fcac-779c17913fb2",
+    "--worker-gpus",
+    "GPU-17594d78-b021-bba8-5fcd-7e09d2bdf8f9",
+    "GPU-167c1d85-563b-a684-fcac-779c17913fb2",
+    "GPU-5fb9d7f1-65cd-ed25-9ba6-d086c3e5ca5b",
+    "--starts-per-task",
+    "10"
+  ]
+}
