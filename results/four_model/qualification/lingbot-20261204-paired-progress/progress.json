@@ -1,0 +1,479 @@
+{
+  "status": "partial_producer_checkpoint",
+  "observation_utc": "2026-12-04T17:10:06+00:00",
+  "model": "LingBot-VLA2",
+  "raw_evidence_root": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001",
+  "prescribed_starts": 2500,
+  "prescribed_tasks": 50,
+  "episodes_per_start": 8,
+  "dynamic_batch_sizes": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "independently_audited_starts": 450,
+  "independent_prefix_audit": {
+    "path": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+    "sha256": "68097c2e459aecedeb37b999be6266c5277cdbe5247460ded0000dd6cf57f2ab"
+  },
+  "totals": {
+    "starts": 1101,
+    "invariant_exact": 1101,
+    "native_first_executed_action_divergence_recorded": 1101,
+    "paired_success": {
+      "native": {
+        "singleton_successes": 987,
+        "batched_successes": 991,
+        "singleton_only_successes": 19,
+        "batched_only_successes": 23
+      },
+      "invariant": {
+        "singleton_successes": 994,
+        "batched_successes": 994,
+        "singleton_only_successes": 0,
+        "batched_only_successes": 0
+      }
+    }
+  },
+  "tasks": {
+    "adjust_bottle": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 50,
+          "batched_successes": 50,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        },
+        "invariant": {
+          "singleton_successes": 50,
+          "batched_successes": 50,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "beat_block_hammer": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 49,
+          "batched_successes": 47,
+          "singleton_only_successes": 3,
+          "batched_only_successes": 1
+        },
+        "invariant": {
+          "singleton_successes": 48,
+          "batched_successes": 48,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "blocks_ranking_rgb": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 48,
+          "batched_successes": 46,
+          "singleton_only_successes": 2,
+          "batched_only_successes": 0
+        },
+        "invariant": {
+          "singleton_successes": 49,
+          "batched_successes": 49,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "blocks_ranking_size": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 39,
+          "batched_successes": 39,
+          "singleton_only_successes": 2,
+          "batched_only_successes": 2
+        },
+        "invariant": {
+          "singleton_successes": 39,
+          "batched_successes": 39,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "click_alarmclock": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 38,
+          "batched_successes": 39,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 1
+        },
+        "invariant": {
+          "singleton_successes": 38,
+          "batched_successes": 38,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "click_bell": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 38,
+          "batched_successes": 38,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        },
+        "invariant": {
+          "singleton_successes": 38,
+          "batched_successes": 38,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "dump_bin_bigbin": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 43,
+          "batched_successes": 44,
+          "singleton_only_successes": 2,
+          "batched_only_successes": 3
+        },
+        "invariant": {
+          "singleton_successes": 48,
+          "batched_successes": 48,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "grab_roller": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 50,
+          "batched_successes": 50,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        },
+        "invariant": {
+          "singleton_successes": 50,
+          "batched_successes": 50,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "handover_block": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 45,
+          "batched_successes": 45,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        },
+        "invariant": {
+          "singleton_successes": 45,
+          "batched_successes": 45,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "handover_mic": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 50,
+          "batched_successes": 50,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        },
+        "invariant": {
+          "singleton_successes": 50,
+          "batched_successes": 50,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "hanging_mug": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 17,
+          "batched_successes": 17,
+          "singleton_only_successes": 4,
+          "batched_only_successes": 4
+        },
+        "invariant": {
+          "singleton_successes": 19,
+          "batched_successes": 19,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "lift_pot": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 50,
+          "batched_successes": 50,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        },
+        "invariant": {
+          "singleton_successes": 50,
+          "batched_successes": 50,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "move_can_pot": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 49,
+          "batched_successes": 49,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        },
+        "invariant": {
+          "singleton_successes": 49,
+          "batched_successes": 49,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "move_pillbottle_pad": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 49,
+          "batched_successes": 50,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 1
+        },
+        "invariant": {
+          "singleton_successes": 49,
+          "batched_successes": 49,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "move_playingcard_away": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 50,
+          "batched_successes": 50,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        },
+        "invariant": {
+          "singleton_successes": 50,
+          "batched_successes": 50,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "open_microwave": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 50,
+          "batched_successes": 50,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        },
+        "invariant": {
+          "singleton_successes": 50,
+          "batched_successes": 50,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "place_cans_plasticbox": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 48,
+          "batched_successes": 49,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 1
+        },
+        "invariant": {
+          "singleton_successes": 49,
+          "batched_successes": 49,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "place_container_plate": {
+      "starts": 1,
+      "invariant_exact": 1,
+      "native_first_executed_action_divergence_recorded": 1,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 1,
+          "batched_successes": 1,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        },
+        "invariant": {
+          "singleton_successes": 1,
+          "batched_successes": 1,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "place_shoe": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 43,
+          "batched_successes": 43,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        },
+        "invariant": {
+          "singleton_successes": 43,
+          "batched_successes": 43,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "put_object_cabinet": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 43,
+          "batched_successes": 43,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        },
+        "invariant": {
+          "singleton_successes": 42,
+          "batched_successes": 42,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "scan_object": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 49,
+          "batched_successes": 49,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        },
+        "invariant": {
+          "singleton_successes": 48,
+          "batched_successes": 48,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "stack_blocks_three": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 50,
+          "batched_successes": 48,
+          "singleton_only_successes": 2,
+          "batched_only_successes": 0
+        },
+        "invariant": {
+          "singleton_successes": 49,
+          "batched_successes": 49,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    },
+    "stack_bowls_three": {
+      "starts": 50,
+      "invariant_exact": 50,
+      "native_first_executed_action_divergence_recorded": 50,
+      "paired_success": {
+        "native": {
+          "singleton_successes": 38,
+          "batched_successes": 44,
+          "singleton_only_successes": 4,
+          "batched_only_successes": 10
+        },
+        "invariant": {
+          "singleton_successes": 40,
+          "batched_successes": 40,
+          "singleton_only_successes": 0,
+          "batched_only_successes": 0
+        }
+      }
+    }
+  },
+  "producer_evidence_archive_sha256": "e16a5ae4af48cbf9f3fceb1180c88d8dfd211905d6ce7a6239ebce00a8a93457"
+}

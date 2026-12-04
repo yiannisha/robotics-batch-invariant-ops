@@ -138,3 +138,16 @@ trajectory exactly. Two further cold resets reproduced every state and camera
 observation using the 1,400 frozen plans. The independent audit verified
 2,103 frame references and the 2,800 repeated lookups. The resumed cabinet
 policy episodes still have to pass the four-condition repeat contract.
+
+## December 4 campaign checkpoint
+
+The [partial progress report](../../results/openwam_alpha_robotwin/success_campaign20261204/progress.json)
+records the original independently audited segment and the continuation's
+producer-checked blocks. Its evidence archive preserves the block summaries
+and stopped-worker logs. The two excluded continuation starts are
+`open_microwave/3` (invariant batched repeat differed) and
+`place_mouse_pad/8` (invariant singleton repeat trajectory differed).
+The campaign still requires independent audit of the continuation.
+
+The [initial head-camera capture](../../results/openwam_alpha_robotwin/success_preparation20261201/initial_head_camera.png)
+comes from the fixed-action EEF replay qualification.
