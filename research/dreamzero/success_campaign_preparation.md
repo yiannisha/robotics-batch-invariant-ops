@@ -1,8 +1,9 @@
 # DreamZero success-campaign preparation
 
-Started 2026-12-01. The full success campaign is not authorized for this
-preparation task and has not started. LingBot remains paused. No conclusion
-about success-rate differences follows from the older short trajectories.
+The paired success campaign ran December 2–3, 2026. The final section
+records the completed cohort, protocol, and audited results.
+
+Preparation began on December 1, 2026, with short trajectory and reset checks.
 
 ## Evaluation definition discovered in the released source
 
@@ -262,3 +263,42 @@ executed joint commands differed by up to 0.88065 radians over diverged closed-l
 trajectories and first latched success at control indices 310 and 395. Invariant
 singleton/B=2 trajectories were bitwise identical. These are one-start
 qualification observations, **not success-rate estimates**.
+
+### Paired success campaign
+
+The campaign uses the 20 predeclared starts, ten for cube into bowl and ten
+for banana into bin. Each scene runs on its own two-GPU worker. Each start
+runs native and invariant eager inference at B1 and B2, with eight full
+450-control episodes including one read-only repeat per condition. The worker
+collects a same-task companion before inference and holds that observation
+and the target slot fixed in B2. All conditions share the per-start sensor
+map and the same target diffusion noise.
+
+The custom placement metric applies to both scenes. Only starts whose
+complete episodes pass the independent raw replay audit enter the paired
+success counts. The first full neural reset check for banana into bin occurs
+inside its first audited start. Analyze singleton-only and batch-only
+successes separately for each inference mode and scene.
+
+Both scenes completed all ten starts. The independent audits verified exact
+same-condition repeats and exact invariant B1/B2 actions and trajectories on
+all 20 starts, covering 160 episodes and 9,120 recorded policy requests.
+
+| Scene | Native B1 | Native B2 | Native success flips (B1 only / B2 only) | Invariant B1 | Invariant B2 | Invariant success flips |
+|---|---:|---:|---:|---:|---:|---:|
+| Cube into bowl | 10/10 | 10/10 | 0 / 0 | 10/10 | 10/10 | 0 |
+| Banana into bin | 7/10 | 6/10 | 2 / 1 | 4/10 | 4/10 | 0 |
+| Combined | 17/20 | 16/20 | 2 / 1 | 14/20 | 14/20 | 0 |
+
+Native batching changed the outcome on 3 of 20 starts and reduced the
+aggregate success rate by 5 percentage points. Each native flip was in
+banana into bin and had its first executed action difference at control 0.
+The result applies to these two scenes, the custom placement metric, and the
+frozen-render replay protocol with target slot 0 and one fixed companion.
+
+The [summary](../../results/dreamzero/success_campaign20261202/summary.json)
+lists all paired outcomes and hashes. The adjacent audit archive contains the
+two protocols, start definitions, and original per-start audit reports. Raw
+rollouts and render banks remain under
+`/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001`.
+The runner is `scripts/run_dreamzero_success_campaign.py`.
