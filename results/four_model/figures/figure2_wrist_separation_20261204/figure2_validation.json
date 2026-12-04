@@ -1,0 +1,4045 @@
+{
+  "scope": "independently audited native rollout pairs; only existing files used",
+  "comparisons": {
+    "LingBot-VLA 2.0": "B1 vs dynamic B1/B2/B4/B8",
+    "OpenWAM": "B1 vs B2",
+    "DreamZero": "B1 vs B2"
+  },
+  "alignment": "Same post-action control index through the shorter rollout. Wrist distance is Euclidean XYZ in cm.",
+  "identifiers": "Start is the zero-based task-local index. DreamZero arm single is the Panda arm.",
+  "outcome_flip": "Exclusive-or of the two full episode success flags. Count once per (model, task, start).",
+  "counts": {
+    "LingBot-VLA 2.0": {
+      "rows": 100,
+      "unique_starts": 50,
+      "outcome_flips": 8,
+      "outcome_unknown": 0,
+      "rows_without_peak": 0,
+      "initial_pose_only_rows": 0
+    },
+    "OpenWAM": {
+      "rows": 148,
+      "unique_starts": 74,
+      "outcome_flips": 7,
+      "outcome_unknown": 0,
+      "rows_without_peak": 0,
+      "initial_pose_only_rows": 0
+    },
+    "DreamZero": {
+      "rows": 20,
+      "unique_starts": 20,
+      "outcome_flips": 3,
+      "outcome_unknown": 0,
+      "rows_without_peak": 0,
+      "initial_pose_only_rows": 20
+    }
+  },
+  "missing_files": [],
+  "validation_statuses": {
+    "audit_bound_recorded_pose": "RoboTwin recorded left/right end-effector XYZ, with episode and matched raw frame SHA-256 verified against the existing audit.",
+    "fk_initial_pose_only": "Reconstructed Panda link position. Initial pose agreed with both the retained stage link and recorded camera XYZ; a usable moving wrist-pose reference was unavailable.",
+    "fk_sampled_moving_pose_checked": "Reconstructed Panda link position with moving wrist-camera samples checked.",
+    "missing_file": "Peak left blank because a required extraction input was absent.",
+    "validation_failed": "Peak left blank because the available evidence could not be validated."
+  },
+  "robotwin_audit_sha256": {
+    "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json": "68097c2e459aecedeb37b999be6266c5277cdbe5247460ded0000dd6cf57f2ab",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json": "a6b3666e1b080335d1f5b73ce606f089f7a76598b8c4a0c6055fb74f8657d21e",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json": "6a9209514e27a1911c5a654e35824e5e63d8c9afde29d3908abc3225be2bb159",
+    "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json": "8f823889ba9fcf15aadd76d488b7c802bc76f54908a7e2ceddde39cde33a2c9e"
+  },
+  "dreamzero_geometry": {
+    "asset": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/sources/sim-evals/assets/franka_robotiq_2f_85_flattened.usd",
+    "asset_sha256": "c8d72259834e2e5290754f8580b37efbc0dec079ac6a98b27b167efe6461eb2c",
+    "wrist_link": "/World/envs/env_0/robot/panda_link8",
+    "camera_link": "/World/envs/env_0/robot/Gripper/Robotiq_2F_85/base_link/wrist_cam",
+    "coordinates": "Isaac Sim world (/World), meters",
+    "pose_tolerance_mm": 1.0
+  },
+  "dreamzero_reference_summary": {
+    "episodes_checked": 40,
+    "sampled_camera_poses": 2280,
+    "usable_moving_camera_references": 0,
+    "max_initial_wrist_error_mm": 0.011894656202959855,
+    "max_initial_camera_error_mm": 0.015565783733439503,
+    "max_recorded_wrist_camera_displacement_mm": 0.0
+  },
+  "starts": [
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 0,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-00/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-00/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.643278947477364,
+        "right": 1.7440326457457835
+      },
+      "seed": 300000,
+      "matched_steps": 312,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 1,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-01/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-01/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 2.6904320945004865,
+        "right": 8.58454216683461
+      },
+      "seed": 300001,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 2,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-02/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-02/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.5748374544564594,
+        "right": 4.367913507098923
+      },
+      "seed": 300002,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 3,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-03/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-03/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": true,
+      "peaks": {
+        "left": 0.07844358203180679,
+        "right": 7.781573271366339
+      },
+      "seed": 300004,
+      "matched_steps": 309,
+      "successes": [
+        true,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 4,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-04/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-04/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.3798610896887136,
+        "right": 7.365083398700747
+      },
+      "seed": 300005,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 5,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-05/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-05/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.1426004322805365,
+        "right": 1.3714283585185423
+      },
+      "seed": 300006,
+      "matched_steps": 307,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 6,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-06/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-06/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.2055821449482114,
+        "right": 2.6301410777720577
+      },
+      "seed": 300007,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 7,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-07/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-07/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.3171698066267283,
+        "right": 16.83673116198082
+      },
+      "seed": 300008,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 8,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-08/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-08/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": true,
+      "peaks": {
+        "left": 1.7904275188451946,
+        "right": 1.153921328155564
+      },
+      "seed": 300009,
+      "matched_steps": 318,
+      "successes": [
+        true,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 9,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-09/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-09/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.19829031591710364,
+        "right": 5.255989357666169
+      },
+      "seed": 300010,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 10,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-10/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-10/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.3452518509278428,
+        "right": 2.1924735223186467
+      },
+      "seed": 300011,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 11,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-11/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-11/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.6249175182635662,
+        "right": 2.411062405895425
+      },
+      "seed": 300012,
+      "matched_steps": 327,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 12,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-12/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-12/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.39828799000185494,
+        "right": 1.2958634593228098
+      },
+      "seed": 300013,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 13,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-13/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-13/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 3.163470438371427,
+        "right": 6.494573316849829
+      },
+      "seed": 300014,
+      "matched_steps": 333,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 14,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-14/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-14/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.209281282099874,
+        "right": 1.3039776712679447
+      },
+      "seed": 300016,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 15,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-15/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-15/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 40.72109006501391,
+        "right": 17.217586241843062
+      },
+      "seed": 300017,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 16,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-16/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-16/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.1710272798136037,
+        "right": 14.404234396705764
+      },
+      "seed": 300018,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 17,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-17/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-17/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": true,
+      "peaks": {
+        "left": 2.8407070413404787,
+        "right": 2.8690745992664137
+      },
+      "seed": 300020,
+      "matched_steps": 304,
+      "successes": [
+        true,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 18,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-18/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-18/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.2358450734738061,
+        "right": 0.7325841739711723
+      },
+      "seed": 300022,
+      "matched_steps": 301,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 19,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-19/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-19/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": true,
+      "peaks": {
+        "left": 0.5765924556893873,
+        "right": 2.21386636447829
+      },
+      "seed": 300024,
+      "matched_steps": 306,
+      "successes": [
+        false,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 20,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-20/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-20/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.2095398192187411,
+        "right": 11.09852258523552
+      },
+      "seed": 300025,
+      "matched_steps": 310,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 21,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-21/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-21/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.2032181270538311,
+        "right": 0.25857259802745597
+      },
+      "seed": 300026,
+      "matched_steps": 305,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 22,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-22/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-22/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.39080558841755353,
+        "right": 7.249998888031296
+      },
+      "seed": 300027,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 23,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-23/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-23/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.19874675029866018,
+        "right": 1.5591321605142514
+      },
+      "seed": 300028,
+      "matched_steps": 305,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 24,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-24/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-24/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.6695726608859532,
+        "right": 7.039079558186822
+      },
+      "seed": 300029,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 25,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-25/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-25/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.4986553534001184,
+        "right": 4.44570639794047
+      },
+      "seed": 300031,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 26,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-26/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-26/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.32856542108855236,
+        "right": 5.142626157087047
+      },
+      "seed": 300032,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 27,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-27/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-27/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.8853169604896596,
+        "right": 7.332197295743681
+      },
+      "seed": 300033,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 28,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-28/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-28/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 42.17794806381529,
+        "right": 8.681604347864768
+      },
+      "seed": 300034,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 29,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-29/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-29/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.23155854633945047,
+        "right": 5.548855861999029
+      },
+      "seed": 300036,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 30,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-30/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-30/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.21476821194167345,
+        "right": 1.3094275809096074
+      },
+      "seed": 300037,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 31,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-31/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-31/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": true,
+      "peaks": {
+        "left": 0.25358245338578655,
+        "right": 0.7316483990168057
+      },
+      "seed": 300039,
+      "matched_steps": 314,
+      "successes": [
+        false,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 32,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-32/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-32/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.17108929104976384,
+        "right": 0.9843234672358764
+      },
+      "seed": 300041,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 33,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-33/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-33/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.4466632063872908,
+        "right": 0.6902565417464609
+      },
+      "seed": 300042,
+      "matched_steps": 308,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 34,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-34/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-34/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.21839757291285722,
+        "right": 7.844798908565213
+      },
+      "seed": 300043,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 35,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-35/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-35/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.46258383303098793,
+        "right": 7.38700131810953
+      },
+      "seed": 300045,
+      "matched_steps": 318,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 36,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-36/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-36/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": true,
+      "peaks": {
+        "left": 0.556968459679632,
+        "right": 15.839591375083753
+      },
+      "seed": 300046,
+      "matched_steps": 313,
+      "successes": [
+        true,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 37,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-37/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-37/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.6731789933638936,
+        "right": 8.77302678050004
+      },
+      "seed": 300047,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 38,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-38/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-38/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": true,
+      "peaks": {
+        "left": 0.09404601262657554,
+        "right": 0.35353439150692906
+      },
+      "seed": 300048,
+      "matched_steps": 313,
+      "successes": [
+        false,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 39,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-39/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-39/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 2.4814975110215123,
+        "right": 6.0411653643041
+      },
+      "seed": 300049,
+      "matched_steps": 311,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 40,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-40/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-40/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.4502867916321526,
+        "right": 7.179452196456857
+      },
+      "seed": 300050,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 41,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-41/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-41/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.14020884317047505,
+        "right": 2.432973093372907
+      },
+      "seed": 300051,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 42,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-42/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-42/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.4935918119319727,
+        "right": 13.079242659609003
+      },
+      "seed": 300052,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 43,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-43/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-43/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": true,
+      "peaks": {
+        "left": 0.06698130221356172,
+        "right": 0.49874329292404773
+      },
+      "seed": 300053,
+      "matched_steps": 308,
+      "successes": [
+        false,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 44,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-44/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-44/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.32735776661886784,
+        "right": 21.379673475508483
+      },
+      "seed": 300054,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 45,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-45/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-45/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.5614995269604566,
+        "right": 5.875921395854591
+      },
+      "seed": 300055,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 46,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-46/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-46/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 10.562825692078738,
+        "right": 7.031912038689374
+      },
+      "seed": 300056,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 47,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-47/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-47/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 14.379623996872102,
+        "right": 12.053785018126456
+      },
+      "seed": 300057,
+      "matched_steps": 326,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 48,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-48/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-48/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.6969813667140394,
+        "right": 5.522919908379855
+      },
+      "seed": 300058,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "LingBot-VLA 2.0",
+      "task": "hanging_mug",
+      "start": 49,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired_audits/progress015/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-49/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/lingbot-recovery-20261126/paired/full2500_study001/blocks/hanging_mug/start-49/native_dynamic.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.5830899283502355,
+        "right": 1.128460425940923
+      },
+      "seed": 300059,
+      "matched_steps": 309,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "click_bell",
+      "start": 0,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-000/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-000/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.21322653569588995,
+        "right": 0.40022205430805474
+      },
+      "seed": 500000,
+      "matched_steps": 65,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "click_bell",
+      "start": 1,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-001/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-001/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.24512614016351952,
+        "right": 0.2954030039836723
+      },
+      "seed": 500001,
+      "matched_steps": 56,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "click_bell",
+      "start": 2,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-002/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-002/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.16953884602226674,
+        "right": 0.34324408131367234
+      },
+      "seed": 500002,
+      "matched_steps": 66,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "click_bell",
+      "start": 3,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-003/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-003/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.25882787663796847,
+        "right": 0.22130007015777708
+      },
+      "seed": 500003,
+      "matched_steps": 56,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "click_bell",
+      "start": 4,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-004/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-004/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.38230232878865833,
+        "right": 0.2811553016721305
+      },
+      "seed": 500004,
+      "matched_steps": 59,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "click_bell",
+      "start": 5,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-005/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-005/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.2500368808999093,
+        "right": 0.3471299435505392
+      },
+      "seed": 500005,
+      "matched_steps": 64,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "click_bell",
+      "start": 6,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-006/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-006/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.42480667099922037,
+        "right": 0.3755160499164563
+      },
+      "seed": 500006,
+      "matched_steps": 67,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "click_bell",
+      "start": 7,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-007/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-007/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.3270106692654596,
+        "right": 0.2330575086259915
+      },
+      "seed": 500007,
+      "matched_steps": 63,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "click_bell",
+      "start": 8,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-008/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-008/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.2816749680046359,
+        "right": 0.1795867023020108
+      },
+      "seed": 500008,
+      "matched_steps": 63,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "click_bell",
+      "start": 9,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-009/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/click_bell/start-009/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.6867685562636914,
+        "right": 0.22797334487500387
+      },
+      "seed": 500009,
+      "matched_steps": 59,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "handover_block",
+      "start": 0,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-000/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-000/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.7789105386755545,
+        "right": 11.956314385986335
+      },
+      "seed": 500000,
+      "matched_steps": 257,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "handover_block",
+      "start": 1,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-001/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-001/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 2.068898954436754,
+        "right": 0.6836643081278221
+      },
+      "seed": 500001,
+      "matched_steps": 256,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "handover_block",
+      "start": 2,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-002/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-002/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 3.2815543483440077,
+        "right": 3.070745563901447
+      },
+      "seed": 500004,
+      "matched_steps": 256,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "handover_block",
+      "start": 3,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-003/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-003/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.0694049513983488,
+        "right": 1.0505084859956144
+      },
+      "seed": 500005,
+      "matched_steps": 281,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "handover_block",
+      "start": 4,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-004/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-004/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 7.709393960622925,
+        "right": 18.834834708430623
+      },
+      "seed": 500006,
+      "matched_steps": 287,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "handover_block",
+      "start": 5,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-005/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-005/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 22.143647644172113,
+        "right": 22.99877225906939
+      },
+      "seed": 500007,
+      "matched_steps": 259,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "handover_block",
+      "start": 6,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-006/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-006/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.972029145107945,
+        "right": 5.643966025374896
+      },
+      "seed": 500008,
+      "matched_steps": 258,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "handover_block",
+      "start": 7,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-007/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-007/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.7260300930167678,
+        "right": 5.485704628553195
+      },
+      "seed": 500009,
+      "matched_steps": 287,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "handover_block",
+      "start": 8,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-008/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-008/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 3.7198760686193793,
+        "right": 13.443118629930625
+      },
+      "seed": 500010,
+      "matched_steps": 288,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "handover_block",
+      "start": 9,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-009/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/handover_block/start-009/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 12.130494773928286,
+        "right": 12.242719648799286
+      },
+      "seed": 500011,
+      "matched_steps": 256,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "hanging_mug",
+      "start": 0,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-000/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-000/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 2.013896337964818,
+        "right": 16.5385209468578
+      },
+      "seed": 500000,
+      "matched_steps": 312,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "hanging_mug",
+      "start": 1,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-001/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-001/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 2.680312453195623,
+        "right": 3.2129033475982025
+      },
+      "seed": 500001,
+      "matched_steps": 322,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "hanging_mug",
+      "start": 2,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-002/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-002/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 23.502976289888903,
+        "right": 31.854579674893003
+      },
+      "seed": 500002,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "hanging_mug",
+      "start": 3,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-003/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-003/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 3.5757420733823126,
+        "right": 4.92337129668109
+      },
+      "seed": 500003,
+      "matched_steps": 310,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "hanging_mug",
+      "start": 4,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-004/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-004/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.3009303320269217,
+        "right": 1.034931616702046
+      },
+      "seed": 500004,
+      "matched_steps": 322,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "hanging_mug",
+      "start": 5,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-005/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-005/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": true,
+      "peaks": {
+        "left": 0.9064524574571918,
+        "right": 0.9459805662411608
+      },
+      "seed": 500005,
+      "matched_steps": 298,
+      "successes": [
+        true,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "hanging_mug",
+      "start": 6,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-006/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-006/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 3.2313599210497155,
+        "right": 78.91169349618659
+      },
+      "seed": 500006,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "hanging_mug",
+      "start": 7,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-007/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-007/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": true,
+      "peaks": {
+        "left": 6.412876733109163,
+        "right": 33.27767010106188
+      },
+      "seed": 500007,
+      "matched_steps": 290,
+      "successes": [
+        false,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "hanging_mug",
+      "start": 8,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-008/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-008/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.9481752122016516,
+        "right": 66.17948713251646
+      },
+      "seed": 500008,
+      "matched_steps": 900,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "hanging_mug",
+      "start": 9,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-009/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/hanging_mug/start-009/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": true,
+      "peaks": {
+        "left": 0.5473023471667837,
+        "right": 1.1395503134781149
+      },
+      "seed": 500009,
+      "matched_steps": 309,
+      "successes": [
+        false,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "lift_pot",
+      "start": 0,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-000/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-000/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.45576678687899136,
+        "right": 0.37937914335829986
+      },
+      "seed": 500000,
+      "matched_steps": 111,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "lift_pot",
+      "start": 1,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-001/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-001/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 3.7825872009028245,
+        "right": 3.7782024711548385
+      },
+      "seed": 500005,
+      "matched_steps": 101,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "lift_pot",
+      "start": 2,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-002/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-002/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.39574972592855506,
+        "right": 0.5137112968139994
+      },
+      "seed": 500007,
+      "matched_steps": 100,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "lift_pot",
+      "start": 3,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-003/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-003/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 3.0802259962428216,
+        "right": 2.9374941220091193
+      },
+      "seed": 500008,
+      "matched_steps": 108,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "lift_pot",
+      "start": 4,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-004/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-004/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.42361895014420986,
+        "right": 0.4562374979481929
+      },
+      "seed": 500009,
+      "matched_steps": 108,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "lift_pot",
+      "start": 5,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-005/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-005/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 2.6160981328966804,
+        "right": 2.6170633741091014
+      },
+      "seed": 500010,
+      "matched_steps": 109,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "lift_pot",
+      "start": 6,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-006/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-006/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.0766524042637666,
+        "right": 0.9841951201624346
+      },
+      "seed": 500022,
+      "matched_steps": 103,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "lift_pot",
+      "start": 7,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-007/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-007/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 3.4094700602023362,
+        "right": 3.3188396371871467
+      },
+      "seed": 500025,
+      "matched_steps": 107,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "lift_pot",
+      "start": 8,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-008/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-008/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.4056856491162966,
+        "right": 0.3905486725791976
+      },
+      "seed": 500026,
+      "matched_steps": 113,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "lift_pot",
+      "start": 9,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-009/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/lift_pot/start-009/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 2.7441610607841334,
+        "right": 3.1182741191827335
+      },
+      "seed": 500027,
+      "matched_steps": 102,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "open_microwave",
+      "start": 0,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-1.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/open_microwave/start-000/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-1/blocks/open_microwave/start-000/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 3.9309317446031447,
+        "right": 0.4077350962457849
+      },
+      "seed": 500002,
+      "matched_steps": 1500,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "put_object_cabinet",
+      "start": 0,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/put_object_cabinet/start-000/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/put_object_cabinet/start-000/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 23.26620281277482,
+        "right": 10.588780414282565
+      },
+      "seed": 500010,
+      "matched_steps": 700,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "put_object_cabinet",
+      "start": 1,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/put_object_cabinet/start-001/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/put_object_cabinet/start-001/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": true,
+      "peaks": {
+        "left": 2.155371142625658,
+        "right": 3.7254732486863915
+      },
+      "seed": 500016,
+      "matched_steps": 271,
+      "successes": [
+        true,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "put_object_cabinet",
+      "start": 2,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/put_object_cabinet/start-002/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/put_object_cabinet/start-002/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.4488358915338587,
+        "right": 1.6565069523933371
+      },
+      "seed": 500020,
+      "matched_steps": 273,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "put_object_cabinet",
+      "start": 3,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/put_object_cabinet/start-003/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/put_object_cabinet/start-003/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 3.6268316076030502,
+        "right": 10.3615733733055
+      },
+      "seed": 500033,
+      "matched_steps": 258,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "put_object_cabinet",
+      "start": 4,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/put_object_cabinet/start-004/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/put_object_cabinet/start-004/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.4100869756824501,
+        "right": 0.6909979270909673
+      },
+      "seed": 500044,
+      "matched_steps": 239,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "put_object_cabinet",
+      "start": 5,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/put_object_cabinet/start-005/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/put_object_cabinet/start-005/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": true,
+      "peaks": {
+        "left": 1.5299409030809081,
+        "right": 9.180602893102657
+      },
+      "seed": 500047,
+      "matched_steps": 274,
+      "successes": [
+        true,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "scan_object",
+      "start": 0,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-000/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-000/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.42964312463627763,
+        "right": 0.3580240249031805
+      },
+      "seed": 500000,
+      "matched_steps": 160,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "scan_object",
+      "start": 1,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-001/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-001/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.4516177498469001,
+        "right": 0.5634886800704435
+      },
+      "seed": 500002,
+      "matched_steps": 159,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "scan_object",
+      "start": 2,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-002/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-002/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 9.338245827742222,
+        "right": 9.112707718514528
+      },
+      "seed": 500005,
+      "matched_steps": 144,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "scan_object",
+      "start": 3,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-003/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-003/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.39776103108672506,
+        "right": 0.4358928359964072
+      },
+      "seed": 500006,
+      "matched_steps": 169,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "scan_object",
+      "start": 4,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-004/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-004/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 5.390846202173279,
+        "right": 4.926449345261715
+      },
+      "seed": 500007,
+      "matched_steps": 142,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "scan_object",
+      "start": 5,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-005/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-005/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.712384716667838,
+        "right": 2.6661971118084975
+      },
+      "seed": 500009,
+      "matched_steps": 500,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "scan_object",
+      "start": 6,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-006/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-006/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.7566023938113773,
+        "right": 2.678664849169647
+      },
+      "seed": 500011,
+      "matched_steps": 145,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "scan_object",
+      "start": 7,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-007/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-007/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.4490826667040958,
+        "right": 0.8153965784475503
+      },
+      "seed": 500020,
+      "matched_steps": 158,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "scan_object",
+      "start": 8,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-008/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-008/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 3.8558973850427845,
+        "right": 3.4444215897552795
+      },
+      "seed": 500022,
+      "matched_steps": 165,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "scan_object",
+      "start": 9,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-0.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-009/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-0/blocks/scan_object/start-009/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.3642199955068541,
+        "right": 1.4581490909990957
+      },
+      "seed": 500024,
+      "matched_steps": 147,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "stack_blocks_three",
+      "start": 0,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_blocks_three/start-000/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_blocks_three/start-000/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.5300853932257956,
+        "right": 1.6532665200320282
+      },
+      "seed": 500000,
+      "matched_steps": 460,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "stack_blocks_three",
+      "start": 1,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_blocks_three/start-001/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_blocks_three/start-001/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 8.344061458286072,
+        "right": 22.05524448934054
+      },
+      "seed": 500001,
+      "matched_steps": 447,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "stack_blocks_three",
+      "start": 2,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_blocks_three/start-002/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_blocks_three/start-002/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 4.1562142483492295,
+        "right": 1.693354714533678
+      },
+      "seed": 500002,
+      "matched_steps": 438,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "stack_blocks_three",
+      "start": 3,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_blocks_three/start-003/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_blocks_three/start-003/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 1.6749547331808774,
+        "right": 13.666206238711109
+      },
+      "seed": 500003,
+      "matched_steps": 416,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "stack_blocks_three",
+      "start": 4,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_blocks_three/start-004/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_blocks_three/start-004/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 2.236457778910337,
+        "right": 1.0708810173056102
+      },
+      "seed": 500004,
+      "matched_steps": 438,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "stack_blocks_three",
+      "start": 5,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_blocks_three/start-005/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_blocks_three/start-005/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 0.6447883364035732,
+        "right": 0.544700830705877
+      },
+      "seed": 500005,
+      "matched_steps": 467,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "stack_blocks_three",
+      "start": 6,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_blocks_three/start-006/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_blocks_three/start-006/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 27.964402325120517,
+        "right": 31.106954919615422
+      },
+      "seed": 500006,
+      "matched_steps": 437,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "stack_bowls_three",
+      "start": 0,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-000/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-000/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 7.877069669805499,
+        "right": 5.570293085356269
+      },
+      "seed": 500000,
+      "matched_steps": 423,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "stack_bowls_three",
+      "start": 1,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-001/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-001/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 3.633686407889389,
+        "right": 4.171934992032082
+      },
+      "seed": 500001,
+      "matched_steps": 433,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "stack_bowls_three",
+      "start": 2,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-002/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-002/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 4.639252149072417,
+        "right": 5.4993832394178375
+      },
+      "seed": 500002,
+      "matched_steps": 457,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "stack_bowls_three",
+      "start": 3,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-003/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-003/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 33.88148280966776,
+        "right": 42.88915333160226
+      },
+      "seed": 500005,
+      "matched_steps": 1200,
+      "successes": [
+        false,
+        false
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "stack_bowls_three",
+      "start": 4,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-004/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-004/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 5.659135812521384,
+        "right": 3.9453815429493453
+      },
+      "seed": 500006,
+      "matched_steps": 473,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "stack_bowls_three",
+      "start": 5,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-005/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-005/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 25.539377549722523,
+        "right": 16.45946731613742
+      },
+      "seed": 500007,
+      "matched_steps": 440,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "stack_bowls_three",
+      "start": 6,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-006/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-006/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 5.196391986550891,
+        "right": 3.4873340594257063
+      },
+      "seed": 500010,
+      "matched_steps": 434,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "stack_bowls_three",
+      "start": 7,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-007/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-007/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "left": 22.483530732447196,
+        "right": 18.166352039230368
+      },
+      "seed": 500011,
+      "matched_steps": 446,
+      "successes": [
+        true,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "stack_bowls_three",
+      "start": 8,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-008/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-008/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": true,
+      "peaks": {
+        "left": 1.1444054258857834,
+        "right": 2.6924207823712165
+      },
+      "seed": 500015,
+      "matched_steps": 432,
+      "successes": [
+        false,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "OpenWAM",
+      "task": "stack_bowls_three",
+      "start": 9,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500_resume001/prior-shard-2.independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-009/native_singleton.json.gz",
+        "/scratch/hadjiyiannis_3_gmail_com/openwam-20261201/campaign500001/shard-2/blocks/stack_bowls_three/start-009/native_batched.json.gz"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": true,
+      "peaks": {
+        "left": 9.708478094340709,
+        "right": 3.6830853111358266
+      },
+      "seed": 500016,
+      "matched_steps": 463,
+      "successes": [
+        false,
+        true
+      ],
+      "validation_status": "audit_bound_recorded_pose"
+    },
+    {
+      "model": "DreamZero",
+      "task": "banana_into_bin",
+      "start": 0,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start000/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start000/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start000/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "single": 11.870164690612944
+      },
+      "seed": 42,
+      "audit_sha256": "93522b87f10d20ed41ace0dc7cb98f002acd6bcaf47ab1477a1174cfbbcf71c1",
+      "matched_steps": 450,
+      "successes": [
+        true,
+        true
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "3f83d253d04c35e2edb84e9cce4962e9f90a0d1b2a413d52c3deaa9682804ed2",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 291.70309966952715,
+          "sampled_camera_max_residual_mm": 291.699400385194,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "3825bf7a8fa7104a599d638116b94c9ccdf003ee4531697d30a8e0dda6a0c514",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 282.33865474632626,
+          "sampled_camera_max_residual_mm": 282.3362118086172,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "banana_into_bin",
+      "start": 1,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start001/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start001/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start001/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "single": 33.2134668942569
+      },
+      "seed": 43,
+      "audit_sha256": "eb61673fe53f1f5c780c960f52b678ddef75055ff4b95c4d4083f90ae4d38873",
+      "matched_steps": 450,
+      "successes": [
+        true,
+        true
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "8dba2b96394997d4269f085abf4b54eaadfef3de40adc38993ed7ede7b591a7e",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 291.33889649734465,
+          "sampled_camera_max_residual_mm": 291.33559049383916,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "2904e96f6f4c811d410cf9b2f1b520e10dfb0d7f06515cc6543d278303c55151",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 292.3580974711532,
+          "sampled_camera_max_residual_mm": 292.3535082023762,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "banana_into_bin",
+      "start": 2,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start002/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start002/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start002/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": true,
+      "peaks": {
+        "single": 43.43298930943012
+      },
+      "seed": 44,
+      "audit_sha256": "1a7bb88e1d427adf7402f60844d653a7d7eb6d35824adbbd4511b0cf5b5882a6",
+      "matched_steps": 450,
+      "successes": [
+        true,
+        false
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "5fa408796a2e0b8f9133fdf36f0dc0bc062ed0a4ee995ae5fca0c1732651051b",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 284.101102205328,
+          "sampled_camera_max_residual_mm": 284.09569224940896,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "641ccab6d77cccb85cccaa4e1d6602fedba4e68bda4c96fc757174a00c9ee727",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 346.64667797622315,
+          "sampled_camera_max_residual_mm": 346.64539684253486,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "banana_into_bin",
+      "start": 3,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start003/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start003/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start003/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "single": 27.085733918566813
+      },
+      "seed": 45,
+      "audit_sha256": "f705021e8c582bc673e241afcebb1f9a1916974d2726d0641e38e2bfe56ef79c",
+      "matched_steps": 450,
+      "successes": [
+        false,
+        false
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "603434b1028ff5dcc06027ca24bfec1bdcd993430211f8fd4451df18494f4c39",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 280.6292432105047,
+          "sampled_camera_max_residual_mm": 280.6257264206186,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "d65451ed4758e28349da5bddbc4e32983ecadea6a765bb365d01cf45a7e403dc",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 315.886147640742,
+          "sampled_camera_max_residual_mm": 315.88056835567073,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "banana_into_bin",
+      "start": 4,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start004/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start004/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start004/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": true,
+      "peaks": {
+        "single": 43.79591358191101
+      },
+      "seed": 46,
+      "audit_sha256": "1ea0d0aecfaa79b6a5731e6adfad5a4fa8a7d4769ecae62debabc6a92b8ccae8",
+      "matched_steps": 450,
+      "successes": [
+        true,
+        false
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "753b362c3e337bfb792a9c4ed7bf23039df9802fef39545144647f1054186e79",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 290.26694054281216,
+          "sampled_camera_max_residual_mm": 290.2619536140143,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "4bbe8bbea27f31a5ad5c8a03d9f85578b17dba4f32ad65bf146471170bec1c5e",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 309.4167441743093,
+          "sampled_camera_max_residual_mm": 309.41233091226707,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "banana_into_bin",
+      "start": 5,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start005/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start005/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start005/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "single": 17.592834066075007
+      },
+      "seed": 47,
+      "audit_sha256": "77cebefed0bb20ffaee7faa66bde99561e647e2a89ebc9ba3c3c6f239ca09d00",
+      "matched_steps": 450,
+      "successes": [
+        true,
+        true
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "7198193a1c3645b173ed8763c64d0570e1ee755964166dd8a9f3e0b5ed2934cd",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 316.9847375740781,
+          "sampled_camera_max_residual_mm": 316.97980594640785,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "a4c2c4b01ef19127099038c24924194d2f7c5daff6accb4af2766a56eb3b4730",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 282.474362696428,
+          "sampled_camera_max_residual_mm": 282.4707555445145,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "banana_into_bin",
+      "start": 6,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start006/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start006/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start006/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "single": 41.296968963393546
+      },
+      "seed": 48,
+      "audit_sha256": "501b05afd8b0536fddad88756b74987024a3cfe72db441ff239b1d1a1c39c2f2",
+      "matched_steps": 450,
+      "successes": [
+        true,
+        true
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "7be3f55ecd0b9a1156cdd3592273c55fe534c51b48c63baa1f20738832a6ba25",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 281.65156051863477,
+          "sampled_camera_max_residual_mm": 281.64854999831437,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "261856a9cd098a004b6278456f5a946a8cd52463bab0ac1f87dc86c7ad191565",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 290.44262266894793,
+          "sampled_camera_max_residual_mm": 290.438709092625,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "banana_into_bin",
+      "start": 7,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start007/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start007/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start007/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "single": 12.298511201259103
+      },
+      "seed": 49,
+      "audit_sha256": "8dbbf846f986924d93b04597924244da6dd75c7d2a1e15679be57822ce6d891b",
+      "matched_steps": 450,
+      "successes": [
+        false,
+        false
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "0cf0758b9f9c184e1cc418ba4bb93a252bef80996fe715899cd5df224355f7de",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 320.975783109713,
+          "sampled_camera_max_residual_mm": 320.97684416540545,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "26754dfd91ce09ef83ec693c9a54493c5537a1ea2cea2dde08677be7bb4d958d",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 294.5495281436088,
+          "sampled_camera_max_residual_mm": 294.55283298358006,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "banana_into_bin",
+      "start": 8,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start008/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start008/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start008/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": true,
+      "peaks": {
+        "single": 31.569928011978206
+      },
+      "seed": 50,
+      "audit_sha256": "b2348ae90e4ed6a13b14e60adbbcba4850f969734f0f5db3d2701e87c801423f",
+      "matched_steps": 450,
+      "successes": [
+        false,
+        true
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "110a904c95bce09529b8f1f2b2e8f64f7ddc54f90ff0524bb34396021b49f43c",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 311.10421636011466,
+          "sampled_camera_max_residual_mm": 311.1023564494802,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "c05445d9170fc2a3d77469c2a88ca5c44f15de2b08009d7e02d068460ea2b01d",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 282.1780771337591,
+          "sampled_camera_max_residual_mm": 282.1748563394069,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "banana_into_bin",
+      "start": 9,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start009/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start009/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene3/blocks/scene3_start009/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "single": 14.753579234138634
+      },
+      "seed": 51,
+      "audit_sha256": "e28f0f7b95c43e63117891d31fff4bfc2b208266f52cdf922312aff2ae20e8f1",
+      "matched_steps": 450,
+      "successes": [
+        true,
+        true
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "3e682caeec344440574c9c8edcc971780f80c47a4e0688842dfd6537bfd48105",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 287.4489301329176,
+          "sampled_camera_max_residual_mm": 287.44699585991344,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "b4f79402f81f1bf8cd87dd33658e8199b07833772475d4a06dc67db96d805420",
+          "world_snapshot_sha256": "0876d2bfa5e337e9ed08d7c63088e1a9c1b355e9574e0f518c59bff3ad6ba2b0",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 279.68042097014643,
+          "sampled_camera_max_residual_mm": 279.6767650788741,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "cube_into_bowl",
+      "start": 0,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start000/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start000/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start000/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "single": 13.45260508400769
+      },
+      "seed": 42,
+      "audit_sha256": "b09b2efa34543d6d6205f5f6fbd2472750f6a0e456e61f82816786e4d3e7fa5c",
+      "matched_steps": 450,
+      "successes": [
+        true,
+        true
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "78d2578451f40a94e200a18b653f54a89784466d4197fdab5a4760e734987018",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 271.94311626004486,
+          "sampled_camera_max_residual_mm": 271.94223859504285,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "5d419a3a79a476c85916883e0c4d52a57630c9c4efe56a3d691e0eb44fc46203",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 275.2698620147906,
+          "sampled_camera_max_residual_mm": 275.2692483248124,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "cube_into_bowl",
+      "start": 1,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start001/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start001/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start001/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "single": 20.586795107763166
+      },
+      "seed": 43,
+      "audit_sha256": "67e8ba8c31edba866321d4a01b4bbd264cc8a914ea7b7aef9f339074a074e337",
+      "matched_steps": 450,
+      "successes": [
+        true,
+        true
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "54cde38257c5f90c924577690d26d35bde0c3ea8bbd9dc0ebac1fac96406c951",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 314.3996196497256,
+          "sampled_camera_max_residual_mm": 314.4062755834232,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "4003bb8727448f8bffd9db981cbdaf36e095e9c457829c33d489e14291548f95",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 275.0357452328112,
+          "sampled_camera_max_residual_mm": 275.03393153541197,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "cube_into_bowl",
+      "start": 2,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start002/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start002/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start002/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "single": 6.813200406637455
+      },
+      "seed": 44,
+      "audit_sha256": "09de3a475e9644ed37d8f6ad966cd9d2df884315de5ae0594de6123a74c2e4a8",
+      "matched_steps": 450,
+      "successes": [
+        true,
+        true
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "e527864698692fed638c135ebb4e1ce6b93062b9d3c8a50be478a7a6a4850e72",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 296.8647180541761,
+          "sampled_camera_max_residual_mm": 296.8712118922835,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "c2ec42295799b1570dc66a3b2e0c1485c2fed240d0bb3c42f00d587158e54d34",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 327.5219482155109,
+          "sampled_camera_max_residual_mm": 327.5289100997931,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "cube_into_bowl",
+      "start": 3,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start003/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start003/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start003/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "single": 4.699915530495099
+      },
+      "seed": 45,
+      "audit_sha256": "45f6d3010d28601fb7829a440f08bc36613fb66349d1f637168803a0437d073d",
+      "matched_steps": 450,
+      "successes": [
+        true,
+        true
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "d3710d4f6cf4e925d66877e9aae341d23283a5a318aabd7eefa077d5f7e48d07",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 255.68406583214886,
+          "sampled_camera_max_residual_mm": 255.69022688246545,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "94a288608ca86e1e85b6a980aff6f4c02ce3627ebeb97c26eea66ff03a7b2c22",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 245.8123988346597,
+          "sampled_camera_max_residual_mm": 245.81937940766898,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "cube_into_bowl",
+      "start": 4,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start004/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start004/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start004/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "single": 10.066144620716859
+      },
+      "seed": 46,
+      "audit_sha256": "f8af608282e476c9e98bee6562bf6da8dab23d2ee7ea29cc15a675ea427507c9",
+      "matched_steps": 450,
+      "successes": [
+        true,
+        true
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "367b7a7cfc51ae0b875141f23148d06518a4f1463b45355e398818c0f4b51dbc",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 244.7563557822019,
+          "sampled_camera_max_residual_mm": 244.76203938565203,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "0325c039f13bfdd200b7324967035040959763debc306ab0203a1662f3608854",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 260.3318690329567,
+          "sampled_camera_max_residual_mm": 260.3309380225285,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "cube_into_bowl",
+      "start": 5,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start005/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start005/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start005/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "single": 17.12744908167664
+      },
+      "seed": 47,
+      "audit_sha256": "119c66cbe4f9cc177d1486559bc64b99e5dc31e6687838932f43da31d561596b",
+      "matched_steps": 450,
+      "successes": [
+        true,
+        true
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "50bcaa9ad94d52293d15264bade67ddbe8f7751a344a1c0e35beece32ccd1c6b",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 257.3624313550147,
+          "sampled_camera_max_residual_mm": 257.3607874734381,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "d6c9dab2580a35bd3b87aedd7c13557d524f31515b621b150f4debeb9538875f",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 274.3314341972628,
+          "sampled_camera_max_residual_mm": 274.3358424428382,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "cube_into_bowl",
+      "start": 6,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start006/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start006/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start006/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "single": 21.415071862130468
+      },
+      "seed": 48,
+      "audit_sha256": "f3ad56f85d33d06c75356520d3e592501551e838e81b3d7b34ccfa12e9ec4e44",
+      "matched_steps": 450,
+      "successes": [
+        true,
+        true
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "c786fdf2c30d47a2a887738fcd5a46b72526c217e637c31fcb6aef90969e8409",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 284.0372592115207,
+          "sampled_camera_max_residual_mm": 284.04107132740916,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "b042b15ac99fbc2942ccef3c6d2e09dc3d761d9a0db4c485c7abddd02f356379",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 279.40540108446135,
+          "sampled_camera_max_residual_mm": 279.4033943810657,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "cube_into_bowl",
+      "start": 7,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start007/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start007/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start007/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "single": 23.18909111735441
+      },
+      "seed": 49,
+      "audit_sha256": "9bb1f5b82b7bae3498d821f62380778527e9bdb6475597bad842ed4b1ce05d15",
+      "matched_steps": 450,
+      "successes": [
+        true,
+        true
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "adc15121e75c2449a2d0e9cc21c635087c6ac4a0e762c1748f90d6b5b5a52855",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 271.07063434503067,
+          "sampled_camera_max_residual_mm": 271.07545217089466,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "c7b001ebd7ba731ad5f816c2e768ba628a2f99a9e93ca6b82d27e979543d3642",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 281.6290610477399,
+          "sampled_camera_max_residual_mm": 281.63310814451785,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "cube_into_bowl",
+      "start": 8,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start008/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start008/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start008/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "single": 10.26113088942631
+      },
+      "seed": 50,
+      "audit_sha256": "0f9013ef0f617cf153cec7f4ab3a7d3953cda2fa48beec59f6c31d086af04b9d",
+      "matched_steps": 450,
+      "successes": [
+        true,
+        true
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "7f14e8758edeae522d9a9793677d5bda03d2eae49eb1cc18fe6e83c3345646e9",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 278.7009386010775,
+          "sampled_camera_max_residual_mm": 278.70071422427804,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "2f4679e3b10c3307813c5ad510fc64dd3db579b593f9ce35a37e3842688ab4b8",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 280.6447244974609,
+          "sampled_camera_max_residual_mm": 280.6436638644064,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    },
+    {
+      "model": "DreamZero",
+      "task": "cube_into_bowl",
+      "start": 9,
+      "audit": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start009/independent_audit.json",
+      "episodes": [
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start009/readonly_native_b1/episode.json",
+        "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/success_campaign001/scene1/blocks/scene1_start009/readonly_native_b2/episode.json"
+      ],
+      "missing": [],
+      "errors": [],
+      "outcome_flip": false,
+      "peaks": {
+        "single": 15.952749369077054
+      },
+      "seed": 51,
+      "audit_sha256": "41cf0f94f70b6da506b942f5abbe43b8780bbf070105d65ee4e0c4f2f2ace943",
+      "matched_steps": 450,
+      "successes": [
+        true,
+        true
+      ],
+      "pose_checks": [
+        {
+          "episode_sha256": "f772e9b8f0e1db2dc787328e9794ebd87937797d96bbb057e5f75248049f62ba",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 273.0377347143595,
+          "sampled_camera_max_residual_mm": 273.0442853871747,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        },
+        {
+          "episode_sha256": "29a9888e28ad168fd0d62ee15fcc40bdf768b7932263220b3081c37b12d4c055",
+          "world_snapshot_sha256": "9ba37dd189adb45046b2af2e49e5ec4df5e598bf1a4880466f089b5215e8fcc6",
+          "recorded_initial_link_error_mm": 0.011894656202959855,
+          "recorded_initial_camera_error_mm": 0.015565783733439503,
+          "sampled_camera_reference_max_displacement_mm": 0.0,
+          "sampled_camera_fk_max_displacement_mm": 276.64956303747215,
+          "sampled_camera_max_residual_mm": 276.6535793738284,
+          "sampled_camera_poses": 57,
+          "initial_pose_checked": true,
+          "motion_pose_reference_usable": false
+        }
+      ],
+      "validation_status": "fk_initial_pose_only"
+    }
+  ]
+}
