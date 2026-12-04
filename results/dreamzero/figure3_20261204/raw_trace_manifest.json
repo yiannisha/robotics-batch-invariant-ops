@@ -1,0 +1,204 @@
+{
+  "research_commit": "9531d55717f3dad3eb599521843c9e06ca8cc92a",
+  "run_directory": "/scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/figure3-brxYy6IN/run",
+  "raw_trace_bundles": 8,
+  "results": {
+    "scheduler_updates": 16,
+    "native_first_nonzero_update": {
+      "step": 0,
+      "timestep": 999,
+      "native_max_abs": 0.0078125
+    },
+    "native_nonzero_updates": 16,
+    "invariant_nonzero_updates": 0,
+    "native_peak_max_abs": 0.0625,
+    "invariant_peak_max_abs": 0.0
+  },
+  "files": [
+    {
+      "path": "figure3.csv",
+      "bytes": 380,
+      "sha256": "d67dd5998640e5066c745c29d29bcc1951eb9f22a229e7da1da93a0c775ebdde"
+    },
+    {
+      "path": "native/ready.json",
+      "bytes": 227,
+      "sha256": "ce35df646c83324f5fc095a1890704ee8d80de62f33d740daf3d93595ecd9f78"
+    },
+    {
+      "path": "native.log",
+      "bytes": 130086,
+      "sha256": "c7e7673b51e819af42269b90143fc68785e1e04811035750926b3df1a81fbb72"
+    },
+    {
+      "path": "native/000000.request.npz",
+      "bytes": 521047,
+      "sha256": "2d09811f3f67a0b9b13e72ddb662915b4e4ecd3696cd48ab5f8d8f3046f793b3"
+    },
+    {
+      "path": "native/000000.result.npz",
+      "bytes": 2014,
+      "sha256": "d1321ac4b0802a91f657ef004bdb433f78e7802e57fea5bc070064b38dc623d3"
+    },
+    {
+      "path": "native/000000.json",
+      "bytes": 2952,
+      "sha256": "e938197936f858196ef05c8ae6a6ad54f86810d7904d7715e5497a3ae30cadb1"
+    },
+    {
+      "path": "native/000000.action_trace.npz",
+      "bytes": 50162,
+      "sha256": "3d839907d0cb19437fbd08b902e2082ef09f8891f3f5cbb69a8cabbd59b38418"
+    },
+    {
+      "path": "native/000001.request.npz",
+      "bytes": 1039615,
+      "sha256": "f77b63e4e85796d6f5ad9a4fc6ef1761f58e9851505d5fe75c1ff45d8d2901c6"
+    },
+    {
+      "path": "native/000001.result.npz",
+      "bytes": 3454,
+      "sha256": "42920199a3ec320d273181467a9296698184d3b9fc553c40c1949402777018cb"
+    },
+    {
+      "path": "native/000001.json",
+      "bytes": 3113,
+      "sha256": "54bc59ea1b633b7b197d6e137f02ca4a3a8992ab593ee628bf7a679391f2fcac"
+    },
+    {
+      "path": "native/000001.action_trace.npz",
+      "bytes": 50162,
+      "sha256": "74ad75c1ea4d59908ea8943cf675e8c71f85786a1eb10799960ed01609d2925b"
+    },
+    {
+      "path": "native/000002.request.npz",
+      "bytes": 521047,
+      "sha256": "2d09811f3f67a0b9b13e72ddb662915b4e4ecd3696cd48ab5f8d8f3046f793b3"
+    },
+    {
+      "path": "native/000002.result.npz",
+      "bytes": 2014,
+      "sha256": "d1321ac4b0802a91f657ef004bdb433f78e7802e57fea5bc070064b38dc623d3"
+    },
+    {
+      "path": "native/000002.json",
+      "bytes": 2952,
+      "sha256": "db440b4d7a91a600b7cb511349deb155af3f1e2fe5a178bc91f4405252ebb037"
+    },
+    {
+      "path": "native/000002.action_trace.npz",
+      "bytes": 50162,
+      "sha256": "3d839907d0cb19437fbd08b902e2082ef09f8891f3f5cbb69a8cabbd59b38418"
+    },
+    {
+      "path": "native/000003.request.npz",
+      "bytes": 1039615,
+      "sha256": "f77b63e4e85796d6f5ad9a4fc6ef1761f58e9851505d5fe75c1ff45d8d2901c6"
+    },
+    {
+      "path": "native/000003.result.npz",
+      "bytes": 3454,
+      "sha256": "42920199a3ec320d273181467a9296698184d3b9fc553c40c1949402777018cb"
+    },
+    {
+      "path": "native/000003.json",
+      "bytes": 3113,
+      "sha256": "212377ef0ba932dc074c2692cf02077cbbb53c86c0ea58eb65100e5e06dfd1cf"
+    },
+    {
+      "path": "native/000003.action_trace.npz",
+      "bytes": 50162,
+      "sha256": "74ad75c1ea4d59908ea8943cf675e8c71f85786a1eb10799960ed01609d2925b"
+    },
+    {
+      "path": "invariant/ready.json",
+      "bytes": 230,
+      "sha256": "682a7dc0c2d296f491a7b7a17147c3899113fb8524f525999caa49fa3be69fac"
+    },
+    {
+      "path": "invariant.log",
+      "bytes": 131490,
+      "sha256": "899e20f17a03298b38537dc785a4ea838da540a3ce753d8b789d778452344a17"
+    },
+    {
+      "path": "invariant/000000.request.npz",
+      "bytes": 521047,
+      "sha256": "2d09811f3f67a0b9b13e72ddb662915b4e4ecd3696cd48ab5f8d8f3046f793b3"
+    },
+    {
+      "path": "invariant/000000.result.npz",
+      "bytes": 2014,
+      "sha256": "e6889c2841a4588d8c0a17e99240795dcac6e9d1788f20e802311c5c92115f33"
+    },
+    {
+      "path": "invariant/000000.json",
+      "bytes": 2954,
+      "sha256": "21d2b7ae980c0b67ce23558372063ee3597fcef35551d0741005cd54da427efb"
+    },
+    {
+      "path": "invariant/000000.action_trace.npz",
+      "bytes": 50162,
+      "sha256": "af91ff13f756d131fb834300c7a1dc39bb8b79d897ba29e84c16d632f574f5ba"
+    },
+    {
+      "path": "invariant/000001.request.npz",
+      "bytes": 1039615,
+      "sha256": "f77b63e4e85796d6f5ad9a4fc6ef1761f58e9851505d5fe75c1ff45d8d2901c6"
+    },
+    {
+      "path": "invariant/000001.result.npz",
+      "bytes": 3454,
+      "sha256": "89f42d3a3bb5cfc03d73d9a9e2a49c99274bffeb3526b973ac52d56aa93040af"
+    },
+    {
+      "path": "invariant/000001.json",
+      "bytes": 3116,
+      "sha256": "cda8307eafd53ce148effd2f39bf01478f8fcd40f6710f399b0b91c534df54e7"
+    },
+    {
+      "path": "invariant/000001.action_trace.npz",
+      "bytes": 50162,
+      "sha256": "af91ff13f756d131fb834300c7a1dc39bb8b79d897ba29e84c16d632f574f5ba"
+    },
+    {
+      "path": "invariant/000002.request.npz",
+      "bytes": 521047,
+      "sha256": "2d09811f3f67a0b9b13e72ddb662915b4e4ecd3696cd48ab5f8d8f3046f793b3"
+    },
+    {
+      "path": "invariant/000002.result.npz",
+      "bytes": 2014,
+      "sha256": "e6889c2841a4588d8c0a17e99240795dcac6e9d1788f20e802311c5c92115f33"
+    },
+    {
+      "path": "invariant/000002.json",
+      "bytes": 2954,
+      "sha256": "0ad4f615e3a389e446a820ba183a6849a167a23d08dc0e4fc89c273a8eafb1a2"
+    },
+    {
+      "path": "invariant/000002.action_trace.npz",
+      "bytes": 50162,
+      "sha256": "af91ff13f756d131fb834300c7a1dc39bb8b79d897ba29e84c16d632f574f5ba"
+    },
+    {
+      "path": "invariant/000003.request.npz",
+      "bytes": 1039615,
+      "sha256": "f77b63e4e85796d6f5ad9a4fc6ef1761f58e9851505d5fe75c1ff45d8d2901c6"
+    },
+    {
+      "path": "invariant/000003.result.npz",
+      "bytes": 3454,
+      "sha256": "89f42d3a3bb5cfc03d73d9a9e2a49c99274bffeb3526b973ac52d56aa93040af"
+    },
+    {
+      "path": "invariant/000003.json",
+      "bytes": 3116,
+      "sha256": "48e505a17016243c9f1e0ef96c8a22bc12bd1c60a1ec9a22186a2d0e11a03c73"
+    },
+    {
+      "path": "invariant/000003.action_trace.npz",
+      "bytes": 50162,
+      "sha256": "af91ff13f756d131fb834300c7a1dc39bb8b79d897ba29e84c16d632f574f5ba"
+    }
+  ]
+}

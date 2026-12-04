@@ -1,0 +1,24 @@
+Research commit 9531d55717f3dad3eb599521843c9e06ca8cc92a
+DreamZero source ab790c198fbce33503358efbbd4187ce9a89adf3
+Run directory /scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/figure3-brxYy6IN/run
+GPU UUIDs GPU-5fb9d7f1-65cd-ed25-9ba6-d086c3e5ca5b,GPU-a85eae54-d6ea-0c38-fc85-92990146d0b7
+Launched UTC 2026-12-04T19:01:26Z
+Verified archived commands and repeats. Wrote 16 scheduler updates to /scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/figure3-brxYy6IN/run/figure3.csv
+Completed UTC 2026-12-04T19:07:52Z
+Verified archived commands and repeats. Wrote 16 scheduler updates to /scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/figure3-brxYy6IN/recheck-q8coICyC/figure3.csv
+CPU replay of the comparator reproduced the GPU-run CSV byte-for-byte.
+Independently recomputed both curves from the eight retained action trace bundles.
+{
+  "scheduler_updates": 16,
+  "native_first_nonzero_update": {
+    "step": 0,
+    "timestep": 999,
+    "native_max_abs": 0.0078125
+  },
+  "native_nonzero_updates": 16,
+  "invariant_nonzero_updates": 0,
+  "native_peak_max_abs": 0.0625,
+  "invariant_peak_max_abs": 0.0
+}
+d67dd5998640e5066c745c29d29bcc1951eb9f22a229e7da1da93a0c775ebdde  /scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/figure3-brxYy6IN/run/figure3.csv
+257d495b121ec836271798349d6b24a5b1759ed2fdb14bf0f55952bf6ae2a0bf  /scratch/hadjiyiannis_3_gmail_com/dreamzero-recovery-20261201/figure3-brxYy6IN/run/raw_trace_manifest.json
