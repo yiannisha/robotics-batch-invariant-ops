@@ -1,0 +1,20 @@
+diff --git a/groot/vla/model/dreamzero/action_head/wan_flow_matching_action_tf.py b/groot/vla/model/dreamzero/action_head/wan_flow_matching_action_tf.py
+--- a/groot/vla/model/dreamzero/action_head/wan_flow_matching_action_tf.py
++++ b/groot/vla/model/dreamzero/action_head/wan_flow_matching_action_tf.py
+@@ -181,2 +181,3 @@
+         self.seed = 1140
++        self._action_step_trace = None
+         self.cfg_scale = 5.0
+@@ -1228,2 +1229,3 @@
+         dit_compute_steps = 0
++        action_step_trace = self._action_step_trace
+         for index, current_timestep in enumerate(sample_scheduler.timesteps):
+@@ -1305,3 +1307,8 @@
+             )[0]
++            if action_step_trace is not None:
++                action_step_trace(
++                    index, action_timestep, noisy_input_action,
++                    len(sample_scheduler_action.timesteps),
++                )
+
+         latents = noisy_input

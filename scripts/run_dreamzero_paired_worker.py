@@ -29,6 +29,25 @@ def digest(value):
     return hashlib.sha256(header + payload).hexdigest()
 
 
+def write_action_trace(queue, index, records, reset):
+    if not records:
+        raise RuntimeError('The patched action scheduler did not emit any steps')
+    steps, timesteps, states, counts = zip(*records)
+    if counts != (len(records),) * len(records) or steps != tuple(range(len(records))):
+        raise RuntimeError('Incomplete or out-of-order action scheduler trace')
+    dtype = states[0].dtype
+    if dtype not in (torch.bfloat16, torch.float16, torch.float32) or any(x.dtype != dtype for x in states):
+        raise RuntimeError('Action states must share a dtype that converts losslessly to float32')
+    temporary = queue / f'{index:06d}.action_trace.tmp.npz'
+    path = queue / f'{index:06d}.action_trace.npz'
+    np.savez(temporary, step=np.asarray(steps, dtype=np.int64),
+             timestep=torch.stack(timesteps).cpu().numpy(),
+             action=torch.stack(states).float().cpu().numpy())
+    temporary.replace(path)
+    return {'stage': 'post_action_scheduler_step', 'scheduler_steps': len(records),
+            'dtype': str(dtype), 'reset': reset, 'sha256': hashlib.sha256(path.read_bytes()).hexdigest()}
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--model-path', required=True)
@@ -36,7 +55,11 @@ def main():
     parser.add_argument('--mode', choices=('native', 'invariant'), required=True)
     parser.add_argument('--compile', choices=('official', 'eager'), default='eager')
     parser.add_argument('--tokenizer-path')
+    parser.add_argument('--trace-action-denoising', action='store_true',
+                        help='Save the target action state after each scheduler update (patched eager source)')
     args = parser.parse_args()
+    if args.trace_action_denoising and args.compile != 'eager':
+        parser.error('Action denoising tracing requires the eager worker')
     if args.compile == 'eager':
         os.environ['TORCH_COMPILE_DISABLE'] = '1'
     elif args.mode == 'invariant':
@@ -60,6 +83,18 @@ def main():
         from batch_invariant_ops import enable_batch_invariant_mode
         enable_batch_invariant_mode()
     head = policy.trained_model.action_head
+    action_steps = []
+    if args.trace_action_denoising:
+        if not hasattr(head, '_action_step_trace'):
+            raise RuntimeError('Apply research/dreamzero/figure3-action-scheduler-trace.patch to the DreamZero checkout')
+        if rank == 0:
+            def capture_action_step(step, timestep, sample, schedule_length):
+                # Copy the target before later updates can reuse its storage.
+                # Transfer snapshots to the CPU only after inference returns.
+                action_steps.append((step, timestep.detach().clone(),
+                                     sample[target_slot].detach().clone(), schedule_length))
+
+            head._action_step_trace = capture_action_step
     noise_records = []
     original_noise = head.generate_noise
     sample_seeds = None
@@ -90,10 +125,13 @@ def main():
     policy.apply = capture_apply
     args.queue.mkdir(parents=True, exist_ok=True)
     if rank == 0:
-        (args.queue / 'ready.json').write_text(json.dumps({'pid': os.getpid(), 'torch': torch.__version__,
+        ready_path = args.queue / ('ready.tmp.json' if args.trace_action_denoising else 'ready.json')
+        ready_path.write_text(json.dumps({'pid': os.getpid(), 'torch': torch.__version__,
             'gpu': torch.cuda.get_device_name(), 'cache': False, 'noise_seed': head.seed,
             'mode': args.mode, 'compile': args.compile, 'rank_count': dist.get_world_size(),
             'invariant_qualification_passed': False}))
+        if args.trace_action_denoising:
+            ready_path.replace(args.queue / 'ready.json')
     index = 0
     while True:
         request = args.queue / f'{index:06d}.request.npz'
@@ -123,6 +161,7 @@ def main():
         assert len(set(obs['annotation.language.action_text'])) == 1, 'Use same-task companions until upstream text masking is repaired and qualified'
         noise_records.clear()
         input_records.clear()
+        action_steps.clear()
         t0 = time.monotonic()
         torch.cuda.reset_peak_memory_stats()
         with torch.inference_mode():
@@ -147,7 +186,14 @@ def main():
                     'normalized_target_sha256': dict(input_records), 'noise': list(noise_records),
                     'raw_target_sha256': {k: digest(v[target_slot:target_slot+1]) for k,v in obs.items() if isinstance(v,np.ndarray)},
                     'finite': all(bool(np.isfinite(v).all()) for v in arrays.values())}
-            (args.queue / f'{index:06d}.json').write_text(json.dumps(meta, indent=2))
+            meta_path = args.queue / f'{index:06d}.json'
+            if args.trace_action_denoising:
+                meta['action_trace'] = write_action_trace(args.queue, index, action_steps, reset)
+                meta_temporary = meta_path.with_suffix('.tmp.json')
+                meta_temporary.write_text(json.dumps(meta, indent=2))
+                meta_temporary.replace(meta_path)
+            else:
+                meta_path.write_text(json.dumps(meta, indent=2))
             print('COMPLETED', json.dumps(meta), flush=True)
         dist.barrier(group=group)
         index += 1
